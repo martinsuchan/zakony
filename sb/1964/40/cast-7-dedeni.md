@@ -140,7 +140,7 @@ Závěť, kterou nenapsal zůstavitel vlastní rukou, musí vlastní rukou podep
 
 ###### § 476d
 
-(1) Zůstavitel může projevit svoji poslední vůli do notářského zápisu; zvláštní zákon stanoví, kdy úkon musí být učiněn před svědky.
+(1) Zůstavitel může projevit svoji poslední vůli do notářského zápisu; zvláštní zákon stanoví, kdy úkon musí být učiněn před svědky a kdy musí mít formu notářského zápisu.
 
 (2) Nezletilí, kteří dovršili 15. rok mohou projevit poslední vůli pouze formou notářského zápisu.
 
@@ -162,7 +162,7 @@ Závětí povolaný, ani zákonný dědic a osoby jim blízké nemohou při poř
 
 (1) V závěti zůstavitel ustanoví dědice, popřípadě určí jejich podíly nebo věci a práva, které jim mají připadnout. Nejsou-li podíly více dědiců v závěti určeny, platí, že podíly jsou stejné.
 
-(2) Zůstavitel může závětí zřídit nadaci; závěť však musí obsahovat statut nadace (§ 20c).
+(2) Zůstavitel může závětí zřídit nadaci.
 
 ###### § 478
 
