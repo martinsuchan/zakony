@@ -10,6 +10,8 @@
 <sup>2a)</sup> Zákon č. 265/1992 Sb., o zápisech vlastnických a jiných věcných práv k nemovitostem.\
 Zákon SNR č. 266/1992 Sb., o katastru nemovitostí Slovenské republiky.
 
+<sup>2b)</sup> Zákon ČNR č. 344/1992 Sb., o katastru nemovitostí České republiky (katastrální zákon), ve znění zákona č. 89/1996 Sb.
+
 <sup>3)</sup> Např. zákon č. 403/1990 Sb., o zmírnění následků některých majetkových křivd, ve znění pozdějších předpisů, zákon č. 87/1991 Sb., o mimosoudních rehabilitacích, zákon č. 229/1991 Sb., o úpravě vlastnických vztahů k půdě a jinému zemědělskému majetku.
 
 <sup>4)</sup> Zákon č. 328/1991 Sb., o konkursu a vyrovnání.
