@@ -730,7 +730,7 @@ Plnění, která se s prodejem věci obvykle neposkytují, je třeba zvláště 
 
 ###### § 616
 
-Prodávaná věc musí mít požadovanou, popřípadě právními předpisy stanovenou jakost, množství, míru nebo hmotnost a musí být bez vad, zejména musí odpovídat závazným technickým normám. Při potravinách podléhajících zkáze musí být vyznačeno datum výroby a datum nejpozdější spotřeby. Připouští-li to povaha věci, má kupující právo, aby byla věc před ním překontrolována nebo aby její činnost mu byla předvedena.
+Prodávaná věc musí mít požadovanou, popřípadě právními předpisy stanovenou jakost, množství, míru nebo hmotnost a musí být bez vad, zejména musí odpovídat závazným technickým normám. Při potravinách musí být vyznačeno datum minimální trvanlivosti, a jde-li o potraviny podléhající rychlé zkáze, datum použitelnosti. Připouští-li to povaha věci, má kupující právo, aby byla věc před ním překontrolována nebo aby její činnost mu byla předvedena.
 
 ###### § 617
 
