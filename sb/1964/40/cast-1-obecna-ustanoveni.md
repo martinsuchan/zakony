@@ -320,7 +320,7 @@ d) zemře-li zmocněnec.
 
 (4) Dokud odvolání plné moci není zmocněnci známé, mají jeho právní úkony účinky, jako kdyby plná moc ještě trvala. Tohoto ustanovení se však nemůže dovolávat ten, kdo o odvolání plné moci věděl nebo musel vědět.
 
-(5) Oznámil-li zmocnitel jiné osobě, že udělil plnou moc zmocněnci na určité úkony, může se vůči němu dovolávat odvolání plné moci, jen oznámil-li jí toto odvolání před jednáním zmocněnce nebo když tato osoba v době jednání zmocněnce o tomto odvolání věděla.
+(5) Oznámil-li zmocnitel jiné osobě, že udělil plnou moc zmocněnci na určité úkony, může se vůči ní dovolávat odvolání plné moci, jen oznámil-li jí toto odvolání před jednáním zmocněnce nebo když tato osoba v době jednání zmocněnce o tomto odvolání věděla.
 
 (6) Zemře-li zmocnitel nebo vypoví-li zmocněnec plnou moc, je zmocněnec povinen učinit ještě vše, co nesnese odkladu, aby zmocnitel nebo jeho právní nástupce neutrpěl újmu na svých právech. Úkony takto učiněné mají stejné právní účinky, jako kdyby zastoupení ještě trvalo, pokud neodporují tomu, co zařídil zmocnitel nebo jeho právní nástupci.
 
@@ -382,7 +382,7 @@ Neplatný je právní úkon, který svým obsahem nebo účelem odporuje zákonu
 
 ###### § 40a
 
-Jde-li o důvod neplatnosti právního úkonu podle ustanovení § 49a, 140, § 145 odst. 1, § 479, 589 a § 701 odst. 1, považuje se právní úkon za platný, pokud se ten, kdo je takovým úkonem dotčen, neplatnosti právního úkonu nedovolá. Neplatnosti se nemůže dovolávat ten, kdo ji sám způsobil. Totéž platí, nebyl-li právní úkon učiněn ve formě, kterou vyžaduje dohoda účastníků (§ 40). Je-li právní úkon v rozporu s obecně závazným právním předpisem o cenách, je neplatný pouze v rozsahu, ve kterém odporuje tomuto předpisu, jestliže se ten, kdo je takovým úkonem dotčen, neplatnosti dovolá.
+Jde-li o důvod neplatnosti právního úkonu podle ustanovení § 49a, 140, § 145 odst. 1, § 479, 589, § 701 odst. 1 a § 775, považuje se právní úkon za platný, pokud se ten, kdo je takovým úkonem dotčen, neplatnosti právního úkonu nedovolá. Neplatnosti se nemůže dovolávat ten, kdo ji sám způsobil. Totéž platí, nebyl-li právní úkon učiněn ve formě, kterou vyžaduje dohoda účastníků (§ 40). Je-li právní úkon v rozporu s obecně závazným právním předpisem o cenách, je neplatný pouze v rozsahu, ve kterém odporuje tomuto předpisu, jestliže se ten, kdo je takovým úkonem dotčen, neplatnosti dovolá.
 
 ###### § 41
 
