@@ -2,8 +2,8 @@
 
 ze dne 26. února 1964
 
-> **Znění účinné od 1. 1. 1998** · poslední změna: 227/1997 Sb.  
-> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/1998-01-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
+> **Znění účinné od 1. 8. 1998** · poslední změna: 91/1998 Sb.  
+> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/1998-08-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
 
 Federální shromáždění České a Slovenské Federativní Republiky se usneslo na tomto zákoně:
 
@@ -31,7 +31,7 @@ Federální shromáždění České a Slovenské Federativní Republiky se usnes
 ### [ČÁST DRUHÁ – Věcná práva](cast-2-vecna-prava.md)
 
 - [Hlava první – VLASTNICKÉ PRÁVO](cast-2-vecna-prava.md#hlava-první--vlastnické-právo)
-- [Hlava druhá – SPOLUVLASTNICTVÍ](cast-2-vecna-prava.md#hlava-druhá--spoluvlastnictví)
+- [Hlava druhá – SPOLUVLASTNICTVÍ A SPOLEČNÉ JMĚNÍ](cast-2-vecna-prava.md#hlava-druhá--spoluvlastnictví-a-společné-jmění)
 - [Hlava třetí – PRÁVA K CIZÍM VĚCEM](cast-2-vecna-prava.md#hlava-třetí--práva-k-cizím-věcem)
 
 ### [ČÁST ŠESTÁ – ODPOVĚDNOST ZA ŠKODU A ZA BEZDŮVODNÉ OBOHACENÍ](cast-6-odpovednost-za-skodu-a-za-bezduvodne-obohaceni.md)
