@@ -286,6 +286,8 @@ Jestliže za trvání manželství společné jmění zaniklo, může být obnov
 
 (2) Je-li na zajištění téže pohledávky zastaveno několik samostatných věcí, může zástavní věřitel k uspokojení své celé pohledávky anebo její části navrhnout u soudu prodej kterékoli zástavy.
 
+(3) Zástavní věřitel je oprávněn za podmínek upravených zákonem o veřejných dražbách při výkonu svého zástavního práva ve veřejné dražbě zpeněžit zastavenou nemovitost nebo jinou zástavu, jestliže na tento zamýšlený výkon zástavního práva písemně upozorní zástavce a dlužníka; od doručení tohoto písemného upozornění nesmí zástavce s předmětem zástavy nakládat.
+
 ###### § 151g
 
 Zástavní právo zanikne, zanikne-li zajištěná pohledávka nebo zástava anebo složí-li zástavce zástavnímu věřiteli cenu zastavené věci; zástavní právo též zanikne, vzdá-li se zástavní věřitel zástavního práva, nebo uplynutím času, na který bylo zástavní právo ve smlouvě o jeho zřízení omezeno. Vzdání se zástavního práva věřitelem se musí stát formou notářského zápisu.
