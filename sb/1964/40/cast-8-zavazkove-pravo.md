@@ -1898,7 +1898,7 @@ Pojistné podmínky pro pojištění osob stanoví, ve kterých případech je p
 
 ###### § 805
 
-Pojistné podmínky pro pojištění majetku a pro pojištění odpovědnosti za škodu týkající se pojištění majetku v bezpodílovém spoluvlastnictví manželů stanoví, za jakých předpokladů zaniká pojištění majetku nebo pojištění odpovědnosti za škodu, na koho přecházejí a na které věci se vztahuje, zaniklo-li bezpodílové spoluvlastnictví.
+Pojistné podmínky pro pojištění majetku a pro pojištění odpovědnosti za škodu, týkající se pojištění majetku ve společném jmění manželů stanoví, za jakých předpokladů zaniká pojištění majetku nebo pojištění odpovědnosti za škodu, na koho přecházejí a na které věci se vztahuje, zaniklo-li společné jmění.
 
 #### Oddíl šestý – Pojištění majetku
 
