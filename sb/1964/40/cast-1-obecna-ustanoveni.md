@@ -286,7 +286,7 @@ c) je-li vypovězena zmocněncem,
 
 d) zemře-li zmocněnec.
 
-(2) Plná moc zaniká smrtí zmocnitele, nevyplývá-li z jejího obsahu něco jiného. Zánikem právnické osoby, jež je zmocněncem nebo zmocnitelem, zaniká plná moc jen tehdy, nepřecházejí-li její práva a závazky na jinou osobu.
+(2) Plná moc zaniká smrtí zmocnitele, nevyplývá-li z jejího obsahu něco jiného, pokud zvláštní zákon<sup>2d)</sup> nestanoví jinak. Zánikem právnické osoby, jež je zmocněncem nebo zmocnitelem, zaniká plná moc jen tehdy, nepřecházejí-li její práva a závazky na jinou osobu.
 
 (3) Zmocnitel se nemůže platně vzdát práva plnou moc kdykoliv odvolat.
 
@@ -763,10 +763,6 @@ U práv, která musí být uplatněna nejprve u fyzické nebo právnické osoby,
 ###### § 103
 
 Bylo-li dohodnuto plnění ve splátkách, počíná běžet promlčecí doba jednotlivých splátek ode dne jejich splatnosti. Stane-li se pro nesplnění některé ze splátek splatným celý dluh (§ 565), počne běžet promlčecí doba ode dne splatnosti nesplněné splátky.
-
-###### § 104
-
-U práv na plnění z pojištění počíná běžet promlčecí doba za rok po pojistné události.
 
 ###### § 105
 
