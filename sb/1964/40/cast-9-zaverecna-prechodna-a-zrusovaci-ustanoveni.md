@@ -252,6 +252,18 @@ Podrobnější předpisy k provedení občanského zákoníku vydají přísluš
 
 (4) Pokud právnická osoba, v jejíž prospěch bylo toto právo zřízeno, nepožádá stát o změnu tohoto práva na vlastnictví ve lhůtě jednoho roku ode dne účinnosti tohoto zákona, ke změně práva podle odstavce 1 nebo 2 na vlastnictví nedojde a právo trvalého užívání zaniká uplynutím lhůty jednoho roku ode dne účinnosti tohoto zákona.
 
+## Hlava devátá – Přechodná ustanovení k úpravám účinným od 1. ledna 2001
+
+**(zákon č. 367/2000 Sb.)**
+
+###### § 879d
+
+Osobou, v jejíž prospěch bylo právo trvalého užívání zřízeno, se pro účely § 879c rozumí i bytové družstvo nebo sdružení občanů, které vzniklo anebo se považuje za vzniklé podle zákona č. 83/1990 Sb., o sdružování občanů, ve znění pozdějších předpisů, pokud na takovéto bytové družstvo, případně sdružení občanů přešlo právo trvalého užívání uvedené v § 879c odst. 1.
+
+###### § 879e
+
+Ustanovení § 879c odst. 1 se vztahuje obdobně i na právo výpůjčky nebo nájmu podle § 879c odst. 2 zřízené nejpozději do 31. prosince 2000 ve prospěch toho, komu byl převeden byt nebo nebytový prostor do vlastnictví podle § 23 zákona o vlastnictví bytů. Změna takového práva výpůjčky nebo nájmu na vlastnictví nastává dnem 1. července 2001.
+
 ---
 
 Novotný v. r.

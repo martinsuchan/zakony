@@ -182,7 +182,9 @@ Při určení výše škody na věci se vychází z ceny v době poškození.
 
 ###### § 444
 
-Při škodě na zdraví se jednorázově odškodňují bolesti poškozeného a ztížení jeho společenského uplatnění.
+(1) Při škodě na zdraví se jednorázově odškodňují bolesti poškozeného a ztížení jeho společenského uplatnění.
+
+(2) Ministerstvo zdravotnictví stanoví v dohodě s Ministerstvem práce a sociálních věcí vyhláškou výši, do které lze poskytnout náhradu za bolest a za ztížení společenského uplatnění, a určování výše náhrady v jednotlivých případech.
 
 ###### § 445
 
