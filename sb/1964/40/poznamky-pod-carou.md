@@ -15,7 +15,13 @@ Zákon SNR č. 266/1992 Sb., o katastru nemovitostí Slovenské republiky.
 
 <sup>2c)</sup> § 2 písm. c) zákona č. 480/2004 Sb., o některých službách informační společnosti a o změně některých zákonů (zákon o některých službách informační společnosti).
 
+<sup>2d)</sup> Například § 14 odst. 7, § 15 odst. 3, § 715a odst. 3 obchodního zákoníku.
+
 <sup>3)</sup> Např. zákon č. 403/1990 Sb., o zmírnění následků některých majetkových křivd, ve znění pozdějších předpisů, zákon č. 87/1991 Sb., o mimosoudních rehabilitacích, zákon č. 229/1991 Sb., o úpravě vlastnických vztahů k půdě a jinému zemědělskému majetku.
+
+<sup>3a)</sup> § 175a až 175z občanského soudního řádu.
+
+<sup>3b)</sup> § 175f odst. 4 občanského soudního řádu.
 
 <sup>4)</sup> Směrnice Evropského parlamentu a Rady 1999/44/ES, o určitých aspektech prodeje spotřebního zboží a záruk na spotřební zboží.
 

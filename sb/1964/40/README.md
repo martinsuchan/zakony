@@ -2,8 +2,8 @@
 
 ze dne 26. února 1964
 
-> **Znění účinné od 31. 12. 2004** · poslední změna: 278/2004 Sb.  
-> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/2004-12-31) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
+> **Znění účinné od 1. 1. 2005** · poslední změna: 37/2004 Sb., 554/2004 Sb.  
+> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/2005-01-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
 
 Federální shromáždění České a Slovenské Federativní Republiky se usneslo na tomto zákoně:
 
@@ -47,8 +47,9 @@ Federální shromáždění České a Slovenské Federativní Republiky se usnes
 - [Hlava první – NABÝVÁNÍ DĚDICTVÍ](cast-7-dedeni.md#hlava-první--nabývání-dědictví)
 - [Hlava druhá – DĚDĚNÍ ZE ZÁKONA](cast-7-dedeni.md#hlava-druhá--dědění-ze-zákona)
 - [Hlava třetí – DĚDĚNÍ ZE ZÁVĚTI](cast-7-dedeni.md#hlava-třetí--dědění-ze-závěti)
-- [Hlava čtvrtá – POTVRZENÍ DĚDICTVÍ A VYPOŘÁDÁNÍ DĚDICŮ](cast-7-dedeni.md#hlava-čtvrtá--potvrzení-dědictví-a-vypořádání-dědiců)
-- [Hlava pátá – OCHRANA OPRÁVNĚNÉHO DĚDICE](cast-7-dedeni.md#hlava-pátá--ochrana-oprávněného-dědice)
+- [HLAVA ČTVRTÁ – SPRÁVCE DĚDICTVÍ](cast-7-dedeni.md#hlava-čtvrtá--správce-dědictví)
+- [Hlava pátá – POTVRZENÍ DĚDICTVÍ A VYPOŘÁDÁNÍ DĚDICŮ](cast-7-dedeni.md#hlava-pátá--potvrzení-dědictví-a-vypořádání-dědiců)
+- [Hlava šestá – OCHRANA OPRÁVNĚNÉHO DĚDICE](cast-7-dedeni.md#hlava-šestá--ochrana-oprávněného-dědice)
 
 ### [ČÁST OSMÁ – ZÁVAZKOVÉ PRÁVO](cast-8-zavazkove-pravo.md)
 
@@ -66,7 +67,6 @@ Federální shromáždění České a Slovenské Federativní Republiky se usnes
 - [Hlava dvanáctá – SMLOUVY O PŘEPRAVĚ](cast-8-zavazkove-pravo.md#hlava-dvanáctá--smlouvy-o-přepravě)
 - [Hlava třináctá – SMLOUVA ZPROSTŘEDKOVATELSKÁ](cast-8-zavazkove-pravo.md#hlava-třináctá--smlouva-zprostředkovatelská)
 - [Hlava čtrnáctá – VKLADY](cast-8-zavazkove-pravo.md#hlava-čtrnáctá--vklady)
-- [Hlava patnáctá – POJISTNÉ SMLOUVY](cast-8-zavazkove-pravo.md#hlava-patnáctá--pojistné-smlouvy)
 - [Hlava šestnáctá – SMLOUVA O SDRUŽENÍ](cast-8-zavazkove-pravo.md#hlava-šestnáctá--smlouva-o-sdružení)
 - [Hlava sedmnáctá – SMLOUVA O DŮCHODU](cast-8-zavazkove-pravo.md#hlava-sedmnáctá--smlouva-o-důchodu)
 - [Hlava osmnáctá – SÁZKA A HRA](cast-8-zavazkove-pravo.md#hlava-osmnáctá--sázka-a-hra)
