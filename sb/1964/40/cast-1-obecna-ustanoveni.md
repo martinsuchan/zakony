@@ -180,7 +180,7 @@ K založení sdružení se vyžaduje písemná zakladatelská smlouva uzavřená
 
 (1) Sdružení je právnickou osobou, jež odpovídá svým majetkem za nesplnění svých povinností.
 
-(2) Sdružení nabývá právní způsobilosti zápisem do registru sdružení vedeného u okresního úřadu<sup>2)</sup> příslušného podle sídla sdružení. Do registru se zapisuje název a sídlo sdružení, předmět jeho činnosti, orgány, kterými sdružení jedná, a jména osob vykonávajících jejich působnost.
+(2) Sdružení nabývá právní způsobilosti zápisem do registru sdružení vedeného u krajského úřadu<sup>2)</sup> příslušného podle sídla sdružení. Do registru se zapisuje název a sídlo sdružení, předmět jeho činnosti, orgány, kterými sdružení jedná, a jméno a adresa trvalého pobytu osob vykonávajících jejich působnost.
 
 (3) K návrhu na zápis do registru se přikládá zakladatelská smlouva nebo zápis o ustavující členské schůzi spolu se stanovami. Návrh podává osoba zmocněná zakladateli nebo ustavující členskou schůzí.
 
@@ -755,6 +755,8 @@ Jde-li o právo oprávněného dědice na vydání dědictví (§ 485), počne b
 (1) Právo na náhradu škody se promlčí za dva roky ode dne, kdy se poškozený dozví o škodě a o tom, kdo za ni odpovídá.
 
 (2) Nejpozději se právo na náhradu škody promlčí za tři roky, a jde-li o škodu způsobenou úmyslně, za deset let ode dne, kdy došlo k události, z níž škoda vznikla; to neplatí, jde-li o škodu na zdraví.
+
+(3) Jestliže škoda vznikla porušením právní povinnosti v důsledku poskytnutí, nabídnutí nebo přislíbení úplatku<sup>2a)</sup> jiným než poškozeným, anebo v důsledku přímého nebo nepřímého vyžadování úplatku od poškozeného (dále jen „korupční jednání“), právo na náhradu takto vzniklé škody se promlčí za tři roky ode dne, kdy se poškozený dozví o škodě a o tom, kdo za ni odpovídá, nejdéle však za deset let ode dne, kdy došlo ke korupčnímu jednání.
 
 ###### § 107
 

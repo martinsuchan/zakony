@@ -456,7 +456,7 @@ Věřitel je povinen přijmout i částečné plnění, neodporuje-li to dohodě
 
 (1) Dluh se plní na místě určeném dohodou účastníků. Není-li místo plnění takto určeno, je jím bydliště nebo sídlo dlužníka.
 
-(2) Plní-li dlužník peněžitý dluh prostřednictvím pošty nebo peněžního ústavu, je dluh splněn okamžikem, kdy byla částka poukázána, není-li dohodnuto jinak.
+(2) Plní-li dlužník peněžitý dluh prostřednictvím peněžního ústavu nebo provozovatele poštovních služeb, je dluh splněn připsáním částky na účet věřitele vedený u peněžního ústavu nebo vyplacením částky věřiteli v hotovosti, není-li dohodnuto jinak.
 
 ###### § 568
 
@@ -726,11 +726,17 @@ Věci lze prodávat i na objednávku. Prodávající je povinen obstarat objedna
 
 Plnění, která se s prodejem věci obvykle neposkytují, je třeba zvláště dohodnout.
 
-**Jakost a množství**
+**Shoda s kupní smlouvou**
 
 ###### § 616
 
-Prodávaná věc musí mít požadovanou, popřípadě právními předpisy stanovenou jakost, množství, míru nebo hmotnost a musí být bez vad, zejména musí odpovídat závazným technickým normám. Při potravinách musí být vyznačeno datum minimální trvanlivosti, a jde-li o potraviny podléhající rychlé zkáze, datum použitelnosti. Připouští-li to povaha věci, má kupující právo, aby byla věc před ním překontrolována nebo aby její činnost mu byla předvedena.
+(1) Prodávající odpovídá kupujícímu za to, že prodávaná věc je při převzetí kupujícím ve shodě s kupní smlouvou, zejména, že je bez vad.<sup>4)</sup>
+
+(2) Nestanoví-li tento zákon jinak, shodou s kupní smlouvou podle odstavce 1 se dále rozumí, že prodávaná věc má jakost a užitné vlastnosti smlouvou požadované, prodávajícím, výrobcem nebo jeho zástupcem popisované, nebo na základě jimi prováděné reklamy očekávané, popřípadě jakost a užitné vlastnosti pro věc takového druhu obvyklé, že odpovídá požadavkům právních předpisů, je v tomu odpovídajícím množství, míře nebo hmotnosti a odpovídá účelu, který prodávající pro použití věci uvádí nebo pro který se věc obvykle používá. U potravin musí být vyznačeno datum minimální trvanlivosti, a jde-li o potraviny podléhající rychlé zkáze, datum použitelnosti. Připouští-li to povaha věci, má kupující právo, aby byla věc před ním překontrolována nebo aby její činnost mu byla předvedena.
+
+(3) V případě, že věc při převzetí kupujícím není ve shodě s kupní smlouvou (dále jen „rozpor s kupní smlouvou“), má kupující právo na to, aby prodávající bezplatně a bez zbytečného odkladu věc uvedl do stavu odpovídajícího kupní smlouvě, a to podle požadavku kupujícího buď výměnou věci, nebo její opravou; není-li takový postup možný, může kupující požadovat přiměřenou slevu z ceny věci nebo od smlouvy odstoupit. To neplatí, pokud kupující před převzetím věci o rozporu s kupní smlouvou věděl nebo rozpor s kupní smlouvou sám způsobil.
+
+(4) Rozpor s kupní smlouvou, který se projeví během šesti měsíců ode dne převzetí věci, se považuje za rozpor existující již při jejím převzetí, pokud to neodporuje povaze věci nebo pokud se neprokáže opak.
 
 ###### § 617
 
@@ -744,17 +750,23 @@ Věci, které mají vady, jež nebrání, aby mohlo být věci užíváno k urč
 
 ###### § 619
 
-(1) Prodávající odpovídá za vady, které má prodaná věc při převzetí kupujícím. U věcí použitých neodpovídá za vady vzniklé jejich použitím nebo opotřebením. U věcí prodávaných za nižší cenu neodpovídá za vadu, pro kterou byla sjednána nižší cena.
+(1) Nejde-li o věci, které se rychle kazí nebo o věci použité, odpovídá prodávající za vady, které se projeví jako rozpor s kupní smlouvou po převzetí věci v záruční době (záruka).
 
-(2) Nejde-li o věci, které se rychle kazí, nebo o věci použité, odpovídá prodávající za vady, které se vyskytnou po převzetí věci v záruční době (záruka).
+(2) Záruka se nevztahuje na opotřebení věci způsobené jejím obvyklým užíváním. U věcí prodávaných za nižší cenu se záruka nevztahuje na vady, pro které byla nižší cena sjednána.
+
+(3) Jde-li o věci použité, neodpovídá prodávající za vady odpovídající míře používání nebo opotřebení, které měla věc při převzetí kupujícím.
 
 ###### § 620
 
-(1) Záruční doba je šest měsíců; jde-li o prodej potravinářského zboží, je záruční doba osm dní, u prodeje krmiv tři týdny a u prodeje zvířat šest týdnů. Je-li na prodávané věci, jejím obalu nebo návodu k ní připojeném vyznačena lhůta k použití věci, neskončí záruční doba před uplynutím této lhůty.
+(1) Při prodeji spotřebního zboží je záruční doba 24 měsíců; jde-li o prodej potravinářského zboží, je záruční doba osm dní, u prodeje krmiv tři týdny a u prodeje zvířat šest týdnů. Je-li na prodávané věci, jejím obalu nebo návodu k ní připojeném vyznačena v souladu se zvláštními právními předpisy<sup>4a)</sup> lhůta k použití věci, skončí záruční doba uplynutím této lhůty.
 
-(2) U věcí, které jsou určeny k tomu, aby se jich užívalo po delší dobu, stanoví zvláštní předpisy záruční dobu delší než šest měsíců. Záruční doba přesahující šest měsíců se může týkat i jen některé součástky věci. Prodávající je povinen vydat kupujícímu při prodeji záruční list s vyznačením záruční doby.
+(2) U věcí, které jsou určeny k tomu, aby se jich užívalo po delší dobu, může být zvláštním právním předpisem záruční doba prodloužena nad dobu uvedenou v odstavci 1; prodloužení záruční doby se může týkat i jen některé součástky věci.
 
-(3) Prohlášením v záručním listě vydaném kupujícímu může prodávající poskytnout záruku přesahující rozsah záruky stanovené v tomto zákoně. V záručním listě určí prodávající podmínky a rozsah této záruky.
+(3) Na žádost kupujícího je prodávající povinen poskytnout záruku písemnou formou (záruční list). Záruční list musí obsahovat jméno a příjmení, název nebo obchodní firmu prodávajícího, jeho identifikační číslo, sídlo, jde-li o právnickou osobu, nebo bydliště, jde-li o fyzickou osobu. Umožňuje-li to povaha věci, postačuje namísto záručního listu vydat kupujícímu doklad o zakoupení věci obsahující uvedené údaje.
+
+(4) Pokud je to s ohledem na poskytovanou záruku potřebné, prodávající v záručním listě srozumitelným způsobem vysvětlí obsah poskytované záruky, uvede její rozsah, podmínky, dobu platnosti a způsob, jakým je možno uplatnit nároky z ní plynoucí. V záručním listu prodávající zároveň uvede, že poskytnutím záruky nejsou dotčena práva kupujícího, která se ke koupi věci váží podle zvláštních právních předpisů. Nesplněním povinností týkajících se vydání záručního listu není platnost záruky dotčena.
+
+(5) Prohlášením v záručním listě vydaném kupujícímu může prodávající poskytnout záruku přesahující rozsah záruky stanovené v tomto zákoně; v záručním listě pak určí prodávající podmínky a rozsah prodloužení záruky.
 
 ###### § 621
 
@@ -762,13 +774,15 @@ Záruční doby začínají běžet od převzetí věci kupujícím. Má-li koup
 
 ###### § 622
 
-Jde-li o vadu, kterou lze odstranit, má kupující právo, aby byla bezplatně, včas a řádně odstraněna. Prodávající je povinen vadu bez zbytečného odkladu odstranit. Nebyla-li věc ještě použita, může kupující namísto odstranění vady požadovat výměnu věci, nebo týká-li se vada jen součásti věci, výměnu součásti. Prodávající může vždy namísto odstranění vady vyměnit vadnou věc za bezvadnou.
+(1) Jde-li o vadu, kterou lze odstranit, má kupující právo, aby byla bezplatně, včas a řádně odstraněna, a prodávající je povinen vadu bez zbytečného odkladu odstranit. Není-li to vzhledem k povaze vady neúměrné, může kupující požadovat výměnu věci, nebo týká-li se vada jen součásti věci, výměnu součásti. Není-li takový postup možný, může kupující žádat přiměřenou slevu z ceny věci nebo od smlouvy odstoupit.
+
+(2) Jde-li o vadu, kterou nelze odstranit a která brání tomu, aby věc mohla být řádně užívána jako věc bez vady, má kupující právo na výměnu věci nebo má právo od smlouvy odstoupit. Táž práva přísluší kupujícímu, jde-li sice o vady odstranitelné, jestliže však kupující nemůže pro opětovné vyskytnutí vady po opravě nebo pro větší počet vad věc řádně užívat.
+
+(3) Jde-li o jiné vady neodstranitelné a nepožaduje-li výměnu věci, má kupující právo na přiměřenou slevu z ceny věci nebo může od smlouvy odstoupit.
 
 ###### § 623
 
-(1) Jde-li o vadu, kterou nelze odstranit a která brání tomu, aby věc mohla být řádně užívána jako věc bez vady, má kupující právo na výměnu věci anebo má právo od smlouvy odstoupit. Táž práva příslušejí kupujícímu, jde-li sice o vady odstranitelné, jestliže však kupující nemůže pro opětovné vyskytnutí vady po opravě nebo pro větší počet vad věc řádně užívat.
-
-(2) Jde-li o jiné vady neodstranitelné, má kupující právo na přiměřenou slevu z ceny věci.
+Vada, která vznikla neodbornou montáží nebo jiným neodborným uvedením věci do provozu, bude považována za vadu věci, pokud tato montáž nebo uvedení do provozu byly sjednány v kupní smlouvě a byly provedeny prodávajícím nebo jinou osobou na odpovědnost prodávajícího. To platí rovněž v případě, kdy montáž nebo jiné uvedení věci do provozu provedl kupující a vada vznikla na základě nesprávných pokynů uvedených v návodu k montáži nebo k uvedení věci do provozu.
 
 ###### § 624
 
@@ -782,13 +796,17 @@ Práva z odpovědnosti za vady se uplatňují u prodávajícího, u kterého vě
 
 (1) Práva z odpovědnosti za vady věci, pro které platí záruční doba, zaniknou, nebyla-li uplatněna v záruční době.
 
-(2) Práva z odpovědnosti za vady u věcí, které se rychle kazí, musí být uplatněna nejdéle v den následující po koupi a u věcí použitých nejdéle do šesti měsíců po jejich koupi; jinak práva zaniknou.
+(2) Práva z odpovědnosti za vady u věcí, které se rychle kazí, musí být uplatněna nejdéle v den následující po koupi; jinak práva zaniknou.
+
+(3) U věcí použitých práva z odpovědnosti za vady věci zaniknou, nebyla-li uplatněna do 24 měsíců ode dne převzetí věci kupujícím. Prodávající může tuto dobu v dohodě s kupujícím zkrátit, ne však méně než na 12 měsíců; tuto dobu uvede prodávající v dokladu o prodeji věci.
 
 ###### § 627
 
 (1) Doba od uplatnění práva z odpovědnosti za vady až do doby, kdy kupující po skončení opravy byl povinen věc převzít, se do záruční doby nepočítá. Prodávající je povinen vydat kupujícímu potvrzení o tom, kdy právo uplatnil, jakož i o provedení opravy a o době jejího trvání.
 
 (2) Dojde-li k výměně, začne běžet záruční doba znovu od převzetí nové věci. Totéž platí, dojde-li k výměně součástky, na kterou byla poskytnuta záruka.
+
+(3) Jakákoliv ujednání mezi prodávajícím a kupujícím, uzavřená před uplatněním práva z odpovědnosti za vadu prodané věci, pokud by v jejich důsledku toto právo zaniklo nebo bylo omezeno, jsou neplatná.
 
 ## Hlava třetí – DAROVACÍ SMLOUVA
 
