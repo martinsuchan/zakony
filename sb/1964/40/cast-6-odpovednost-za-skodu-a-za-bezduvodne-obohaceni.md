@@ -186,6 +186,20 @@ Při určení výše škody na věci se vychází z ceny v době poškození.
 
 (2) Ministerstvo zdravotnictví stanoví v dohodě s Ministerstvem práce a sociálních věcí vyhláškou výši, do které lze poskytnout náhradu za bolest a za ztížení společenského uplatnění, a určování výše náhrady v jednotlivých případech.
 
+(3) Za škodu usmrcením náleží pozůstalým jednorázové odškodnění, a to
+
+a) manželovi nebo manželce 240 000 Kč,
+
+b) každému dítěti 240 000 Kč,
+
+c) každému rodiči 240 000 Kč,
+
+d) každému rodiči při ztrátě dosud nenarozeného počatého dítěte 85 000 Kč,
+
+e) každému sourozenci zesnulého 175 000 Kč,
+
+f) každé další blízké osobě žijící ve společné domácnosti s usmrceným v době vzniku události, která byla příčinou škody na zdraví s následkem jeho smrti, 240 000 Kč.
+
 ###### § 445
 
 Ztráta na výdělku, k níž došlo při škodě na zdraví, se hradí peněžitým důchodem; přitom se vychází z průměrného výdělku poškozeného, kterého před poškozením dosahoval.
@@ -219,6 +233,10 @@ Náhrada za ztrátu na důchodu náleží v částce rovnající se rozdílu mez
 (2) Při usmrcení se hradí též přiměřené náklady spojené s pohřbem, pokud nebyly uhrazeny pohřebným poskytnutým podle zákona o státní sociální podpoře.
 
 (3) Náklady léčení a náklady pohřbu se hradí tomu, kdo je vynaložil.
+
+###### § 449a
+
+Budoucí nároky podle ustanovení § 445 lze odškodnit jednorázově na základě písemné dohody o jejich úplném a konečném vypořádání mezi oprávněným a povinným. Totéž platí o budoucích nárocích podle § 446 až 449.
 
 **Snížení náhrady**
 
