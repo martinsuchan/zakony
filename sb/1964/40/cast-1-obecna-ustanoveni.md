@@ -718,6 +718,12 @@ d) 3 měsíců od sjednaného termínu dokončení rozestavěné budovy či jej�
 
 (1) Spotřebitel nesmí být zbaven ochrany dle předchozích ustanovení bez ohledu na právo, kterým se smluvní vztah řídí, pokud se budova či její část nachází na území České republiky nebo má-li spotřebitel trvalý pobyt v České republice.
 
+(2) Stejná ochrana náleží spotřebiteli v případech, kdy se budova nebo její část nachází na území členského státu Evropské unie.
+
+###### § 65
+
+Má-li spotřebitel trvalý pobyt mimo území České republiky v některém z členských států Evropské unie nebo je jeho státním příslušníkem, musí být smlouva vyhotovena rovněž v jazyce či jednom z jazyků tohoto členského státu. Výběr jazyka v tomto případě náleží spotřebiteli. Poskytovatel je povinen v takovém případě předat spotřebiteli úřední překlad smlouvy v jazyce či v jednom z jazyků členského státu Evropské unie, v němž se budova či její část nachází.
+
 ## Hlava osmá – PROMLČENÍ
 
 ###### § 100
