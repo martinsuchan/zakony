@@ -282,9 +282,9 @@ Jestliže za trvání manželství společné jmění zaniklo, může být obnov
 
 ###### § 151f
 
-(1) Není-li zajištěná pohledávka řádně a včas splněna, může se zástavní věřitel domáhat uspokojení ze zástavy, a to i tehdy, když zajištěná pohledávka je promlčena.
+(1) Není-li zajištěná pohledávka řádně a včas splněna, může zástavní věřitel u soudu navrhnout prodej zástavy, a to i tehdy, když zajištěná pohledávka je promlčena.
 
-(2) Je-li na zajištění téže pohledávky zastaveno několik samostatných věcí, zástavní věřitel je oprávněn domáhat se uspokojení celé pohledávky anebo její části z kterékoli zástavy.
+(2) Je-li na zajištění téže pohledávky zastaveno několik samostatných věcí, může zástavní věřitel k uspokojení své celé pohledávky anebo její části navrhnout u soudu prodej kterékoli zástavy.
 
 ###### § 151g
 
