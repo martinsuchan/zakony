@@ -512,23 +512,29 @@ Ustanovení § 50a se použije přiměřeně i na smlouvy, kterými se účastn�
 
 (4) Při jednání prostřednictvím některého prostředku komunikace na dálku musí být spotřebiteli s dostatečným předstihem před uzavřením smlouvy poskytnuty zejména tyto informace:
 
-a) obchodní jméno a identifikační číslo dodavatele, sídlo právnické osoby a bydliště v případě fyzické osoby,
+a) obchodní firma nebo jména a příjmení a identifikační číslo dodavatele, sídlo právnické osoby a bydliště v případě fyzické osoby, u zahraniční osoby rovněž adresu podniku nebo organizační složky na území České republiky, byly-li zřízeny, údaj o zápisu v obchodním rejstříku nebo jiné obdobné evidenci, včetně spisové značky, pokud je přidělena, a kontaktní údaje, zejména poštovní adresu pro doručování, telefonní číslo, případně adresu pro doručování elektronické pošty,
 
-b) název a hlavní charakteristiky zboží nebo služeb,
+b) údaje o příslušném kontrolním orgánu, podléhá-li činnost dodavatele režimu povolování,
 
-c) cena zboží nebo služeb včetně všech poplatků,
+c) název a hlavní charakteristiky zboží nebo služeb,
 
-d) náklady na dodání,
+d) cena zboží nebo služeb, z níž jednoznačně vyplývá, zda je uvedena včetně všech daní a poplatků, mají-li k ní být připočítávány,
 
-e) způsob platby, dodání nebo plnění,
+e) náklady na dodání,
 
-f) poučení o právu na odstoupení, s výjimkou případů podle odstavce 7,
+f) způsob platby, dodání nebo plnění,
 
-g) náklady na použití komunikačních prostředků na dálku,
+g) poučení o právu na odstoupení, s výjimkou případů podle odstavce 8,
 
-h) doba, po kterou zůstává nabídka nebo cena v platnosti.
+h) náklady na použití komunikačních prostředků na dálku,
 
-(5) Po uzavření smlouvy při použití prostředků komunikace na dálku, nejpozději však před plněním, musí být spotřebiteli písemně poskytnuty tyto informace:
+i) doba, po kterou zůstává nabídka nebo cena v platnosti.
+
+K informacím podle písmen a) a b) zajistí dodavatel trvalý veřejný přístup; nedodržení této povinnosti se považuje za nepředání informací podle § 53 odst. 7.
+
+(5) Podá-li spotřebitel objednávku prostřednictvím některého prostředku komunikace na dálku, je dodavatel povinen prostřednictvím některého prostředku komunikace na dálku neprodleně potvrdit její obdržení; to neplatí při uzavírání smlouvy výlučně výměnou elektronické pošty nebo obdobnou individuální komunikací. Objednávka a potvrzení jejího obdržení jsou považovány za doručené, pokud se s nimi strany, jimž byly určeny, mohou seznámit.
+
+(6) Po uzavření smlouvy při použití prostředků komunikace na dálku, nejpozději však před plněním, musí být spotřebiteli písemně poskytnuty tyto informace:
 
 a) obchodní jméno a identifikační číslo dodavatele, sídlo právnické osoby a bydliště v případě fyzické osoby,
 
@@ -538,9 +544,9 @@ c) informace o službách po prodeji a o zárukách,
 
 d) podmínky pro zrušení smlouvy, pokud není určena doba platnosti nebo platnost je delší než 1 rok.
 
-(6) Byla-li smlouva uzavřena při použití prostředků komunikace na dálku, má spotřebitel právo od smlouvy odstoupit do 14 dnů od převzetí plnění. V případě, že dodavatel nepředal spotřebiteli informace, které je povinen předat písemně nebo jiným obdobným způsobem podle ustanovení odstavců 4 a 5, činí tato lhůta pro odstoupení 3 měsíce od převzetí plnění. Jestliže však jsou informace řádně předány v jejím průběhu, dochází k ukončení tříměsíční lhůty a počíná od té doby běžet lhůta čtrnáctidenní.
+(7) Byla-li smlouva uzavřena při použití prostředků komunikace na dálku, má spotřebitel právo od smlouvy odstoupit do 14 dnů od převzetí plnění. V případě, že dodavatel nepředal spotřebiteli informace, které je povinen předat písemně nebo jiným obdobným způsobem podle ustanovení odstavců 4 a 6, činí tato lhůta pro odstoupení 3 měsíce od převzetí plnění. Jestliže však jsou informace řádně předány v jejím průběhu, dochází k ukončení tříměsíční lhůty a počíná od té doby běžet lhůta čtrnáctidenní.
 
-(7) Kromě případů, kdy je odstoupení od smlouvy výslovně ujednáno, nemůže spotřebitel odstoupit podle odstavce 6 od smluv
+(8) Kromě případů, kdy je odstoupení od smlouvy výslovně ujednáno, nemůže spotřebitel odstoupit podle odstavce 7 od smluv
 
 a) na poskytování služeb, jestliže s jejich plněním bylo s jeho souhlasem započato před uplynutím lhůty 14 dnů od převzetí plnění,
 
@@ -554,11 +560,21 @@ e) na dodávku novin, periodik a časopisů,
 
 f) spočívajících ve hře nebo loterii.
 
-(8) Poskytuje-li dodavatel plnění spotřebiteli bez objednávky, není spotřebitel povinen dodavateli jeho plnění vrátit ani jej o tom vyrozumět.
+(9) Poskytuje-li dodavatel plnění spotřebiteli bez objednávky, není spotřebitel povinen dodavateli jeho plnění vrátit ani jej o tom vyrozumět.
+
+###### § 53a
+
+(1) Při použití elektronických prostředků<sup>2c)</sup> musí být součástí návrhu kromě informací podle § 53 odst. 3 rovněž informace o tom, zda je smlouva po svém uzavření dodavatelem archivována a zda je přístupná, informace o jednotlivých technických krocích vedoucích k uzavření smlouvy, informace o jazycích, v nichž lze smlouvu uzavřít, informace o možnosti zjištění a opravování chyb vzniklých při zadávání dat před podáním objednávky a informace o kodexech chování, které jsou pro něj závazné nebo které dobrovolně dodržuje, a jejich přístupnosti při použití elektronických prostředků; to neplatí při jednání výlučně výměnou elektronické pošty nebo obdobnou individuální komunikací.
+
+(2) Před podáním objednávky musí být při použití elektronických prostředků spotřebiteli umožněno zkontrolovat a měnit vstupní údaje v ní obsažené, které do objednávky vložil; to neplatí při jednání výlučně výměnou elektronické pošty nebo obdobnou individuální komunikací.
+
+(3) Smlouva a všeobecné obchodní podmínky musí být spotřebiteli poskytnuty ve formě, která umožňuje archivaci a reprodukci.
+
+(4) Pro odstoupení od smlouvy platí § 53 odst. 7 obdobně.
 
 ###### § 54
 
-Ustanovení o smlouvách sjednávaných podle § 53 odst. 2 až 8 se nevztahují na smlouvy
+Ustanovení o smlouvách sjednávaných podle § 53 odst. 2 až 9 a § 53a se nevztahují na smlouvy
 
 a) o finančních službách podle zvláštních zákonů,
 
