@@ -2,8 +2,8 @@
 
 ze dne 26. února 1964
 
-> **Znění účinné od 31. 12. 2001** · poslední změna: 501/2001 Sb.  
-> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/2001-12-31) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
+> **Znění účinné od 1. 1. 2002** · poslední změna: 317/2001 Sb.  
+> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/2002-01-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
 
 Federální shromáždění České a Slovenské Federativní Republiky se usneslo na tomto zákoně:
 

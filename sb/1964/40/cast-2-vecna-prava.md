@@ -272,17 +272,15 @@ Jestliže za trvání manželství společné jmění zaniklo, může být obnov
 
 ###### § 152
 
-Zástavní právo slouží k zajištění pohledávky pro případ, že dluh, který jí odpovídá, nebude včas splněn s tím, že v tomto případě lze dosáhnout uspokojení ze zástavy.
+Zástavní právo slouží k zajištění pohledávky pro případ, že dluh, který jí odpovídá, nebude včas splněn s tím, že v tomto případě lze dosáhnout uspokojení z výtěžku zpeněžení zástavy.
 
 ###### § 153
 
-(1) Zástavou může být věc movitá nebo nemovitá, nebo i soubor věcí, pohledávka, jiná majetková hodnota, pokud to její povaha připouští, byt nebo nebytový prostor ve vlastnictví podle zvláštního zákona, obchodní podíl, cenný papír, nebo předmět průmyslového vlastnictví.
+(1) Zástavou může být věc movitá nebo nemovitá, podnik nebo jiná věc hromadná, soubor věcí, pohledávka nebo jiné majetkové právo, pokud to jeho povaha připouští, byt nebo nebytový prostor ve vlastnictví podle zvláštního zákona, obchodní podíl, cenný papír nebo předmět průmyslového vlastnictví.
 
-(2) Podnik lze zastavit za podmínek stanovených zvláštním zákonem.
+(2) Zástavní právo se vztahuje i na příslušenství, přírůstky a neoddělené plody zástavy.
 
-(3) Zástavní právo se vztahuje i na příslušenství, přírůstky a neoddělené plody zástavy.
-
-(4) Pohledávka může být zajištěna zástavním právem na několika samostatných zástavách (vespolné zástavní právo).
+(3) Pohledávka může být zajištěna zástavním právem na několika samostatných zástavách (vespolné zástavní právo).
 
 ###### § 154
 
@@ -298,49 +296,55 @@ Ustanovení tohoto zákona se použijí pro zástavní právo k obchodnímu pod�
 
 (4) Zástavním právem mohou být do sjednané výše zajištěny i pohledávky určitého druhu, které zástavnímu věřiteli vůči dlužníkovi budou vznikat v určité době.
 
-(5) Zástavním právem mohou být zajištěny i nároky zástavního věřitele z odstoupení od smlouvy, podle které vznikla zajištěná pohledávka.
+(5) Zástavní právo se vztahuje i na nároky zástavního věřitele z odstoupení od smlouvy, podle které vznikla zajištěná pohledávka, nebylo-li v zástavní smlouvě dohodnuto něco jiného.
 
 **Vznik zástavního práva**
 
 ###### § 156
 
-(1) Zástavní právo vzniká na základě písemné smlouvy (§ 552), soudem schválené dohody o vypořádání dědictví nebo na základě rozhodnutí soudu nebo správního úřadu. Zástavní právo může vzniknout také ze zákona.
+(1) Zástavní právo vzniká na základě písemné smlouvy (§ 552) nebo rozhodnutí soudu o schválení dohody o vypořádání dědictví. Za podmínek stanovených zákonem může zástavní právo vzniknout na základě rozhodnutí soudu nebo správního úřadu. Zástavní právo může vzniknout také ze zákona.
 
 (2) Zástavní smlouva musí obsahovat označení zástavy a pohledávky, kterou zástava zajišťuje.
 
+(3) Jsou-li zástavou nemovité věci, které se neevidují v katastru nemovitostí, věci hromadné, soubory věcí nebo movité věci, k nimž má zástavní právo vzniknout, aniž by byly odevzdány zástavnímu věřiteli nebo třetí osobě (§ 157 odst. 2 a 3), musí být zástavní smlouva sepsána ve formě notářského zápisu.
+
 ###### § 157
 
-(1) Zástavní právo k nemovitostem vzniká vkladem do katastru nemovitostí, pokud zákon nestanoví jinak.
+(1) Zástavní právo k nemovitým věcem a k bytům nebo nebytovým prostorům ve vlastnictví podle zvláštního právního předpisu vzniká vkladem do katastru nemovitostí, nestanoví-li zákon jinak.
 
-(2) U nemovitostí, které nejsou předmětem evidence v katastru nemovitostí, vzniká zástavní právo okamžikem účinnosti zástavní smlouvy.
+(2) Zástavní právo k movitým věcem vzniká jejich odevzdáním zástavnímu věřiteli, nestanoví-li zákon jinak.
+
+(3) Odevzdání movité věci zástavnímu věřiteli podle odstavce 2 může být nahrazeno jejím předáním do úschovy nebo ke skladování pro zástavního věřitele nebo pro zástavního dlužníka u třetí osoby, je-li to dohodnuto v zástavní smlouvě.
 
 ###### § 158
 
-(1) Zástavní právo k věcem movitým vzniká, nestanoví-li zákon dále jinak, jejich odevzdáním zástavnímu věřiteli. Místo odevzdání zástavnímu věřiteli vznikne zástavní právo i předáním movité věci do úschovy nebo ke skladování pro zástavního věřitele i zástavního dlužníka u třetí osoby, je-li to dohodnuto.
+(1) Zástavní právo k nemovitým věcem, které nejsou předmětem evidence v katastru nemovitostí, zástavní právo k věci hromadné, zástavní právo k souboru věcí a zástavní právo k movitým věcem, k nimž má podle zástavní smlouvy vzniknout zástavní právo, aniž by byly odevzdány zástavnímu věřiteli nebo třetí osobě (§ 157 odst. 2 a 3), vzniká zápisem do Rejstříku zástav vedeného Notářskou komorou České republiky; to neplatí, bylo-li zástavní právo zřízeno rozhodnutím soudu nebo správního úřadu.
 
-(2) Místo odevzdání věci vzniká zástavní právo k movitým věcem též jeho vyznačením v listině, která osvědčuje vlastnictví věci a bez níž nelze s věcí nakládat nebo ji používat, anebo viditelným označením movité věci, které musí trvat po dobu zástavního práva, provedeným za účasti zástavního věřitele; z tohoto označení musí být zřejmé, že věc je zastavena a kdo je zástavním věřitelem.
-
-(3) Zástavní právo k souboru movitých věcí vzniká účinností zástavní smlouvy.
+(2) Zápis zástavního práva do Rejstříku zástav provede notář, který sepsal zástavní smlouvu ve formě notářského zápisu, bezodkladně po uzavření zástavní smlouvy.
 
 ###### § 159
 
 (1) Zástavní právo k pohledávce vzniká uzavřením smlouvy, pokud v ní není ujednáno něco jiného.
 
-(2) Zástavní právo k pohledávce je vůči dlužníku zastavené pohledávky (poddlužníku) účinné doručením písemného oznámení zástavce o něm, nebo tím, že zástavní věřitel poddlužníku prokáže vznik zástavního práva.
+(2) Zástavní právo k pohledávce je vůči dlužníku zastavené pohledávky (poddlužníku) účinné doručením písemného oznámení zástavního dlužníka o něm, nebo tím, že zástavní věřitel poddlužníku prokáže vznik zástavního práva.
 
 ###### § 160
 
-Zástavní právo na základě rozhodnutí soudu nebo správního úřadu vzniká dnem nabytí právní moci tohoto rozhodnutí.
+(1) Zástavní právo na základě rozhodnutí soudu nebo správního úřadu vzniká dnem nabytí právní moci tohoto rozhodnutí.
+
+(2) Zástavní právo k nemovitým věcem, které nejsou předmětem evidence v katastru nemovitostí, zástavní právo k věci hromadné, zástavní právo k souboru věcí a zástavní právo k movitým věcem, k nimž vzniklo zástavní právo, aniž by byly odevzdány zástavnímu věřiteli nebo třetí osobě (§ 157 odst. 2 a 3), vzniklé na základě rozhodnutí soudu nebo správního úřadu se zaznamenává v Rejstříku zástav vedeném Notářskou komorou České republiky.
 
 ###### § 161
 
-Dá-li někdo do zástavy cizí movitou věc bez souhlasu vlastníka nebo osoby, která má k věci jiné věcné právo neslučitelné se zástavním právem, vznikne zástavní právo, jen je-li movitá věc odevzdána zástavnímu věřiteli a ten ji přijme v dobré víře, že zástavce je oprávněn věc zastavit.
+(1) Dá-li někdo do zástavy cizí movitou věc bez souhlasu vlastníka nebo osoby, která má k věci jiné věcné právo neslučitelné se zástavním právem, vznikne zástavní právo, jen je-li movitá věc odevzdána zástavnímu věřiteli a ten ji přijme v dobré víře, že zástavce je oprávněn věc zastavit.
+
+(2) Cizí nemovitá věc, věc hromadná, soubor věcí a byt nebo nebytový prostor ve vlastnictví podle zvláštního zákona mohou být dány do zástavy jen se souhlasem vlastníka a osoby, která k nim má jiné věcné právo neslučitelné se zástavním právem. Totéž platí, jde-li o cizí pohledávku, jiné majetkové právo, obchodní podíl, cenný papír a předmět průmyslového vlastnictví.
 
 **Práva a povinnosti za trvání zástavního práva**
 
 ###### § 162
 
-(1) Zástavní věřitel, jemuž byla zástava odevzdána, je oprávněn ji držet po celou dobu trvání zástavního práva. Je povinen starat se o ni s péčí řádného hospodáře, zejména ji opatrovat a chránit před poškozením, ztrátou a zničením. Vzniknou-li zástavnímu věřiteli plněním této povinnosti účelně vynaložené náklady, má proti zástavci právo na jejich náhradu.
+(1) Zástavní věřitel, jemuž byla zástava odevzdána, je oprávněn ji držet po celou dobu trvání zástavního práva. Je povinen starat se o ni s péčí řádného hospodáře, zejména ji opatrovat a chránit před poškozením, ztrátou a zničením. Vzniknou-li zástavnímu věřiteli plněním této povinnosti účelně vynaložené náklady, má proti zástavnímu dlužníku právo na jejich náhradu.
 
 (2) Užívat zástavu a přisvojovat si její přírůstky, plody a užitky může zástavní věřitel jen se souhlasem zástavce.
 
@@ -356,39 +360,45 @@ Dá-li někdo do zástavy cizí movitou věc bez souhlasu vlastníka nebo osoby,
 
 ###### § 164
 
-Zástavní právo působí vůči každému pozdějšímu vlastníku zástavy. Pozdější vlastník zástavy má postavení zástavního dlužníka.
+(1) Zástavní právo působí vůči každému pozdějšímu vlastníku zastavené věci, souboru věcí a bytu nebo nebytovému prostoru ve vlastnictví podle zvláštního zákona, nestanoví-li zákon jinak. Totéž platí, jde-li o každého pozdějšího věřitele zastavené pohledávky, o každého pozdějšího oprávněného ze zastaveného jiného majetkového práva nebo předmětu průmyslového vlastnictví a o každého pozdějšího majitele zastaveného obchodního podílu nebo cenného papíru.
+
+(2) Ten, vůči němuž působí zástavní právo podle odstavce 1, má postavení zástavního dlužníka.
 
 **Uspokojení ze zástavy**
 
 ###### § 165
 
-(1) Není-li pohledávka zajištěná zástavním právem splněna včas, má zástavní věřitel právo na uspokojení své pohledávky z výtěžku zpeněžení zástavy. Totéž právo má zástavní věřitel, pokud pohledávka byla po své splatnosti splněna jen částečně, nebo nebylo-li splněno příslušenství pohledávky.
+(1) Není-li pohledávka zajištěná zástavním právem splněna včas, má zástavní věřitel právo na uspokojení své pohledávky z výtěžku zpeněžení zástavy. Totéž právo má zástavní věřitel, jestliže pohledávka byla po své splatnosti splněna jen částečně nebo nebylo-li splněno příslušenství pohledávky.
 
-(2) Zástavu lze zpeněžit na návrh zástavního věřitele ve veřejné dražbě nebo soudním prodejem zástavy.
+(2) Vznikne-li na zástavě více zástavních práv, uspokojují se zajištěné pohledávky postupně v pořadí určeném podle doby vzniku zástavních práv.
 
-(3) Je-li pohledávka zajištěna více zástavami, může zástavní věřitel navrhnout zpeněžení kterékoliv z nich nebo, je-li to třeba k uspokojení pohledávky, může navrhnout i prodej více nebo všech těchto zástav.
+###### § 165a
 
-(4) Právo zástavního věřitele domáhat se uspokojení pohledávky zajištěné zástavním právem u soudu není ustanoveními odstavců 1 až 3 dotčeno.
+(1) Zástavu lze zpeněžit na návrh zástavního věřitele ve veřejné dražbě nebo soudním prodejem zástavy. Při nařízení soudního prodeje zástavy a při prodeji zástavy soudem se postupuje podle občanského soudního řádu.
+
+(2) Je-li pohledávka zajištěna více zástavami, může zástavní věřitel navrhnout zpeněžení kterékoliv z nich nebo, je-li to třeba k uspokojení pohledávky, může navrhnout i prodej více nebo všech těchto zástav.
+
+(3) Právo zástavního věřitele domáhat se uspokojení pohledávky zajištěné zástavním právem u soudu po dlužníku není ustanoveními odstavců 1 a 2 dotčeno.
 
 ###### § 166
 
-(1) Každý, kdo tvrdí, že prodej zástavy ve veřejné dražbě nebo soudním prodejem zástavy není přípustný, je oprávněn podat žalobu u soudu proti zástavnímu věřiteli na určení nepřípustnosti prodeje zástavy.
+(1) Ten, kdo tvrdí, že prodej zástavy ve veřejné dražbě není přípustný, musí své právo uplatnit žalobou u soudu podanou proti zástavnímu věřiteli na určení nepřípustnosti prodeje zástavy.
 
-(2) Žalobu podle odstavce 1 lze podat nejpozději do 1 měsíce ode dne doručení oznámení o veřejné dražbě zákonem určeným osobám, nejpozději však přede dnem zahájení veřejné dražby, nebo do 1 měsíce od právní moci usnesení soudu, kterým se nařizuje prodej zástavy.
+(2) Žalobu podle odstavce 1 lze podat do 1 měsíce ode dne doručení oznámení o veřejné dražbě zákonem určeným osobám, nejpozději však přede dnem zahájení veřejné dražby.
 
-(3) Veřejnou dražbu nebo soudní prodej zástavy lze vykonat až po uplynutí lhůty podle odstavce 2, a je-li v této lhůtě podána žaloba podle odstavce 1, lze je vykonat až poté, kdy je o této žalobě pravomocně rozhodnuto.
+(3) Veřejnou dražbu lze vykonat až po uplynutí lhůty uvedené v odstavci 2; je-li v této lhůtě podána žaloba podle odstavce 1, lze ji vykonat až poté, kdy bylo o této žalobě pravomocně rozhodnuto.
 
-(4) Žalobci, který bezdůvodně podá žalobu podle odstavce 1, může soud na návrh věřitele, uplatněný v průběhu řízení před soudem prvního stupně, uložit, aby nahradil zástavnímu věřiteli škodu, která mu oddálením prodeje zástavy vznikla za dobu od podání žaloby do dne rozhodnutí soudu prvního stupně ve věci. Před rozhodnutím o náhradě škody může soud uložit žalobci, aby složil do úschovy soudu zálohu až do výše možné náhrady škody.
+(4) Ten, kdo podal bezdůvodně žalobu podle odstavce 1, je povinen nahradit zástavnímu věřiteli škodu, která mu vznikla oddálením prodeje zástavy za dobu od podání žaloby do dne rozhodnutí soudu prvního stupně ve věci, jestliže zástavní věřitel uplatnil právo na náhradu této škody v průběhu řízení o žalobě před soudem prvního stupně; na návrh zástavního věřitele může soud již v průběhu řízení rozhodnout o tom, že je povinen složit do úschovy u soudu zálohu až do výše možné náhrady škody.
 
 ###### § 167
 
-(1) Jestliže je zástavou pohledávka, je poddlužník povinen splnit svůj dluh zástavnímu věřiteli. Pokud tak neučiní, postupuje se podle § 165.
+(1) Je-li zástavou pohledávka, poddlužník je povinen splnit svůj dluh po splatnosti zastavené pohledávky zástavnímu věřiteli.
 
-(2) Je-li předmětem plnění pohledávky, která je zástavou, věc, vzniká předáním této věci zástavnímu věřiteli jeho zástavní právo k ní; zástavní právo k pohledávce tím zaniká.
+(2) Je-li předmětem plnění zastavené pohledávky věc, vzniká předáním této věci zástavnímu věřiteli jeho zástavní právo k ní; zástavní právo k pohledávce tím zaniká.
 
 ###### § 168
 
-Je-li zástavou jiná majetková hodnota (§ 153 odst. 1), postupuje se podle § 165, nestanoví-li zvláštní zákon jinak; prodej zástavy se provede v rozsahu, v jakém to povaha jiné majetkové hodnoty připouští.
+Je-li zástavou jiné majetkové právo, postupuje se při jeho zpeněžení s přihlédnutím k povaze tohoto práva přiměřeně podle § 165a nebo podle § 167, nestanoví-li zvláštní právní předpisy jinak.
 
 **Neplatná ujednání**
 
@@ -396,9 +406,9 @@ Je-li zástavou jiná majetková hodnota (§ 153 odst. 1), postupuje se podle §
 
 Ujednání zástavních smluv, dohod o vypořádání dědictví a samostatně uzavřená ujednání jsou neplatná, jestliže stanoví, že
 
-a) dlužník nebo zástavce nesmí zástavu vyplatit,
+a) zástavní dlužník nebo zástavce nesmí zástavu vyplatit,
 
-b) dlužník nebo zástavce nesmí nemovitost zastavit jinému, dalšímu věřiteli,
+b) zástavní dlužník nebo zástavce nesmí nemovitou věc nebo byt nebo nebytový prostor ve vlastnictví podle zvláštního zákona zastavit jinému, dalšímu věřiteli,
 
 c) zástavní věřitel může uplatnit uspokojení z prodeje zástavy jinak, než je stanoveno zákonem,
 
@@ -410,27 +420,33 @@ e) při prodlení s plněním zajištěné pohledávky zástava propadne zástav
 
 ###### § 170
 
-(1) Zástavní právo zaniká zánikem zajištěné pohledávky. Promlčením zajištěné pohledávky však zástavní právo nezaniká.
+(1) Zástavní právo zaniká
 
-(2) Zástavní právo zaniká i zánikem zástavy.
+a) zánikem zajištěné pohledávky,
 
-(3) Zástavní právo zanikne, jestliže se jej zástavní věřitel písemným jednostranným úkonem vzdá; movité věci, které byly předány zástavnímu věřiteli nebo třetí osobě, musí být vráceny.
+b) zánikem zástavy,
 
-(4) Zástavní právo zaniká uplynutím doby, na níž bylo zástavní smlouvou zřízeno.
+c) vzdá-li se zástavní věřitel zástavního práva jednostranným písemným úkonem,
 
-(5) Zástavní právo zaniká i složením ceny zástavy zástavnímu věřiteli, pokud zástavní věřitel nepožádal o doplnění zástavy.
+d) uplynutím doby, na niž bylo zřízeno,
 
-(6) Zástavní právo zaniká i na základě písemné dohody.
+e) složí-li zástavní dlužník nebo zástavce zástavnímu věřiteli obvyklou cenu zástavy,
+
+f) písemnou smlouvou uzavřenou mezi zástavním věřitelem a zástavním dlužníkem nebo zástavcem,
+
+g) v případech stanovených zvláštními právními předpisy.
+
+(2) Promlčením zajištěné pohledávky zástavní právo nezaniká.
 
 ###### § 171
 
-Zanikne-li zástavní právo k nemovitostem, které jsou předmětem evidence v katastru nemovitostí (§ 133), provede se k témuž dni jeho výmaz.
+(1) Zanikne-li zástavní právo k nemovitým věcem, k nimž vzniklo vkladem do katastru nemovitostí, provede se k témuž dni jeho výmaz.
+
+(2) Zanikne-li zástavní právo zapsané nebo zaznamenané v Rejstříku zástav vedeném Notářskou komorou České republiky, provede kterýkoliv notář jeho výmaz, požádá-li o něj zástavní věřitel nebo bude-li mu zánik zástavního práva prokázán.
 
 ###### § 172
 
-(1) Zánik zástavního práva zpeněžením zástavy v konkursním řízení upravuje zvláštní zákon.
-
-(2) Zástavní právo nezaniká, jestliže zástavní věřitel odstoupí od smlouvy o zajištěné pohledávce.
+Zástavní právo nezaniká, vztahuje-li se i na nároky zástavního věřitele z odstoupení od smlouvy, podle které vznikla zajištěná pohledávka (§ 155 odst. 5).
 
 **Podzástavní právo**
 
@@ -438,7 +454,7 @@ Zanikne-li zástavní právo k nemovitostem, které jsou předmětem evidence v 
 
 (1) Podzástavní právo vznikne zastavením pohledávky zajištěné zástavním právem, jestliže zástavou je věc.
 
-(2) Ke vzniku podzástavního práva není třeba souhlasu vlastníka zastavené věci. Podzástavní právo je však proti němu účinné, jen když jeho vznik mu byl písemně oznámen. Jestliže je zastavená pohledávka zajištěna zástavním právem k nemovitosti, vzniká podzástavní právo vkladem do katastru nemovitostí.
+(2) Ke vzniku podzástavního práva není třeba souhlasu vlastníka zastavené věci. Podzástavní právo je však proti němu účinné, jen když jeho vznik mu byl písemně oznámen. Jestliže je zastavená pohledávka zajištěna zástavním právem k nemovité věci nebo k bytu nebo nebytovému prostoru ve vlastnictví podle zvláštního zákona, vzniká podzástavní právo vkladem do katastru nemovitostí.
 
 ###### § 174
 
