@@ -2,8 +2,8 @@
 
 ze dne 26. února 1964
 
-> **Znění účinné od 1. 1. 2001** · poslední změna: 367/2000 Sb.  
-> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/2001-01-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
+> **Znění účinné od 30. 6. 2001** · poslední změna: 229/2001 Sb.  
+> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/2001-06-30) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
 
 Federální shromáždění České a Slovenské Federativní Republiky se usneslo na tomto zákoně:
 
@@ -16,7 +16,7 @@ Federální shromáždění České a Slovenské Federativní Republiky se usnes
 | [ČÁST ŠESTÁ – ODPOVĚDNOST ZA ŠKODU A ZA BEZDŮVODNÉ OBOHACENÍ](cast-6-odpovednost-za-skodu-a-za-bezduvodne-obohaceni.md) | § 415 – § 459 |
 | [ČÁST SEDMÁ – Dědění](cast-7-dedeni.md) | § 460 – § 487 |
 | [ČÁST OSMÁ – ZÁVAZKOVÉ PRÁVO](cast-8-zavazkove-pravo.md) | § 488 – § 852k |
-| [ČÁST DEVÁTÁ – ZÁVĚREČNÁ, PŘECHODNÁ A ZRUŠOVACÍ USTANOVENÍ](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md) | § 853 – § 879e |
+| [ČÁST DEVÁTÁ – ZÁVĚREČNÁ, PŘECHODNÁ A ZRUŠOVACÍ USTANOVENÍ](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md) | § 853 – § 879b |
 | [Poznámky pod čarou](poznamky-pod-carou.md) | |
 
 ### [ČÁST PRVNÍ – OBECNÁ USTANOVENÍ](cast-1-obecna-ustanoveni.md)
@@ -83,5 +83,3 @@ Federální shromáždění České a Slovenské Federativní Republiky se usnes
 - [Hlava pátá – Přechodná ustanovení k úpravám účinným od 1. ledna 1992 (zákon č. 509/1991 Sb.)](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md#hlava-pátá--přechodná-ustanovení-k-úpravám-účinným-od-1-ledna-1992-zákon-č-5091991-sb)
 - [Hlava šestá](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md#hlava-šestá)
 - [HLAVA SEDMÁ – PŘECHODNÁ USTANOVENÍ K ÚPRAVÁM ÚČINNÝM OD 1. LEDNA 1995 (zákon č. 267/1994 Sb.)](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md#hlava-sedmá--přechodná-ustanovení-k-úpravám-účinným-od-1-ledna-1995-zákon-č-2671994-sb)
-- [Hlava osmá – Přechodná ustanovení k úpravám účinným od 1. července 2000 (zákon č. 103/2000 Sb.)](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md#hlava-osmá--přechodná-ustanovení-k-úpravám-účinným-od-1-července-2000-zákon-č-1032000-sb)
-- [Hlava devátá – Přechodná ustanovení k úpravám účinným od 1. ledna 2001](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md#hlava-devátá--přechodná-ustanovení-k-úpravám-účinným-od-1-ledna-2001)
