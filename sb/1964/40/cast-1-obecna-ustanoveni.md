@@ -134,7 +134,15 @@ d) jiné subjekty, o kterých to stanoví zákon.
 
 ###### § 19c
 
-Sídlo právnické osoby musí být určeno při jejím vzniku.
+(1) Při zřízení právnické osoby musí být určeno její sídlo.
+
+(2) Sídlo musí být určeno adresou, kde právnická osoba sídlí skutečně, tedy místem, kde je umístěna její správa a kde se veřejnost může s právnickou osobou stýkat.
+
+(3) Uvádí-li právnická osoba jako své sídlo jiné místo než své sídlo skutečné, může se každý dovolat i jejího skutečného sídla.
+
+(4) Sídlo právnické osoby může být v bytě pouze v případě, že je to slučitelné s jejím účelem a odpovídá to i povaze a rozsahu její činnosti.
+
+(5) U právnické osoby zapsané do obchodního nebo jiného veřejného rejstříku postačí, pokud její zakladatelský dokument uvede namísto adresy sídla jen obec, kde je její sídlo. K zápisu do tohoto rejstříku však musí ohlásit plnou adresu svého sídla.
 
 ###### § 20
 
