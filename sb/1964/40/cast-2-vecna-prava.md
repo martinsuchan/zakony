@@ -74,6 +74,8 @@ Všichni vlastníci mají stejná práva a povinnosti a poskytuje se jim stejná
 
 (2) Převádí-li se nemovitá věc na základě smlouvy, nabývá se vlastnictví vkladem do katastru nemovitostí podle zvláštních předpisů, pokud zvláštní zákon nestanoví jinak.<sup>2a)</sup>
 
+(3) Převádí-li se na základě smlouvy nemovitá věc, která není předmětem evidence v katastru nemovitostí,<sup>2b)</sup> nabývá se vlastnictví okamžikem účinnosti této smlouvy.
+
 ###### § 134 – Vydržení
 
 (1) Oprávněný držitel se stává vlastníkem věci, má-li ji nepřetržitě v držbě po dobu tří let, jde-li o movitost, a po dobu deseti let, jde-li o nemovitost.
