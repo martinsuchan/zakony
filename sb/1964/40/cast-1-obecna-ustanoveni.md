@@ -152,42 +152,6 @@ Sídlo právnické osoby musí být určeno při jejím vzniku.
 
 (4) Ustanovení obchodního zákoníku o likvidaci obchodních společností se přiměřeně použijí i pro likvidaci jiné právnické osoby, pokud z ustanovení upravujících tyto právnické osoby nevyplývá něco jiného.
 
-**Nadace**
-
-###### § 20b
-
-(1) Fyzická nebo právnická osoba mohou jednotlivě nebo společně zřizovat nadace (fondy) k obecně prospěšným cílům, zejména za účelem rozvoje duchovních hodnot, ochrany lidských práv nebo jiných humanitních cílů, k ochraně a tvorbě životního prostředí, zachování přírodních hodnot i ochraně kulturních památek.
-
-(2) Fyzická osoba může nadaci zřídit i závětí.
-
-(3) Nadace je právnickou osobou; vzniká registrací u příslušného státního orgánu.
-
-###### § 20c
-
-Zřizovatel vydává statut nadace, který obsahuje zejména
-
-a) název a sídlo nadace,
-
-b) cíl, který bude nadací podporován,
-
-c) zdroje nadace,
-
-d) způsoby použití prostředků nadace a komu je lze poskytnout,
-
-e) určení správce nadace a kdo ji zastupuje v právních vztazích,
-
-f) způsob majetkového vypořádání při zániku nadace.
-
-###### § 20d
-
-Prostředky poskytnuté z nadace jsou účelově vázány a ten, komu byly poskytnuty, je povinen použít je podle stanovených podmínek; jinak může správce nadace požadovat jejich vrácení nebo náhradu.
-
-###### § 20e
-
-(1) Na zrušení a zánik nadace se použije přiměřeně § 20a.
-
-(2) Podrobnější úpravu o nadacích (fondech) stanoví zákon Federálního shromáždění.
-
 **Zájmová sdružení právnických osob**
 
 ###### § 20f
