@@ -72,9 +72,9 @@ Všichni vlastníci mají stejná práva a povinnosti a poskytuje se jim stejná
 
 (1) Převádí-li se movitá věc na základě smlouvy, nabývá se vlastnictví převzetím věci, není-li právním předpisem stanoveno nebo účastníky dohodnuto jinak.
 
-(2) Převádí-li se nemovitá věc na základě smlouvy, nabývá se vlastnictví vkladem do katastru nemovitostí podle zvláštních předpisů, pokud zvláštní zákon nestanoví jinak.<sup>2a)</sup>
+(2) Převádí-li se nemovitá věc na základě smlouvy, nabývá se vlastnictví vkladem do katastru nemovitostí podle zvláštních předpisů, pokud zvláštní zákon nestanoví jinak.<sup>2b)</sup>
 
-(3) Převádí-li se na základě smlouvy nemovitá věc, která není předmětem evidence v katastru nemovitostí,<sup>2b)</sup> nabývá se vlastnictví okamžikem účinnosti této smlouvy.
+(3) Převádí-li se na základě smlouvy nemovitá věc, která není předmětem evidence v katastru nemovitostí,<sup>2c)</sup> nabývá se vlastnictví okamžikem účinnosti této smlouvy.
 
 ###### § 134 – Vydržení
 
