@@ -2,8 +2,8 @@
 
 ze dne 26. února 1964
 
-> **Znění účinné od 1. 7. 2000** · poslední změna: 103/2000 Sb.  
-> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/2000-07-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
+> **Znění účinné od 1. 10. 2000** · poslední změna: 159/1999 Sb., 227/2000 Sb.  
+> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/2000-10-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
 
 Federální shromáždění České a Slovenské Federativní Republiky se usneslo na tomto zákoně:
 
@@ -15,7 +15,7 @@ Federální shromáždění České a Slovenské Federativní Republiky se usnes
 | [ČÁST DRUHÁ – Věcná práva](cast-2-vecna-prava.md) | § 123 – § 151v |
 | [ČÁST ŠESTÁ – ODPOVĚDNOST ZA ŠKODU A ZA BEZDŮVODNÉ OBOHACENÍ](cast-6-odpovednost-za-skodu-a-za-bezduvodne-obohaceni.md) | § 415 – § 459 |
 | [ČÁST SEDMÁ – Dědění](cast-7-dedeni.md) | § 460 – § 487 |
-| [ČÁST OSMÁ – ZÁVAZKOVÉ PRÁVO](cast-8-zavazkove-pravo.md) | § 488 – § 852 |
+| [ČÁST OSMÁ – ZÁVAZKOVÉ PRÁVO](cast-8-zavazkove-pravo.md) | § 488 – § 852k |
 | [ČÁST DEVÁTÁ – ZÁVĚREČNÁ, PŘECHODNÁ A ZRUŠOVACÍ USTANOVENÍ](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md) | § 853 – § 879c |
 | [Poznámky pod čarou](poznamky-pod-carou.md) | |
 
@@ -70,6 +70,7 @@ Federální shromáždění České a Slovenské Federativní Republiky se usnes
 - [Hlava osmnáctá – SÁZKA A HRA](cast-8-zavazkove-pravo.md#hlava-osmnáctá--sázka-a-hra)
 - [Hlava devatenáctá – VEŘEJNÁ SOUTĚŽ](cast-8-zavazkove-pravo.md#hlava-devatenáctá--veřejná-soutěž)
 - [Hlava dvacátá – VEŘEJNÝ PŘÍSLIB](cast-8-zavazkove-pravo.md#hlava-dvacátá--veřejný-příslib)
+- [Hlava dvacátá první – CESTOVNÍ SMLOUVA](cast-8-zavazkove-pravo.md#hlava-dvacátá-první--cestovní-smlouva)
 
 ### [ČÁST DEVÁTÁ – ZÁVĚREČNÁ, PŘECHODNÁ A ZRUŠOVACÍ USTANOVENÍ](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md)
 

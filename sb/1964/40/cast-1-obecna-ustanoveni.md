@@ -338,7 +338,7 @@ Neplatný je právní úkon, který svým obsahem nebo účelem odporuje zákonu
 
 (2) Písemně uzavřená dohoda může být změněna nebo zrušena pouze písemně.
 
-(3) Písemný právní úkon je platný, je-li podepsán jednající osobou; činí-li právní úkon více osob, nemusí být jejich podpisy na téže listině, ledaže právní předpis stanoví jinak. Podpis může být nahrazen mechanickými prostředky v případech, kdy je to obvyklé.
+(3) Písemný právní úkon je platný, je-li podepsán jednající osobou; činí-li právní úkon více osob, nemusí být jejich podpisy na téže listině, ledaže právní předpis stanoví jinak. Podpis může být nahrazen mechanickými prostředky v případech, kdy je to obvyklé. Je-li právní úkon učiněn elektronickými prostředky, může být podepsán elektronicky podle zvláštních předpisů.
 
 (4) Písemná forma je zachována, je-li právní úkon učiněn telegraficky, dálnopisem nebo elektronickými prostředky, jež umožňují zachycení obsahu právního úkonu a určení osoby, která právní úkon učinila.
 
@@ -346,7 +346,7 @@ Neplatný je právní úkon, který svým obsahem nebo účelem odporuje zákonu
 
 ###### § 40a
 
-Jde-li o důvod neplatnosti právního úkonu podle ustanovení § 49a, 140, § 145 odst. 2, § 479, 589, § 701 odst. 1 a § 775, považuje se právní úkon za platný, pokud se ten, kdo je takovým úkonem dotčen, neplatnosti právního úkonu nedovolá. Neplatnosti se nemůže dovolávat ten, kdo ji sám způsobil. Totéž platí, nebyl-li právní úkon učiněn ve formě, kterou vyžaduje dohoda účastníků (§ 40). Je-li právní úkon v rozporu s obecně závazným právním předpisem o cenách, je neplatný pouze v rozsahu, ve kterém odporuje tomuto předpisu, jestliže se ten, kdo je takovým úkonem dotčen, neplatnosti dovolá.
+Jde-li o důvod neplatnosti právního úkonu podle ustanovení § 49a, 140, § 145 odst. 2, § 479, 589, § 701 odst. 1, § 775 a § 852b odst. 2 a 3, považuje se právní úkon za platný, pokud se ten, kdo je takovým úkonem dotčen, neplatnosti právního úkonu nedovolá. Neplatnosti se nemůže dovolávat ten, kdo ji sám způsobil. Totéž platí, nebyl-li právní úkon učiněn ve formě, kterou vyžaduje dohoda účastníků (§ 40). Je-li právní úkon v rozporu s obecně závazným právním předpisem o cenách, je neplatný pouze v rozsahu, ve kterém odporuje tomuto předpisu, jestliže se ten, kdo je takovým úkonem dotčen, neplatnosti dovolá.
 
 ###### § 41
 
