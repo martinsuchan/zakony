@@ -1734,17 +1734,13 @@ Vkladatel má právo na úroky nebo jiné majetkové výhody stanovené peněžn
 
 ###### § 782
 
-(1) Vkladní knížka může být vystavena na doručitele nebo na jméno.
-
-(2) Vkladní knížka na doručitele může být vystavena jen pro fyzickou osobu.
+Vkladní knížka může být vystavena pouze na jméno.
 
 ###### § 783
 
 (1) Bez předložení vkladní knížky nelze s vkladem nakládat.
 
-(2) S vkladem na vkladní knížce na doručitele je oprávněn nakládat každý, kdo ji předloží.
-
-(3) S vkladem na vkladní knížce na jméno je oprávněn nakládat ten, na jehož jméno, příjmení, adresu a datum narození nebo identifikační znak právnické osoby je vkladní knížka vystavena. S vkladem na cestovní vkladní knížce je však ve stanovených případech oprávněn nakládat každý, kdo předloží vkladní knížku a průkazní lístek.
+(2) S vkladem na vkladní knížce na jméno je oprávněn nakládat ten, na jehož jméno, příjmení, adresu a datum narození nebo identifikační znak právnické osoby je vkladní knížka vystavena. S vkladem na cestovní vkladní knížce je však ve stanovených případech oprávněn nakládat každý, kdo předloží vkladní knížku a průkazní lístek.
 
 ###### § 784
 
@@ -1762,13 +1758,15 @@ Jestliže vkladatel po dvacet let s vkladem nenakládal ani nepředložil vkladn
 
 (1) Vkladní list je potvrzením peněžního ústavu o pevném jednorázovém vkladu. Výše vkladu je uvedena na vkladním listu. Jinak se na vkladní list vztahují přiměřeně ustanovení tohoto zákona o vkladních knížkách.
 
-(2) Vkladní list je cenný papír.
+(2) Vkladní list může být vystaven pouze na jméno.
 
 ###### § 787 – Další formy vkladů
 
 (1) Peněžní ústav může sjednat s vkladatelem i jiné formy vkladů.
 
 (2) Pokud není sjednáno něco jiného, vztahují se na tyto jiné formy vkladů přiměřeně ustanovení o vkladních knížkách a vkladních listech.
+
+(3) Jiné formy vkladů mohou být sjednány pouze na jméno.
 
 ## Hlava patnáctá – POJISTNÉ SMLOUVY
 

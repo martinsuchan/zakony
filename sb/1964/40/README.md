@@ -2,8 +2,8 @@
 
 ze dne 26. února 1964
 
-> **Znění účinné od 1. 10. 2000** · poslední změna: 159/1999 Sb., 227/2000 Sb.  
-> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/2000-10-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
+> **Znění účinné od 1. 1. 2001** · poslední změna: 367/2000 Sb.  
+> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/2001-01-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
 
 Federální shromáždění České a Slovenské Federativní Republiky se usneslo na tomto zákoně:
 
@@ -12,11 +12,11 @@ Federální shromáždění České a Slovenské Federativní Republiky se usnes
 | Část | Ustanovení |
 |---|---|
 | [ČÁST PRVNÍ – OBECNÁ USTANOVENÍ](cast-1-obecna-ustanoveni.md) | § 1 – § 122 |
-| [ČÁST DRUHÁ – Věcná práva](cast-2-vecna-prava.md) | § 123 – § 151v |
+| [ČÁST DRUHÁ – Věcná práva](cast-2-vecna-prava.md) | § 123 – § 180 |
 | [ČÁST ŠESTÁ – ODPOVĚDNOST ZA ŠKODU A ZA BEZDŮVODNÉ OBOHACENÍ](cast-6-odpovednost-za-skodu-a-za-bezduvodne-obohaceni.md) | § 415 – § 459 |
 | [ČÁST SEDMÁ – Dědění](cast-7-dedeni.md) | § 460 – § 487 |
 | [ČÁST OSMÁ – ZÁVAZKOVÉ PRÁVO](cast-8-zavazkove-pravo.md) | § 488 – § 852k |
-| [ČÁST DEVÁTÁ – ZÁVĚREČNÁ, PŘECHODNÁ A ZRUŠOVACÍ USTANOVENÍ](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md) | § 853 – § 879c |
+| [ČÁST DEVÁTÁ – ZÁVĚREČNÁ, PŘECHODNÁ A ZRUŠOVACÍ USTANOVENÍ](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md) | § 853 – § 879e |
 | [Poznámky pod čarou](poznamky-pod-carou.md) | |
 
 ### [ČÁST PRVNÍ – OBECNÁ USTANOVENÍ](cast-1-obecna-ustanoveni.md)
@@ -25,6 +25,7 @@ Federální shromáždění České a Slovenské Federativní Republiky se usnes
 - [Hlava druhá – ÚČASTNÍCI OBČANSKOPRÁVNÍCH VZTAHŮ](cast-1-obecna-ustanoveni.md#hlava-druhá--účastníci-občanskoprávních-vztahů)
 - [Hlava třetí – ZASTOUPENÍ](cast-1-obecna-ustanoveni.md#hlava-třetí--zastoupení)
 - [Hlava čtvrtá – PRÁVNÍ ÚKONY](cast-1-obecna-ustanoveni.md#hlava-čtvrtá--právní-úkony)
+- [Hlava pátá – SPOTŘEBITELSKÉ SMLOUVY](cast-1-obecna-ustanoveni.md#hlava-pátá--spotřebitelské-smlouvy)
 - [Hlava osmá – PROMLČENÍ](cast-1-obecna-ustanoveni.md#hlava-osmá--promlčení)
 - [Hlava devátá – VYMEZENÍ NĚKTERÝCH POJMŮ](cast-1-obecna-ustanoveni.md#hlava-devátá--vymezení-některých-pojmů)
 
@@ -33,6 +34,7 @@ Federální shromáždění České a Slovenské Federativní Republiky se usnes
 - [Hlava první – VLASTNICKÉ PRÁVO](cast-2-vecna-prava.md#hlava-první--vlastnické-právo)
 - [Hlava druhá – SPOLUVLASTNICTVÍ A SPOLEČNÉ JMĚNÍ](cast-2-vecna-prava.md#hlava-druhá--spoluvlastnictví-a-společné-jmění)
 - [Hlava třetí – PRÁVA K CIZÍM VĚCEM](cast-2-vecna-prava.md#hlava-třetí--práva-k-cizím-věcem)
+- [Hlava třetí A – PRÁVO ZÁSTAVNÍ A ZADRŽOVACÍ](cast-2-vecna-prava.md#hlava-třetí-a--právo-zástavní-a-zadržovací)
 
 ### [ČÁST ŠESTÁ – ODPOVĚDNOST ZA ŠKODU A ZA BEZDŮVODNÉ OBOHACENÍ](cast-6-odpovednost-za-skodu-a-za-bezduvodne-obohaceni.md)
 
@@ -82,3 +84,4 @@ Federální shromáždění České a Slovenské Federativní Republiky se usnes
 - [Hlava šestá](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md#hlava-šestá)
 - [HLAVA SEDMÁ – PŘECHODNÁ USTANOVENÍ K ÚPRAVÁM ÚČINNÝM OD 1. LEDNA 1995 (zákon č. 267/1994 Sb.)](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md#hlava-sedmá--přechodná-ustanovení-k-úpravám-účinným-od-1-ledna-1995-zákon-č-2671994-sb)
 - [Hlava osmá – Přechodná ustanovení k úpravám účinným od 1. července 2000 (zákon č. 103/2000 Sb.)](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md#hlava-osmá--přechodná-ustanovení-k-úpravám-účinným-od-1-července-2000-zákon-č-1032000-sb)
+- [Hlava devátá – Přechodná ustanovení k úpravám účinným od 1. ledna 2001](cast-9-zaverecna-prechodna-a-zrusovaci-ustanoveni.md#hlava-devátá--přechodná-ustanovení-k-úpravám-účinným-od-1-ledna-2001)
