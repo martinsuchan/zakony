@@ -22,3 +22,11 @@ Zákon SNR č. 266/1992 Sb., o katastru nemovitostí Slovenské republiky.
 <sup>6)</sup> Zákon č. 116/1990 Sb., o nájmu a podnájmu nebytových prostor.
 
 <sup>7)</sup> § 11 odst. 3 zákona č. 158/1989 Sb., o bankách a spořitelnách.
+
+<sup>8)</sup> § 1 odst. 1 a 2 zákona č. 159/1999 Sb., o některých podmínkách podnikání v oblasti cestovního ruchu a o změně zákona č. 40/1964 Sb., občanský zákoník, ve znění pozdějších předpisů, a zákona č. 455/1991 Sb., o živnostenském podnikání (živnostenský zákon), ve znění pozdějších předpisů.
+
+<sup>9)</sup> § 6 zákona č. 159/1999 Sb.
+
+<sup>10)</sup> § 10 odst. 1 zákona č. 159/1999 Sb.
+
+<sup>11)</sup> § 3 zákona č. 159/1999 Sb.
