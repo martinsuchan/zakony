@@ -344,7 +344,7 @@ Na podzástavní právo se použijí přiměřeně ustanovení o právu zástavn
 
 (2) Zadržovací právo nemá ten, jemuž oprávněná osoba při předání věci uložila, aby s ní naložil způsobem, který je neslučitelný s výkonem zadržovacího práva.
 
-(3) Je-li však prohlášen konkurs, nebo při výkonu rozhodnutí zjištěna platební neschopnost dlužníka, má věřitel zadržovací právo i k zajištění pohledávky dosud nesplatné a bez ohledu na to, zda bylo věřiteli uloženo naložit s věcí způsobem neslučitelným s výkonem zadržovacího práva.
+(3) Není-li dlužník schopen po delší dobu plnit své splatné závazky, má věřitel zadržovací právo i k zajištění pohledávky dosud nesplatné a bez ohledu na to, že mu dlužníkem bylo uloženo naložit s věcí způsobem neslučitelným s výkonem zadržovacího práva.
 
 (4) Věřitel je povinen bez zbytečného odkladu vyrozumět dlužníka o zadržení věci a jeho důvodech.
 
