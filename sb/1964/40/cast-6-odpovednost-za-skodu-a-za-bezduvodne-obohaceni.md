@@ -214,7 +214,7 @@ Náhrada za ztrátu na důchodu náleží v částce rovnající se rozdílu mez
 
 (1) Při škodě na zdraví se hradí též účelné náklady spojené s léčením.
 
-(2) Při usmrcení se hradí též přiměřené náklady spojené s pohřbem, pokud nebyly uhrazeny pohřebným poskytnutým podle předpisů o nemocenském pojištění.
+(2) Při usmrcení se hradí též přiměřené náklady spojené s pohřbem, pokud nebyly uhrazeny pohřebným poskytnutým podle zákona o státní sociální podpoře.
 
 (3) Náklady léčení a náklady pohřbu se hradí tomu, kdo je vynaložil.
 
