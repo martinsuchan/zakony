@@ -232,6 +232,14 @@ Zrušují se:
 
 Podrobnější předpisy k provedení občanského zákoníku vydají příslušná ministerstva a ostatní ústřední orgány státní správy. Vláda České republiky a vláda Slovenské republiky mohou vydat podrobnější předpisy k provedení občanského zákoníku, jde-li o věci, které patří do působnosti České republiky a do působnosti Slovenské republiky.
 
+## HLAVA SEDMÁ – PŘECHODNÁ USTANOVENÍ K ÚPRAVÁM ÚČINNÝM OD 1. LEDNA 1995 (zákon č. 267/1994 Sb.)
+
+###### § 879b
+
+(1) Smlouvy o nájmu bytů uzavřené platně i v jiné než písemné formě jsou platné i nadále.
+
+(2) Ustanovení § 712 odst. 2 čtvrté věty se vztahují na nájemní smlouvy uzavřené po účinnosti tohoto zákona.
+
 ---
 
 Novotný v. r.

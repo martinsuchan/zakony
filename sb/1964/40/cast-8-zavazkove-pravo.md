@@ -1128,7 +1128,7 @@ Uplatňuje-li třetí osoba k věci práva, jež jsou neslučitelná s právy n�
 
 ###### § 685
 
-(1) Nájem bytu vzniká nájemní smlouvou, kterou pronajímatel přenechává nájemci za nájemné byt do užívání, a to buď na dobu určitou, nebo bez určení doby užívání; nájemní smlouva zpravidla obsahuje i popis příslušenství a popis stavu bytu. Nájem bytu je chráněn; nedojde-li k dohodě, lze jej vypovědět jen z důvodů stanovených v zákoně.
+(1) Nájem bytu vzniká nájemní smlouvou, kterou pronajímatel přenechává nájemci za nájemné byt do užívání, a to na dobu určitou nebo bez určení doby užívání. Nájem bytu je chráněn; pronajímatel jej může vypovědět jen z důvodů stanovených v zákoně.
 
 (2) Nájemní smlouvu o nájmu družstevního bytu lze uzavřít za podmínek upravených ve stanovách bytového družstva.
 
@@ -1136,7 +1136,7 @@ Uplatňuje-li třetí osoba k věci práva, jež jsou neslučitelná s právy n�
 
 ###### § 686
 
-(1) Nájemní smlouva musí obsahovat označení předmětu a rozsahu užívání, výši nájemného a výši úhrady za plnění spojená s užíváním bytu nebo způsob jejich výpočtu. Měla by též obsahovat i popis příslušenství a popis stavu bytu. Nebyla-li nájemní smlouva uzavřena písemně, vyhotoví se o jejím obsahu zápis.
+(1) Nájemní smlouva musí obsahovat označení bytu, jeho příslušenství, rozsah jejich užívání a způsob výpočtu nájemného a úhrady za plnění spojená s užíváním bytu nebo jejich výši. Nájemní smlouva musí mít písemnou formu.
 
 (2) Není-li doba nájmu dohodnuta, má se za to, že smlouva o nájmu byla uzavřena na dobu neurčitou.
 
@@ -1172,13 +1172,15 @@ Nesplní-li pronajímatel svoji povinnost odstranit závady bránící řádném
 
 (2) Nepostará-li se nájemce o včasné provedení drobných oprav a běžnou údržbu bytu, má pronajímatel právo učinit tak po předchozím upozornění nájemce na svůj náklad sám a požadovat od něj náhradu.
 
+(3) Nájemce je povinen po předchozí písemné výzvě umožnit pronajímateli nebo jím pověřené osobě, aby provedl instalaci a údržbu zařízení pro měření a regulaci tepla, teplé a studené vody, jakož i odpočet naměřených hodnot. Stejně je povinen umožnit přístup k dalším technickým zařízením, pokud jsou součástí bytu a patří pronajímateli.
+
 ###### § 693
 
 Nájemce je povinen odstranit závady a poškození, které způsobil v domě sám nebo ti, kdo s ním bydlí. Nestane-li se tak, má pronajímatel právo po předchozím upozornění nájemce závady a poškození odstranit a požadovat od nájemce náhradu.
 
 ###### § 694
 
-Nájemce nesmí provádět stavební úpravy ani jinou podstatnou změnu v bytě bez souhlasu pronajímatele, a to ani na svůj náklad.
+Nájemce nesmí provádět stavební úpravy ani jinou podstatnou změnu v bytě bez souhlasu pronajímatele, a to ani na svůj náklad. V případě porušení této povinnosti je pronajímatel oprávněn požadovat, aby nájemce provedené úpravy a změny bez odkladu odstranil.
 
 ###### § 695
 
@@ -1258,7 +1260,7 @@ Právo na slevu z nájemného nebo z úhrady za plnění poskytovaná s užívá
 
 ###### § 706
 
-(1) Jestliže nájemce zemře a nejde-li o byt ve společném nájmu manželů, stávají se nájemci (společnými nájemci) jeho děti, vnuci, rodiče, sourozenci, zeť a snacha, kteří s ním žili v den jeho smrti ve společné domácnosti a nemají vlastní byt. Nájemci (společnými nájemci) se stávají také ti, kteří pečovali o společnou domácnost zemřelého nájemce nebo na něho byli odkázáni výživou, jestliže s ním žili ve společné domácnosti aspoň po dobu tří let před jeho smrtí a nemají vlastní byt.
+(1) Jestliže nájemce zemře a nejde-li o byt ve společném nájmu manželů, stávají se nájemci (společnými nájemci) jeho děti, vnuci, rodiče, sourozenci, zeť a snacha, kteří prokáží, že s ním žili v den jeho smrti ve společné domácnosti a nemají vlastní byt. Nájemci (společnými nájemci) se stávají také ti, kteří pečovali o společnou domácnost zemřelého nájemce nebo na něho byli odkázáni výživou, jestliže prokáží, že s ním žili ve společné domácnosti aspoň po dobu tří let před jeho smrtí a nemají vlastní byt.
 
 (2) Jestliže zemře nájemce družstevního bytu a nejde-li o byt ve společném nájmu manželů, přechází smrtí nájemce jeho členství v družstvu a nájem bytu na toho dědice, kterému připadl členský podíl.
 
@@ -1276,7 +1278,7 @@ Ustanovení § 706 odst. 1 a § 707 odst. 1 platí i v případě, jestliže ná
 
 ###### § 709
 
-Ustanovení § 703 až 708 neplatí pro byty trvale určené jako byty služební, pro byty zvláštního určení a pro byty v domech zvláštního určení.
+Ustanovení § 703 až 708 neplatí pro byty služební, pro byty zvláštního určení a pro byty v domech zvláštního určení.
 
 **Zánik nájmu bytu**
 
@@ -1286,7 +1288,7 @@ Ustanovení § 703 až 708 neplatí pro byty trvale určené jako byty služebn�
 
 (2) V případě, že nájem bytu byl sjednán na určitou dobu, skončí také uplynutím této doby.
 
-(3) V písemné výpovědi musí být uvedena lhůta, kdy má nájem skončit, a to nejméně tři měsíce tak, aby skončila ke konci kalendářního měsíce; není-li lhůta uvedena, skončí nájem bytu posledním dnem měsíce následujícího po měsíci, v němž výpověď došla druhému účastníkovi.
+(3) V písemné výpovědi musí být uvedena lhůta, kdy má nájem skončit, a to nejméně tři měsíce tak, aby skončila ke konci kalendářního měsíce.
 
 ###### § 711
 
@@ -1294,7 +1296,7 @@ Ustanovení § 703 až 708 neplatí pro byty trvale určené jako byty služebn�
 
 a) potřebuje-li pronajímatel byt pro sebe, manžela, pro své děti, vnuky, zetě nebo snachu, své rodiče nebo sourozence;
 
-b) jestliže nájemce přestal vykonávat práci, ke které je nájem služebního bytu vázán, a pronajímatel potřebuje byt pro jiného nájemce, který bude tuto práci vykonávat;
+b) jestliže nájemce přestal vykonávat práci pro pronajímatele a pronajímatel potřebuje služební byt pro jiného nájemce, který pro něho bude pracovat;
 
 c) jestliže nájemce nebo ti, kdo s ním bydlí, přes písemnou výstrahu hrubě porušují dobré mravy v domě;
 
@@ -1306,7 +1308,7 @@ f) jde-li o byt, který souvisí stavebně s prostory určenými k provozování
 
 g) má-li nájemce dva nebo více bytů, vyjma případů, že na něm nelze spravedlivě požadovat, aby užíval pouze jeden byt;
 
-h) neužívá-li nájemce byt bez vážných důvodů,
+h) neužívá-li nájemce byt bez vážných důvodů a nebo ho bez závažných důvodů užívá jen občas;
 
 i) jde-li o byt zvláštního určení nebo o byt v domě zvláštního určení a nájemce není zdravotně postižená osoba.
 
@@ -1316,33 +1318,37 @@ i) jde-li o byt zvláštního určení nebo o byt v domě zvláštního určení
 
 (4) Jde-li o byt zvláštního určení nebo o byt v domě zvláštního určení, lze vypovědět nájem podle odstavce 1 jen po předchozím souhlasu toho, kdo svým nákladem takový byt zřídil, nebo jeho právního nástupce nebo souhlasu příslušného orgánu republiky, který podle zákonů národních rad uzavření smlouvy o jeho nájmu doporučil.
 
+(5) Jestliže pronajímatel bez vážných důvodů nevyužil vyklizeného bytu k účelu, pro který soud k výpovědi nájmu přivolil, může soud na návrh nájemce rozhodnout, že pronajímatel je povinen dodatečně uhradit nájemci, který byt uvolnil, stěhovací náklady a další náklady spojené s potřebnou úpravou náhradního bytu. Soud může dále uložit pronajímateli, aby nájemci uhradil rozdíl ve výši nájemného z dosavadního bytu a z bytu náhradního, až za dobu pěti let, počínaje měsícem, v němž se nájemce přestěhoval do náhradního bytu, nejdéle však do doby, kdy nájemce ukončil nájem náhradního bytu. Právo nájemce na úhradu rozdílu v nájemném se v období pěti let nepromlčí. Jiné nároky nájemce nejsou tím dotčeny.
+
 **Bytové náhrady**
 
 ###### § 712
 
 (1) Bytovými náhradami jsou náhradní byt a náhradní ubytování.
 
-(2) Náhradním bytem je byt, který podle velikosti a vybavení zajišťuje lidsky důstojné ubytování nájemce a členů jeho domácnosti. Skončil-li nájemní poměr výpovědí pronajímatele z důvodů podle § 711 odst. 1 písm. a), b), e) nebo f), má nájemce právo na náhradní byt, který je podle místních podmínek zásadně rovnocenný bytu, který má vyklidit (přiměřený náhradní byt). Skončil-li však nájemní poměr výpovědí pronajímatele z důvodů podle § 711 odst. 1 písm. c) nebo d), lze jako náhradní byt poskytnout i byt o menší podlahové ploše, nižší kvalitě a méně vybavený, popřípadě i byt mimo obec, než je vyklizovaný byt; nejde-li o rodinu s nezletilými dětmi, lze v těchto případech poskytnout i náhradní ubytování.
+(2) Náhradním bytem je byt, který podle velikosti a vybavení zajišťuje lidsky důstojné ubytování nájemce a členů jeho domácnosti. Skončil-li nájemní poměr výpovědí pronajímatele z důvodů podle § 711 odst. 1 písm. a), b), e), f) a i), má nájemce právo na náhradní byt, který je podle místních podmínek zásadně rovnocenný bytu, který má vyklidit (přiměřený náhradní byt). Soud může z důvodů zvláštního zřetele hodných rozhodnout, že nájemce má právo na náhradní byt o menší podlahové ploše než vyklizovaný byt. Skončil-li nájemní poměr výpovědí pronajímatele z důvodů podle § 711 odst. 1 písm. b) a nájemce přestal vykonávat práci pro pronajímatele bez vážných důvodů, stačí při vyklizení poskytnout přístřeší; soud může rozhodnout, že z důvodů zvláštního zřetele hodných má nájemce právo na náhradní byt o menší podlahové ploše, nižší kvalitě a méně vybavený, popřípadě i byt mimo obec, než je vyklizovaný byt, nebo právo na náhradní ubytování.
 
-(3) Náhradním ubytováním se rozumí byt o jedné místnosti nebo pokoj ve svobodárně nebo podnájem v zařízené nebo nezařízené části bytu jiného nájemce. Jde-li o samotnou osobu, je náhradním ubytováním pro nájemce, jemuž skončil nájemní poměr výpovědí pronajímatele z důvodů podle § 711 odst. 1 písm. c) nebo d), i společné užívání bytu o jedné místnosti nebo pokoje ve svobodárně nebo podnájmu v zařízené nebo nezařízené části bytu jiného nájemce.
+(3) V případech podle § 705 odst. 2 věty prvé postačí rozvedenému manželovi, který je povinen byt vyklidit, poskytnout náhradní ubytování; soud však z důvodů zvláštního zřetele hodných rozhodne, že rozvedený manžel má právo na náhradní byt. V případech podle § 705 odst. 1 a odst. 2 věta druhá má rozvedený manžel právo na náhradní byt; soud může, jsou-li proto důvody zvláštního zřetele hodné, rozhodnout, že rozvedený manžel má právo jen na náhradní ubytování.
 
-(4) V případech podle § 705 odst. 2 věty prvé postačí rozvedenému manželovi, který je povinen byt vyklidit, poskytnout náhradní ubytování; soud však z důvodů zvláštního zřetele hodných rozhodne, že rozvedený manžel má právo na náhradní byt.
+(4) Náhradním ubytováním se rozumí byt o jedné místnosti nebo pokoj ve svobodárně nebo podnájem v zařízené nebo nezařízené části bytu jiného nájemce.
 
-(5) Skončil-li nájemní poměr výpovědí pronajímatele podle § 711 odst. 1 písm. d) a nejde-li o rodinu s nezletilými dětmi, stačí při vyklizení poskytnout přístřeší, rozhodne-li tak soud z důvodů zvláštního zřetele hodných. Přístřeším se rozumí provizorium do doby, než si nájemce opatří řádné ubytování a prostor k uskladnění jeho bytového zařízení a ostatních věcí domácí a osobní potřeby. Nájemce nemá rovněž právo ani na náhradní byt ani na náhradní ubytování, skončil-li nájemní poměr výpovědí pronajímatele podle § 711 odst. 1 písm. g) nebo h); i v těchto případech stačí poskytnout nájemci přístřeší.
+(5) Skončil-li nájemní poměr výpovědí pronajímatele podle § 711 odst. 1 písm. c), d), g) a h), stačí při vyklizení poskytnout přístřeší. Jde-li o rodinu s nezletilými dětmi a skončil-li nájemní poměr výpovědí pronajímatele podle § 711 odst. 1 písm. c) a d), může soud, jsou-li pro to důvody zvláštního zřetele hodné, rozhodnout, že nájemce má právo na náhradní ubytování, popřípadě na náhradní byt. Přístřeším se rozumí provizorium do doby, než si nájemce opatří řádné ubytování a prostor k uskladnění jeho bytového zařízení a ostatních věcí domácí a osobní potřeby.
 
-(6) Nestanoví-li zákon jinak, nájemce (společný nájemce) není povinen se z bytu vystěhovat a byt vyklidit, dokud pro něj není zajištěna odpovídající bytová náhrada; společní nájemci mají právo jen na jednu bytovou náhradu. V případech podle § 705 odst. 1 a odst. 2 věta druhá může soud, jsou-li pro to důvody zvláštního zřetele hodné, rozhodnout, že rozvedený manžel má právo jen na náhradní ubytování.
+(6) Pokud má nájemce právo na bytovou náhradu, není tento nájemce povinen se z bytu vystěhovat a byt vyklidit, dokud pro něj není odpovídající bytová náhrada zajištěna; společní nájemci mají nárok jen na jednu bytovou náhradu.
 
-(7) V případě skončení nájmu dohodnutého na dobu určitou nemá nájemce právo na náhradní byt ani na náhradní ubytování; nájemci stačí při vyklizení poskytnout přístřeší. Zákony národních rad mohou stanovit, kdy i v těchto případech náleží nájemci právo na bytovou náhradu.
+###### § 712a
+
+V období mezi skončením nájemního poměru a posledním dnem lhůty k vyklizení bytu mají pronajímatel a osoba, jejíž nájemní poměr skončil, práva a povinnosti v rozsahu odpovídajícím ustanovením § 687 až 699 a přiměřeně § 700 až § 702 odst. 1.
 
 ###### § 713
 
-(1) Jestliže služební byt po smrti nájemce nebo po rozvodu jeho manželství užívají dále manžel, popřípadě osoby uvedené v § 706 odst. 1, nejsou povinny se z bytu vystěhovat, dokud jim není zajištěn přiměřený náhradní byt, nestačí-li podle zvláštního zákona poskytnutí náhradního ubytování. To platí i v případě, jestliže nájemce služebního bytu opustí trvale společnou domácnost.
+(1) Jestliže služební byt po smrti nájemce nebo po rozvodu jeho manželství užívají dále manžel, popřípadě osoby uvedené v § 706 odst. 1, nejsou povinny se z bytu vystěhovat, dokud jim není zajištěn přiměřený náhradní byt. To platí i v případě, jestliže nájemce služebního bytu opustí trvale společnou domácnost. V odůvodněných případech soud může rozhodnout, že stačí náhradní byt o menší podlahové ploše, nižší kvalitě a méně vybavený, popřípadě i byt mimo obec, než je vyklizovaný byt nebo náhradní ubytování.
 
 (2) Ustanovení odstavce 1 se přiměřeně použije i na byty zvláštního určení a byty v domech zvláštního určení.
 
 ###### § 714
 
-Zánikem členství osoby v bytovém družstvu zanikne její nájem bytu. Nájemce družstevního bytu není povinen se z bytu vystěhovat, dokud mu není zajištěn přiměřený náhradní byt. Vrácení členského podílu se může člen domáhat teprve po vystěhování z bytu, a to ve lhůtě dané stanovami družstva.
+Zánikem členství osoby v bytovém družstvu zanikne její nájem bytu. Nájemce družstevního bytu není povinen se z bytu vystěhovat, pokud mu není zajištěna bytová náhrada za podmínek stanovených v § 712. Vrácení členského podílu se může člen domáhat teprve po vystěhování z bytu, a to ve lhůtě dané stanovami družstva.
 
 **Úprava práv nájemců při vzájemné výměně bytu**
 
@@ -1374,11 +1380,9 @@ Je-li nájemce povinen se z obytné místnosti vystěhovat, stačí mu poskytnou
 
 (1) Pronajatý byt nebo jeho část lze jinému přenechat do podnájmu na dobu určenou ve smlouvě o podnájmu nebo bez časového určení jen s písemným souhlasem pronajímatele. Porušení této povinnosti se považuje za porušení povinnosti podle § 711 odst. 1 písm. d). Smlouva o podnájmu upravuje podmínky skončení podnájmu, zejména možnost dát výpověď ze strany pronajímatele; nebylo-li dohodnuto jinak, platí, že podnájem lze vypovědět bez uvedení důvodů ve lhůtě podle § 710 odst. 3.
 
-(2) Nemůže-li nájemce ze závažných důvodů po delší dobu byt užívat a nesouhlasí-li pronajímatel bez závažných důvodů s tím, aby pronajatý byt nebo jeho část nájemce přenechal jinému do podnájmu, může soud na návrh nájemce rozhodnutím nahradit projev vůle pronajímatele.
+(2) Byl-li podnájem sjednán na určitou dobu, skončí také uplynutím této doby.
 
-(3) Byl-li podnájem sjednán na určitou dobu, skončí také uplynutím této doby.
-
-(4) Po skončení podnájmu podnájemce nemá právo na náhradní podnájem.
+(3) Po skončení podnájmu podnájemce nemá právo na náhradní podnájem.
 
 #### Oddíl sedmý – Nájem a podnájem nebytových prostor
 
