@@ -88,11 +88,15 @@ Všichni vlastníci mají stejná práva a povinnosti a poskytuje se jim stejná
 
 ###### § 135
 
-(1) Kdo najde ztracenou věc, je povinen ji vydat vlastníkovi. Není-li vlastník znám, je nálezce povinen odevzdat ji příslušnému státnímu orgánu. Nepřihlásí-li se o ni vlastník do jednoho roku od jejího odevzdání, připadá věc do vlastnictví státu.
+(1) Kdo najde ztracenou věc, je povinen ji vydat vlastníkovi. Není-li vlastník znám, je nálezce povinen odevzdat ji obci, na jejímž území k nálezu došlo. Nepřihlásí-li se o ni vlastník do 6 měsíců od jejího odevzdání, připadá věc do vlastnictví této obce.
 
 (2) Nálezce má právo na náhradu nutných výdajů a na nálezné, které tvoří deset procent ceny nálezu. Zvláštní právní předpis může jinak upravit oprávnění toho, kdo věc našel nebo ohlásil.
 
-(3) Ustanovení odstavců 1 a 2 platí přiměřeně i na věci skryté, jejichž vlastník není znám, a na věci opuštěné.
+(3) Přihlásí-li se vlastník věci, která byla odevzdána obci podle odstavce 1, před uplynutím lhůty 6 měsíců od jejího odevzdání obci, je vlastník věci povinen nahradit obci náklady, které jí v souvislosti s opatrováním věci vznikly.
+
+(4) Ustanovení odstavců 1 až 3 platí přiměřeně i na věci skryté, jejichž vlastník není znám, a na věci opuštěné.
+
+(5) Ustanovení odstavců 1 až 4 se nepoužije, stanoví-li zvláštní právní předpis<sup>2d)</sup> jinak.
 
 ###### § 135a
 
