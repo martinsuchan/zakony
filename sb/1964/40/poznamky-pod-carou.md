@@ -17,6 +17,8 @@ Zákon SNR č. 266/1992 Sb., o katastru nemovitostí Slovenské republiky.
 
 <sup>2d)</sup> Například § 14 odst. 7, § 15 odst. 3, § 715a odst. 3 obchodního zákoníku.
 
+<sup>2d)</sup> Například zákon č. 119/2002 Sb., o střelných zbraních a střelivu a o změně zákona č. 156/2000 Sb., o ověřování střelných zbraní, střeliva a pyrotechnických předmětů a o změně zákona č. 288/1995 Sb., o střelných zbraních a střelivu (zákon o střelných zbraních), ve znění zákona č. 13/1998 Sb., a zákona č. 368/1992 Sb., o správních poplatcích, ve znění pozdějších předpisů, a zákona č. 455/1991 Sb., o živnostenském podnikání (živnostenský zákon), ve znění pozdějších předpisů, (zákon o zbraních), ve znění pozdějších předpisů.
+
 <sup>3)</sup> Např. zákon č. 403/1990 Sb., o zmírnění následků některých majetkových křivd, ve znění pozdějších předpisů, zákon č. 87/1991 Sb., o mimosoudních rehabilitacích, zákon č. 229/1991 Sb., o úpravě vlastnických vztahů k půdě a jinému zemědělskému majetku.
 
 <sup>3a)</sup> § 175a až 175z občanského soudního řádu.
