@@ -6,14 +6,25 @@
 
 <sup>2)</sup> Zákon č. 129/2000 Sb., o krajích (krajské zřízení), ve znění pozdějších předpisů.
 
-<sup>2a)</sup> § 162a odst. 1 trestního zákona.
+<sup>2a)</sup> Směrnice Rady 85/577/EHS ze dne 20. prosince 1985 o ochraně spotřebitele v případě smluv uzavřených mimo obchodní prostory.\
+Směrnice Rady 93/13/EHS ze dne 5. dubna 1993 o nepřiměřených podmínkách ve spotřebitelských smlouvách.\
+Směrnice Evropského parlamentu a Rady 94/47/ES ze dne 26. října 1994 o ochraně nabyvatelů ve vztahu k některým aspektům smluv o nabytí práva k užívání nemovitostí na časový úsek.\
+Směrnice Evropského parlamentu a Rady 97/7/ES ze dne 20. května 1997 o ochraně spotřebitele v případě smluv uzavřených na dálku.\
+Směrnice Evropského parlamentu a Rady 2000/31/ES ze dne 8. června 2000 o některých právních aspektech služeb informační společnosti, zejména elektronického obchodu, na vnitřním trhu.\
+Směrnice Evropského parlamentu a Rady 2002/65/ES ze dne 23. září 2002 o uvádění finančních služeb pro spotřebitele na trh na dálku a o změně směrnice Rady 90/619/EHS a směrnic 97/7/ES a 98/27/ES.
 
-<sup>2b)</sup> Zákon č. 265/1992 Sb., o zápisech vlastnických a jiných věcných práv k nemovitostem.\
+<sup>2b)</sup> § 2, § 3 písm. bb), § 23 a 66 zákona č. 37/2004 Sb., o pojistné smlouvě a o změně souvisejících zákonů (zákon o pojistné smlouvě).
+
+<sup>2c)</sup> § 3 zákona č. 256/2004 Sb., o podnikání na kapitálovém trhu, ve znění zákona č. 56/2006 Sb.
+
+<sup>2d)</sup> § 162a odst. 1 trestního zákona.
+
+<sup>2e)</sup> Zákon č. 265/1992 Sb., o zápisech vlastnických a jiných věcných práv k nemovitostem.\
 Zákon SNR č. 266/1992 Sb., o katastru nemovitostí Slovenské republiky.
 
-<sup>2c)</sup> Zákon ČNR č. 344/1992 Sb., o katastru nemovitostí České republiky (katastrální zákon), ve znění zákona č. 89/1996 Sb.
+<sup>2d)</sup> Zákon ČNR č. 344/1992 Sb., o katastru nemovitostí České republiky (katastrální zákon), ve znění zákona č. 89/1996 Sb.
 
-<sup>2c)</sup> § 2 písm. c) zákona č. 480/2004 Sb., o některých službách informační společnosti a o změně některých zákonů (zákon o některých službách informační společnosti).
+<sup>2d)</sup> § 2 písm. c) zákona č. 480/2004 Sb., o některých službách informační společnosti a o změně některých zákonů (zákon o některých službách informační společnosti).
 
 <sup>2d)</sup> Například § 14 odst. 7, § 15 odst. 3, § 715a odst. 3 obchodního zákoníku.
 
