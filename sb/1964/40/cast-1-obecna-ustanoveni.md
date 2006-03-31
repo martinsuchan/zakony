@@ -636,7 +636,7 @@ h) sídlo zprostředkovatele, který je právnickou osobou, nebo bydliště zpro
 
 i) informace o tom, zda je dodavatel registrován v obchodním nebo jiném obdobném rejstříku a pokud je dodavatel registrován, pak informace o jeho registračním čísle nebo jiném odpovídajícím prostředku identifikace dodavatele v takovém rejstříku,
 
-j) název a sídlo orgánu odpovědného za výkon státního dozoru nad činností dodavatele, pokud dodavatel podniká na základě povolení.
+j) název a sídlo orgánu odpovědného za výkon dohledu nebo státního dozoru nad činností dodavatele, pokud dodavatel podniká na základě povolení.
 
 (3) Spotřebiteli musí být v souladu s odstavcem 1 poskytnuty tyto informace o poskytované finanční službě:
 
@@ -672,9 +672,9 @@ g) o jazyku, případně jazycích, ve kterých bude dodavatel se souhlasem spot
 
 (5) Spotřebiteli musí být v souladu s odstavcem 1 poskytnuty tyto informace o možných způsobech nápravy porušení povinností ze smlouvy o finančních službách uzavírané na dálku:
 
-a) o existenci a způsobu mimosoudního vyřizování stížností spotřebitelů, včetně možnosti obrátit se se stížností na příslušný dozorový orgán,
+a) o existenci a způsobu mimosoudního vyřizování stížností spotřebitelů, včetně možnosti obrátit se se stížností na příslušný orgán dohledu,
 
-b) o existenci garančních fondů, zejména Garančního fondu obchodníků s cennými papíry, Fondu pojištění vkladů a Zajišťovacího fondu družstevních záložen.
+b) o existenci garančních fondů, zejména Garančního fondu obchodníků s cennými papíry a Fondu pojištění vkladů.
 
 (6) Z informací poskytnutých podle odstavců 2 až 5 musí být patrno, že slouží k obchodním účelům.
 
