@@ -94,19 +94,19 @@ d) trvale vede nezřízený život.
 
 ###### § 473
 
-(1) V první skupině dědí zůstavitelovy děti a manžel, každý z nich stejným dílem.
+(1) V první skupině dědí zůstavitelovy děti a manžel nebo partner,<sup>1a)</sup> každý z nich stejným dílem.
 
 (2) Nedědí-li některé dítě, nabývají jeho dědického podílu stejným dílem jeho děti. Jestliže nedědí ani tyto děti nebo některé z nich, dědí stejným dílem jejich potomci.
 
 ###### § 474
 
-(1) Nedědí-li zůstavitelovi potomci, dědí v druhé skupině manžel, zůstavitelovi rodiče a dále ti, kteří žili se zůstavitelem nejméně po dobu jednoho roku před jeho smrtí ve společné domácnosti a kteří z tohoto důvodu pečovali o společnou domácnost nebo byli odkázáni výživou na zůstavitele.
+(1) Nedědí-li zůstavitelovi potomci, dědí v druhé skupině manžel nebo partner,<sup>1a)</sup> zůstavitelovi rodiče a dále ti, kteří žili se zůstavitelem nejméně po dobu jednoho roku před jeho smrtí ve společné domácnosti a kteří z tohoto důvodu pečovali o společnou domácnost nebo byli odkázáni výživou na zůstavitele.
 
-(2) Dědici druhé skupiny dědí stejným dílem, manžel však vždy nejméně polovinu dědictví.
+(2) Dědici druhé skupiny dědí stejným dílem, manžel nebo partner<sup>1a)</sup> však vždy nejméně polovinu dědictví.
 
 ###### § 475
 
-(1) Nedědí-li manžel ani žádný z rodičů, dědí v třetí skupině stejným dílem zůstavitelovi sourozenci a ti, kteří žili se zůstavitelem nejméně po dobu jednoho roku před jeho smrtí ve společné domácnosti a kteří z tohoto důvodu pečovali o společnou domácnost nebo byli odkázáni výživou na zůstavitele.
+(1) Nedědí-li manžel, partner<sup>1a)</sup> ani žádný z rodičů, dědí v třetí skupině stejným dílem zůstavitelovi sourozenci a ti, kteří žili se zůstavitelem nejméně po dobu jednoho roku před jeho smrtí ve společné domácnosti a kteří z tohoto důvodu pečovali o společnou domácnost nebo byli odkázáni výživou na zůstavitele.
 
 (2) Nedědí-li některý ze sourozenců zůstavitele, nabývají jeho dědického podílu stejným dílem jeho děti.
 

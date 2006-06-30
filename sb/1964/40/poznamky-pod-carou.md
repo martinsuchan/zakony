@@ -4,6 +4,8 @@
 
 <sup>1)</sup> Např. § 261 odst. 2 obchodního zákoníku.
 
+<sup>1a)</sup> Zákon č. 115/2006 Sb., o registrovaném partnerství a o změně některých souvisejících zákonů.
+
 <sup>2)</sup> Zákon č. 129/2000 Sb., o krajích (krajské zřízení), ve znění pozdějších předpisů.
 
 <sup>2a)</sup> Směrnice Rady 85/577/EHS ze dne 20. prosince 1985 o ochraně spotřebitele v případě smluv uzavřených mimo obchodní prostory.\

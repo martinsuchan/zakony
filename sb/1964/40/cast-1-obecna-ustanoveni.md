@@ -90,7 +90,7 @@ Fyzická osoba má právo na ochranu své osobnosti, zejména života a zdraví,
 
 ###### § 15
 
-Po smrti fyzické osoby přísluší uplatňovat právo na ochranu její osobnosti manželu a dětem, a není-li jich, jejím rodičům.
+Po smrti fyzické osoby přísluší uplatňovat právo na ochranu její osobnosti manželu nebo partnerovi<sup>1a)</sup> a dětem, a není-li jich, jejím rodičům.
 
 ###### § 16
 
@@ -960,7 +960,7 @@ Domácnost tvoří fyzické osoby, které spolu trvale žijí a společně uhraz
 
 ###### § 116
 
-Osobou blízkou je příbuzný v řadě přímé, sourozenec a manžel; jiné osoby v poměru rodinném nebo obdobném se pokládají za osoby sobě navzájem blízké, jestliže by újmu, kterou utrpěla jedna z nich, druhá důvodně pociťovala jako újmu vlastní.
+Osobou blízkou je příbuzný v řadě přímé, sourozenec a manžel, partner;<sup>1a)</sup> jiné osoby v poměru rodinném nebo obdobném se pokládají za osoby sobě navzájem blízké, jestliže by újmu, kterou utrpěla jedna z nich, druhá důvodně pociťovala jako újmu vlastní.
 
 ###### § 117
 
