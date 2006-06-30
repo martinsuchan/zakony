@@ -1296,11 +1296,19 @@ Právo na slevu z nájemného nebo z úhrady za plnění poskytovaná s užívá
 
 (3) Při rozhodování o dalším nájmu bytu vezme soud zřetel zejména na zájmy nezletilých dětí a stanovisko pronajímatele.
 
+###### § 705a – Vztahy k nájemnímu bytu v registrovaném partnerství
+
+(1) Osoba, která uzavřela registrované partnerství<sup>1a)</sup> (dále jen „partnerství“), má po dobu trvání partnerství právo užívat byt, jenž je v nájmu druhého partnera a práva s tím spojená (§ 688).
+
+(2) Uzavřením partnerství nevzniká společný nájem bytu (družstevního bytu), jehož nájemcem je jeden z partnerů. Stejně tak společný nájem bytu nevzniká, pokud se stane jeden z partnerů<sup>1a)</sup> nájemcem bytu (družstevního bytu) za trvání partnerství. Ustanovení umožňující vznik společného nájmu bytu dohodou (§ 700) tím nejsou dotčena.
+
+(3) Zrušením, popřípadě vyslovením neplatnosti nebo neexistence partnerství, zaniká právo partnera<sup>1a)</sup>, který není nájemcem bytu, tento byt nadále užívat.
+
 **Přechod nájmu bytu**
 
 ###### § 706
 
-(1) Jestliže nájemce zemře a nejde-li o byt ve společném nájmu manželů, stávají se nájemci (společnými nájemci) jeho děti, rodiče, sourozenci, zeť a snacha, kteří prokáží, že s ním žili v den jeho smrti ve společné domácnosti a nemají vlastní byt.
+(1) Jestliže nájemce zemře a nejde-li o byt ve společném nájmu manželů, stávají se nájemci (společnými nájemci) jeho děti, partner,<sup>1a)</sup> rodiče, sourozenci, zeť a snacha, kteří prokáží, že s ním žili v den jeho smrti ve společné domácnosti a nemají vlastní byt.
 
 (2) Nájemci (společnými nájemci) se stávají také vnuci nájemce a ti, kteří pečovali o společnou domácnost zemřelého nájemce nebo na něho byli odkázáni výživou, jestliže prokáží, že s ním žili ve společné domácnosti nepřetržitě alespoň po dobu tří let před jeho smrtí a nemají vlastní byt. Jde-li o vnuky nájemce, může soud z důvodů zvláštního zřetele hodných rozhodnout, že se stávají nájemci, i když soužití ve společné domácnosti s nájemcem netrvalo tři léta. Jde-li o osoby, které nájemce do bytu přijal až po sjednání nájemní smlouvy, vztahuje se na tyto osoby ustanovení věty první pouze tehdy, jestliže se na tom nájemce a pronajímatel písemně dohodli; to neplatí, jde-li o vnuky nájemce.
 
