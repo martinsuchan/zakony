@@ -386,13 +386,13 @@ Ustanovení tohoto zákona se použijí pro zástavní právo k obchodnímu pod�
 
 ###### § 166
 
-(1) Ten, kdo tvrdí, že prodej zástavy ve veřejné dražbě není přípustný, musí své právo uplatnit žalobou u soudu podanou proti zástavnímu věřiteli na určení nepřípustnosti prodeje zástavy.
+(1) Ten, kdo tvrdí, že prodej zástavy ve veřejné dražbě není přípustný, musí své právo uplatnit žalobou u soudu podanou proti zástavnímu věřiteli a dražebníkovi na určení nepřípustnosti prodeje zástavy.
 
-(2) Žalobu podle odstavce 1 lze podat do 1 měsíce ode dne doručení oznámení o veřejné dražbě zákonem určeným osobám, nejpozději však přede dnem zahájení veřejné dražby.
+(2) Žalobu podle odstavce 1 lze podat do 1 měsíce ode dne doručení oznámení o veřejné dražbě zákonem určeným osobám, nejpozději však 7 dnů přede dnem zahájení veřejné dražby.
 
 (3) Veřejnou dražbu lze vykonat až po uplynutí lhůty uvedené v odstavci 2; je-li v této lhůtě podána žaloba podle odstavce 1, lze ji vykonat až poté, kdy bylo o této žalobě pravomocně rozhodnuto.
 
-(4) Ten, kdo podal bezdůvodně žalobu podle odstavce 1, je povinen nahradit zástavnímu věřiteli škodu, která mu vznikla oddálením prodeje zástavy za dobu od podání žaloby do dne rozhodnutí soudu prvního stupně ve věci, jestliže zástavní věřitel uplatnil právo na náhradu této škody v průběhu řízení o žalobě před soudem prvního stupně; na návrh zástavního věřitele může soud již v průběhu řízení rozhodnout o tom, že je povinen složit do úschovy u soudu zálohu až do výše možné náhrady škody.
+(4) Ten, kdo podal bezdůvodně žalobu podle odstavce 1, je povinen nahradit zástavnímu věřiteli škodu, která mu vznikla oddálením prodeje zástavy za dobu od podání žaloby do dne rozhodnutí soudu prvního stupně ve věci, jestliže zástavní věřitel uplatnil právo na náhradu této škody v průběhu řízení o žalobě před soudem prvního stupně; na návrh zástavního věřitele může soud již v průběhu řízení rozhodnout o tom, že je povinen složit do úschovy u soudu zálohu až do výše možné náhrady škody. Ustanovení první věty o zástavním věřiteli platí obdobně též pro dražebníka.
 
 ###### § 167
 
