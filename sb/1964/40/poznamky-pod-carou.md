@@ -34,9 +34,11 @@ Zákon SNR č. 266/1992 Sb., o katastru nemovitostí Slovenské republiky.
 
 <sup>3)</sup> Např. zákon č. 403/1990 Sb., o zmírnění následků některých majetkových křivd, ve znění pozdějších předpisů, zákon č. 87/1991 Sb., o mimosoudních rehabilitacích, zákon č. 229/1991 Sb., o úpravě vlastnických vztahů k půdě a jinému zemědělskému majetku.
 
-<sup>3a)</sup> § 175a až 175z občanského soudního řádu.
+<sup>3a)</sup> § 5 odst. 1 zákona č. 513/1991 Sb., obchodní zákoník.
 
-<sup>3b)</sup> § 175f odst. 4 občanského soudního řádu.
+<sup>3b)</sup> § 175a až 175z občanského soudního řádu.
+
+<sup>3c)</sup> § 175f odst. 4 občanského soudního řádu.
 
 <sup>4)</sup> Směrnice Evropského parlamentu a Rady 1999/44/ES, o určitých aspektech prodeje spotřebního zboží a záruk na spotřební zboží.
 
