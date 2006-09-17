@@ -224,9 +224,9 @@ Nezletilým potomkům se musí dostat aspoň tolik, kolik činí jejich dědick�
 
 ###### § 480e
 
-(1) Správce dědictví ustanovený zůstavitelem je povinen ujmout se výkonu své funkce ihned, jakmile se dozví, že zůstavitel zemřel, a vyrozumět o tom soud, který vede dědické řízení podle zvláštního právního předpisu.<sup>3a)</sup>
+(1) Správce dědictví ustanovený zůstavitelem je povinen ujmout se výkonu své funkce ihned, jakmile se dozví, že zůstavitel zemřel, a vyrozumět o tom soud, který vede dědické řízení podle zvláštního právního předpisu.<sup>3b)</sup>
 
-(2) Dědici mohou platnost listiny o ustanovení správce dědictví podle § 480d odst. 2 zpochybnit pouze podáním žaloby proti správci dědictví na určení její neplatnosti. Byla-li taková žaloba podána, je správce dědictví oprávněn a povinen vykonávat svou funkci až do právní moci rozhodnutí soudu, kterým bylo určeno, že listina o ustanovení správce dědictví je neplatná, ledaže by jej soud v dědickém řízení funkce správce dědictví zprostil.<sup>3b)</sup>
+(2) Dědici mohou platnost listiny o ustanovení správce dědictví podle § 480d odst. 2 zpochybnit pouze podáním žaloby proti správci dědictví na určení její neplatnosti. Byla-li taková žaloba podána, je správce dědictví oprávněn a povinen vykonávat svou funkci až do právní moci rozhodnutí soudu, kterým bylo určeno, že listina o ustanovení správce dědictví je neplatná, ledaže by jej soud v dědickém řízení funkce správce dědictví zprostil.<sup>3c)</sup>
 
 ## Hlava pátá – POTVRZENÍ DĚDICTVÍ A VYPOŘÁDÁNÍ DĚDICŮ
 

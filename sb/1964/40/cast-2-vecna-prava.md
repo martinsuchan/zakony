@@ -268,7 +268,7 @@ Jestliže za trvání manželství společné jmění zaniklo, může být obnov
 
 (3) Vznikne-li změnou poměrů hrubý nepoměr mezi věcným břemenem a výhodou oprávněného, může soud rozhodnout, že se věcné břemeno za přiměřenou náhradu omezuje nebo zrušuje. Nelze-li pro změnu poměrů spravedlivě trvat na věcném plnění, může soud rozhodnout, aby se namísto věcného plnění poskytovalo peněžité plnění.
 
-(4) Patří-li právo odpovídající věcnému břemeni určité osobě, věcné břemeno zanikne nejpozději její smrtí nebo zánikem.
+(4) Patří-li právo odpovídající věcnému břemeni určité osobě, věcné břemeno zanikne nejpozději její smrtí nebo zánikem. Věcná břemena zřízená v souvislosti s provozem podniku<sup>3a)</sup> přecházejí při jeho převodu či přechodu na nabyvatele podniku. To platí i v případě převodu nebo přechodu takové části podniku, která může být provozována jako samostatný podnik.
 
 ## Hlava třetí A – PRÁVO ZÁSTAVNÍ A ZADRŽOVACÍ
 
