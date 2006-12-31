@@ -374,7 +374,7 @@ Ručitel, který dluh splnil, je oprávněn požadovat na dlužníkovi náhradu 
 
 ###### § 551 – Dohoda o srážkách ze mzdy a jiných příjmů
 
-(1) Uspokojení pohledávky lze zajistit písemnou dohodou mezi věřitelem a dlužníkem o srážkách ze mzdy; srážky ze mzdy nesmějí činit více, než by činily srážky při výkonu rozhodnutí.
+(1) Uspokojení pohledávky výživného podle zvláštních právních předpisů<sup>3h)</sup> a jiné pohledávky, o níž tak stanoví zákon, lze zajistit písemnou dohodou mezi věřitelem a dlužníkem o srážkách ze mzdy. Při provádění srážek se postupuje podle zvláštních právních předpisů.<sup>3i)</sup>
 
 (2) Proti plátci mzdy nabývá věřitel práva na výplatu srážek okamžikem, kdy byla plátci dohoda předložena.
 

@@ -40,6 +40,11 @@ Zákon SNR č. 266/1992 Sb., o katastru nemovitostí Slovenské republiky.
 
 <sup>3c)</sup> § 175f odst. 4 občanského soudního řádu.
 
+<sup>3h)</sup> § 85 a násl. zákona č. 94/1963 Sb., o rodině.
+
+<sup>3i)</sup> § 147 až 150 zákoníku práce.\
+§ 276 až 302 občanského soudního řádu.
+
 <sup>4)</sup> Směrnice Evropského parlamentu a Rady 1999/44/ES, o určitých aspektech prodeje spotřebního zboží a záruk na spotřební zboží.
 
 <sup>4a)</sup> Například zákon č. 110/1997 Sb., o potravinách a tabákových výrobcích a o změně a doplnění některých souvisejících zákonů, ve znění pozdějších předpisů.
