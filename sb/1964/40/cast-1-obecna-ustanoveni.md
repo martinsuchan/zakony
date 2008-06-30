@@ -492,11 +492,11 @@ Ustanovení § 50a se použije přiměřeně i na smlouvy, kterými se účastn�
 
 Účastníci mohou uzavřít i takovou smlouvu, která není zvláště upravena; smlouva však nesmí odporovat obsahu nebo účelu tohoto zákona.
 
+## Hlava pátá – SPOTŘEBITELSKÉ SMLOUVY
+
 ###### § 51a
 
 Tato hlava zapracovává příslušné předpisy Evropských společenství<sup>2a)</sup> a upravuje ochranu spotřebitele ve spotřebitelských smlouvách a některé povinnosti při uzavírání spotřebitelských smluv.
-
-## Hlava pátá – SPOTŘEBITELSKÉ SMLOUVY
 
 ###### § 52
 
@@ -598,7 +598,7 @@ g) o ubytování, dopravě, stravování nebo využití volného času, pokud do
 
 ###### § 54a – Smlouvy o finančních službách uzavírané na dálku
 
-(1) Smlouvami o finančních službách se pro účely smluv uzavíraných na dálku upravených v tomto zákoně rozumí smlouvy týkající se bankovních, platebních, úvěrových nebo pojistných služeb, smlouvy týkající se penzijního připojištění, smlouvy týkající se poskytování investičních služeb nebo smlouvy týkající se obchodů na trhu s investičními nástroji. V případě pochybností se má za to, že za smlouvu o finančních službách se pro účely smluv uzavíraných na dálku vždy považuje smlouva uzavíraná v rámci předmětu podnikatelské činnosti podle první věty, kde na straně dodavatele vystupuje banka, pobočka zahraniční banky, devizové místo, instituce elektronických peněz, stavební spořitelna, spořitelní nebo úvěrní družstvo, pojišťovna, pojišťovací zprostředkovatel, pojišťovací makléř, pojišťovací agent, obchodník s cennými papíry, penzijní fond, investiční společnost, investiční fond, organizátor mimoburzovního trhu nebo investiční zprostředkovatel, nebo zahraniční osoba s obdobným předmětem podnikání.
+(1) Smlouvami o finančních službách se pro účely smluv uzavíraných na dálku upravených v tomto zákoně rozumí smlouvy týkající se bankovních, platebních, úvěrových nebo pojistných služeb, smlouvy týkající se penzijního připojištění, smlouvy týkající se poskytování investičních služeb nebo smlouvy týkající se obchodů na trhu s investičními nástroji. V případě pochybností se má za to, že za smlouvu o finančních službách se pro účely smluv uzavíraných na dálku vždy považuje smlouva uzavíraná v rámci předmětu podnikatelské činnosti podle první věty, kde na straně dodavatele vystupuje banka, pobočka zahraniční banky, devizové místo, instituce elektronických peněz, stavební spořitelna, spořitelní nebo úvěrní družstvo, pojišťovna, pojišťovací zprostředkovatel, pojišťovací makléř, pojišťovací agent, obchodník s cennými papíry, penzijní fond, investiční společnost, investiční fond, organizátor regulovaného trhu nebo investiční zprostředkovatel, nebo zahraniční osoba s obdobným předmětem podnikání.
 
 (2) Jsou-li pro uzavření smlouvy o finančních službách použity prostředky komunikace na dálku uvedené v § 53 odst. 1, které umožňují uzavřít smlouvu bez současné fyzické přítomnosti dodavatele a spotřebitele (dále jen „smlouva o finančních službách uzavíraná na dálku“), je dodavatel povinen splnit povinnosti uvedené v § 54b až 54d. Některé povinnosti při uzavírání smluv o pojistných službách uzavíraných na dálku jsou upraveny odchylně ve zvláštním právním předpise<sup>2b)</sup>.
 
@@ -624,7 +624,7 @@ b) hlavní předmět podnikání dodavatele,
 
 c) sídlo dodavatele, který je právnickou osobou, nebo bydliště dodavatele, který je fyzickou osobou, případně jiné adresy, které mají význam pro vztah mezi spotřebitelem a dodavatelem,
 
-d) obchodní firma, název nebo jméno a příjmení a identifikační číslo, pokud mu bylo přiděleno, zástupce dodavatele v České republice, jestliže takový zástupce existuje (dále jen „zástupce dodavatele“),
+d) obchodní firma, název nebo jméno a příjmení a identifikační číslo, pokud mu bylo přiděleno, zástupce dodavatele v členském státě Evropské unie, ve kterém má spotřebitel bydliště, jestliže takový zástupce existuje (dále jen „zástupce dodavatele“),
 
 e) sídlo zástupce dodavatele, který je právnickou osobou, nebo bydliště zástupce dodavatele, který je fyzickou osobou, případně jiné adresy, které mají význam pro vztah mezi spotřebitelem a zástupcem dodavatele,
 
@@ -680,7 +680,7 @@ b) o existenci garančních fondů, zejména Garančního fondu obchodníků s c
 
 (7) Informace poskytnuté spotřebiteli před uzavřením smlouvy o finančních službách uzavírané na dálku musí být v souladu s uzavřenou smlouvou.
 
-(8) Informace podle odstavců 2 až 5 musí být dány spotřebiteli k dispozici písemně v dostatečném předstihu před tím, než je spotřebitel smlouvou uzavíranou na dálku nebo nabídkou na její uzavření vázán.
+(8) Veškeré smluvní podmínky a informace podle odstavců 2 až 5 musí být dány spotřebiteli k dispozici písemně v dostatečném předstihu před tím, než je spotřebitel smlouvou uzavíranou na dálku nebo nabídkou na její uzavření vázán.
 
 (9) Jestliže byla smlouva o finančních službách uzavíraná na dálku uzavřena na žádost spotřebitele s použitím prostředků komunikace na dálku, které neumožňují poskytnutí smluvních podmínek a informací v souladu s odstavcem 8, musí dodavatel splnit svou povinnost podle odstavce 8 okamžitě po uzavření této smlouvy.
 
