@@ -608,6 +608,8 @@ b) trvalým nosičem dat jakýkoli předmět, který umožňuje spotřebiteli uc
 
 c) spotřebitelem fyzická osoba, která při uzavírání a plnění smlouvy o finančních službách uzavírané na dálku nejedná v rámci své obchodní nebo jiné podnikatelské činnosti.
 
+(5) Ustanovení § 54b odst. 2, § 54b odst. 3 písm. a) a b), § 54b odst. 4 písm. b), c), f) a g) a § 54b odst. 5 písm. a) se nepoužijí při uzavírání smluv o platebních službách podle zákona upravujícího platební styk.
+
 ###### § 54b – Poskytování informací
 
 (1) Spotřebiteli musí být při jednání prostřednictvím některého z prostředků komunikace na dálku s dostatečným předstihem před uzavřením smlouvy o finančních službách uzavírané na dálku poskytnuty informace o dodavateli, o poskytované finanční službě, o smlouvě o finančních službách uzavírané na dálku a o možných způsobech mimosoudního řešení sporů nebo možných náhradách z garančních fondů.
