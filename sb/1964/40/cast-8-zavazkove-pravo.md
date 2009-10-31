@@ -456,7 +456,9 @@ Věřitel je povinen přijmout i částečné plnění, neodporuje-li to dohodě
 
 (1) Dluh se plní na místě určeném dohodou účastníků. Není-li místo plnění takto určeno, je jím bydliště nebo sídlo dlužníka.
 
-(2) Plní-li dlužník peněžitý dluh prostřednictvím peněžního ústavu nebo provozovatele poštovních služeb, je dluh splněn připsáním částky na účet věřitele vedený u peněžního ústavu nebo vyplacením částky věřiteli v hotovosti, není-li dohodnuto jinak.
+(2) Plní-li dlužník peněžitý dluh prostřednictvím poskytovatele platebních služeb, je dluh splněn připsáním částky na účet poskytovatele platebních služeb věřitele, není-li dohodnuto jinak.
+
+(3) Plní-li dlužník peněžitý dluh poštovním poukazem, je dluh splněn připsáním částky na účet poskytovatele platebních služeb věřitele nebo vyplacením částky věřiteli v hotovosti, není-li dohodnuto jinak.
 
 ###### § 568
 
