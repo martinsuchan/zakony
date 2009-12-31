@@ -1346,7 +1346,7 @@ Ustanovení § 703 až 708 neplatí pro byty služební, pro byty zvláštního 
 
 (5) Přestane-li nájemce bytu, jehož nájem byl sjednán na dobu výkonu práce pro pronajímatele, vykonávat z vážného důvodu na své straně tyto práce, změní se nájem tohoto bytu na nájem na dobu neurčitou, a to od prvního dne měsíce následujícího po měsíci, v němž nájemce přestal práce pro pronajímatele vykonávat.
 
-(6) Za vážný důvod na straně nájemce se považuje zejména splnění podmínek pro přiznání starobního nebo invalidního důchodu, skutečnost, že nájemce nemůže podle lékařského posudku vykonávat sjednanou práci a pronajímatel pro něj nemá jinou vhodnou práci, nebo skončení pracovního poměru výpovědí danou pronajímatelem z důvodu organizačních změn.
+(6) Za vážný důvod na straně nájemce se považuje zejména splnění podmínek pro přiznání starobního důchodu nebo invalidního důchodu pro invaliditu třetího stupně, skutečnost, že nájemce nemůže podle lékařského posudku vykonávat sjednanou práci a pronajímatel pro něj nemá jinou vhodnou práci, nebo skončení pracovního poměru výpovědí danou pronajímatelem z důvodu organizačních změn.
 
 ###### § 711
 
