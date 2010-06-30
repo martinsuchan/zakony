@@ -2,8 +2,8 @@
 
 ze dne 26. února 1964
 
-> **Znění účinné od 1. 1. 2010** · poslední změna: 306/2008 Sb.  
-> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/2010-01-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
+> **Znění účinné od 1. 7. 2010** · poslední změna: 227/2009 Sb.  
+> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/1964/40/2010-07-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
 
 Federální shromáždění České a Slovenské Federativní Republiky se usneslo na tomto zákoně:
 
