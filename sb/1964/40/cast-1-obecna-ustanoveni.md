@@ -176,7 +176,7 @@ K založení sdružení se vyžaduje písemná zakladatelská smlouva uzavřená
 
 (1) Sdružení je právnickou osobou, jež odpovídá svým majetkem za nesplnění svých povinností.
 
-(2) Sdružení nabývá právní způsobilosti zápisem do registru sdružení vedeného u krajského úřadu<sup>2)</sup> příslušného podle sídla sdružení. Do registru se zapisuje název a sídlo sdružení, předmět jeho činnosti, orgány, kterými sdružení jedná, a jméno a adresa trvalého pobytu osob vykonávajících jejich působnost.
+(2) Sdružení nabývá právní způsobilosti zápisem do registru sdružení vedeného u krajského úřadu<sup>2)</sup> příslušného podle sídla sdružení. Do registru se zapisuje název a sídlo sdružení, identifikační číslo osoby (dále jen „identifikační číslo“) sdružení poskytnuté správcem základního registru osob<sup>2a)</sup>, předmět činnosti sdružení, orgány, kterými sdružení jedná, a jméno a adresa trvalého pobytu osob vykonávajících jejich působnost.
 
 (3) K návrhu na zápis do registru se přikládá zakladatelská smlouva nebo zápis o ustavující členské schůzi spolu se stanovami. Návrh podává osoba zmocněná zakladateli nebo ustavující členskou schůzí.
 
@@ -282,7 +282,7 @@ c) je-li vypovězena zmocněncem,
 
 d) zemře-li zmocněnec.
 
-(2) Plná moc zaniká smrtí zmocnitele, nevyplývá-li z jejího obsahu něco jiného, pokud zvláštní zákon<sup>2d)</sup> nestanoví jinak. Zánikem právnické osoby, jež je zmocněncem nebo zmocnitelem, zaniká plná moc jen tehdy, nepřecházejí-li její práva a závazky na jinou osobu.
+(2) Plná moc zaniká smrtí zmocnitele, nevyplývá-li z jejího obsahu něco jiného, pokud zvláštní zákon<sup>2e)</sup> nestanoví jinak. Zánikem právnické osoby, jež je zmocněncem nebo zmocnitelem, zaniká plná moc jen tehdy, nepřecházejí-li její práva a závazky na jinou osobu.
 
 (3) Zmocnitel se nemůže platně vzdát práva plnou moc kdykoliv odvolat.
 
@@ -492,7 +492,7 @@ Ustanovení § 50a se použije přiměřeně i na smlouvy, kterými se účastn�
 
 ###### § 51a
 
-Tato hlava zapracovává příslušné předpisy Evropských společenství<sup>2a)</sup> a upravuje ochranu spotřebitele ve spotřebitelských smlouvách a některé povinnosti při uzavírání spotřebitelských smluv.
+Tato hlava zapracovává příslušné předpisy Evropských společenství<sup>2b)</sup> a upravuje ochranu spotřebitele ve spotřebitelských smlouvách a některé povinnosti při uzavírání spotřebitelských smluv.
 
 ###### § 52
 
@@ -566,7 +566,7 @@ f) spočívajících ve hře nebo loterii.
 
 ###### § 53a
 
-(1) Při použití elektronických prostředků<sup>2d)</sup> musí být součástí návrhu kromě informací podle § 53 odst. 3 rovněž informace o tom, zda je smlouva po svém uzavření dodavatelem archivována a zda je přístupná, informace o jednotlivých technických krocích vedoucích k uzavření smlouvy, informace o jazycích, v nichž lze smlouvu uzavřít, informace o možnosti zjištění a opravování chyb vzniklých při zadávání dat před podáním objednávky a informace o kodexech chování, které jsou pro něj závazné nebo které dobrovolně dodržuje, a jejich přístupnosti při použití elektronických prostředků; to neplatí při jednání výlučně výměnou elektronické pošty nebo obdobnou individuální komunikací.
+(1) Při použití elektronických prostředků<sup>2e)</sup> musí být součástí návrhu kromě informací podle § 53 odst. 3 rovněž informace o tom, zda je smlouva po svém uzavření dodavatelem archivována a zda je přístupná, informace o jednotlivých technických krocích vedoucích k uzavření smlouvy, informace o jazycích, v nichž lze smlouvu uzavřít, informace o možnosti zjištění a opravování chyb vzniklých při zadávání dat před podáním objednávky a informace o kodexech chování, které jsou pro něj závazné nebo které dobrovolně dodržuje, a jejich přístupnosti při použití elektronických prostředků; to neplatí při jednání výlučně výměnou elektronické pošty nebo obdobnou individuální komunikací.
 
 (2) Před podáním objednávky musí být při použití elektronických prostředků spotřebiteli umožněno zkontrolovat a měnit vstupní údaje v ní obsažené, které do objednávky vložil; to neplatí při jednání výlučně výměnou elektronické pošty nebo obdobnou individuální komunikací.
 
@@ -596,7 +596,7 @@ g) o ubytování, dopravě, stravování nebo využití volného času, pokud do
 
 (1) Smlouvami o finančních službách se pro účely smluv uzavíraných na dálku upravených v tomto zákoně rozumí smlouvy týkající se bankovních, platebních, úvěrových nebo pojistných služeb, smlouvy týkající se penzijního připojištění, smlouvy týkající se poskytování investičních služeb nebo smlouvy týkající se obchodů na trhu s investičními nástroji. V případě pochybností se má za to, že za smlouvu o finančních službách se pro účely smluv uzavíraných na dálku vždy považuje smlouva uzavíraná v rámci předmětu podnikatelské činnosti podle první věty, kde na straně dodavatele vystupuje banka, pobočka zahraniční banky, devizové místo, instituce elektronických peněz, stavební spořitelna, spořitelní nebo úvěrní družstvo, pojišťovna, pojišťovací zprostředkovatel, pojišťovací makléř, pojišťovací agent, obchodník s cennými papíry, penzijní fond, investiční společnost, investiční fond, organizátor regulovaného trhu nebo investiční zprostředkovatel, nebo zahraniční osoba s obdobným předmětem podnikání.
 
-(2) Jsou-li pro uzavření smlouvy o finančních službách použity prostředky komunikace na dálku uvedené v § 53 odst. 1, které umožňují uzavřít smlouvu bez současné fyzické přítomnosti dodavatele a spotřebitele (dále jen „smlouva o finančních službách uzavíraná na dálku“), je dodavatel povinen splnit povinnosti uvedené v § 54b až 54d. Některé povinnosti při uzavírání smluv o pojistných službách uzavíraných na dálku jsou upraveny odchylně ve zvláštním právním předpise<sup>2b)</sup>.
+(2) Jsou-li pro uzavření smlouvy o finančních službách použity prostředky komunikace na dálku uvedené v § 53 odst. 1, které umožňují uzavřít smlouvu bez současné fyzické přítomnosti dodavatele a spotřebitele (dále jen „smlouva o finančních službách uzavíraná na dálku“), je dodavatel povinen splnit povinnosti uvedené v § 54b až 54d. Některé povinnosti při uzavírání smluv o pojistných službách uzavíraných na dálku jsou upraveny odchylně ve zvláštním právním předpise.<sup>2c)</sup>
 
 (3) U smlouvy o finančních službách uzavírané na dálku, na základě které jsou činěny operace stejné nebo obdobné povahy, se ustanovení § 54b až 54d na tyto operace nevztahují. Uzavírají-li stejné smluvní strany, které spolu uzavřely smlouvu o finančních službách uzavíranou na dálku, další navazující smlouvy o finančních službách uzavírané na dálku stejné nebo obdobné povahy, nepoužijí se na tyto navazující smlouvy ustanovení § 54b odst. 2 až 6; to neplatí v případě, kdy od uzavření poslední smlouvy uplynul více než jeden rok.
 
@@ -692,7 +692,7 @@ b) o existenci garančních fondů, zejména Garančního fondu obchodníků s c
 
 (1) Od smlouvy o finančních službách uzavírané na dálku má spotřebitel právo odstoupit bez uvedení důvodů a bez jakékoli smluvní sankce (dále jen „právo na odstoupení“) ve lhůtě 14 dnů ode dne uzavření této smlouvy nebo ve lhůtě 14 dnů ode dne, kdy mu byly předány informace v souladu s § 54b odst. 8 nebo 9, nastal-li tento den po uzavření smlouvy. Od smlouvy o penzijním připojištění uzavírané na dálku má spotřebitel právo na odstoupení ve lhůtě 30 dnů ode dne uzavření této smlouvy nebo ve lhůtě 30 dnů ode dne, kdy mu byly předány informace v souladu s § 54b odst. 8 nebo 9, nastal-li tento den po uzavření smlouvy.
 
-(2) Spotřebitel nemá právo na odstoupení u finančních služeb, jejichž cena závisí na pohybech cen na finančních trzích, které dodavatel nemůže ovlivnit, jako jsou služby vztahující se k devizovým hodnotám a investičním nástrojům<sup>2c)</sup>. Právo na odstoupení dále spotřebitel nemá u smluv, z nichž bylo zcela splněno oběma smluvními stranami na výslovnou žádost spotřebitele před výkonem spotřebitelova práva na odstoupení.
+(2) Spotřebitel nemá právo na odstoupení u finančních služeb, jejichž cena závisí na pohybech cen na finančních trzích, které dodavatel nemůže ovlivnit, jako jsou služby vztahující se k devizovým hodnotám a investičním nástrojům.<sup>2d)</sup> Právo na odstoupení dále spotřebitel nemá u smluv, z nichž bylo zcela splněno oběma smluvními stranami na výslovnou žádost spotřebitele před výkonem spotřebitelova práva na odstoupení.
 
 (3) Spotřebitel vykoná své právo na odstoupení oznámením zaslaným prokazatelným způsobem v souladu s praktickými pokyny podle § 54b odst. 4 písm. d); lhůta k uplatnění práva na odstoupení je zachována, pokud bylo oznámení písemně odesláno před uplynutím této lhůty.
 
@@ -902,7 +902,7 @@ Jde-li o právo oprávněného dědice na vydání dědictví (§ 485), počne b
 
 (2) Nejpozději se právo na náhradu škody promlčí za tři roky, a jde-li o škodu způsobenou úmyslně, za deset let ode dne, kdy došlo k události, z níž škoda vznikla; to neplatí, jde-li o škodu na zdraví.
 
-(3) Jestliže škoda vznikla porušením právní povinnosti v důsledku poskytnutí, nabídnutí nebo přislíbení úplatku<sup>2d)</sup> jiným než poškozeným, anebo v důsledku přímého nebo nepřímého vyžadování úplatku od poškozeného (dále jen „korupční jednání“), právo na náhradu takto vzniklé škody se promlčí za tři roky ode dne, kdy se poškozený dozví o škodě a o tom, kdo za ni odpovídá, nejdéle však za deset let ode dne, kdy došlo ke korupčnímu jednání.
+(3) Jestliže škoda vznikla porušením právní povinnosti v důsledku poskytnutí, nabídnutí nebo přislíbení úplatku<sup>2e)</sup> jiným než poškozeným, anebo v důsledku přímého nebo nepřímého vyžadování úplatku od poškozeného (dále jen „korupční jednání“), právo na náhradu takto vzniklé škody se promlčí za tři roky ode dne, kdy se poškozený dozví o škodě a o tom, kdo za ni odpovídá, nejdéle však za deset let ode dne, kdy došlo ke korupčnímu jednání.
 
 ###### § 107
 
