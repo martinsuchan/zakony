@@ -350,7 +350,7 @@ Neplatný je právní úkon, který svým obsahem nebo účelem odporuje zákonu
 
 ###### § 40a
 
-Jde-li o důvod neplatnosti právního úkonu podle ustanovení § 49a, § 55, 140, § 145 odst. 2, § 479, 589, § 701 odst. 1, § 775 a § 852b odst. 2 a 3, považuje se právní úkon za platný, pokud se ten, kdo je takovým úkonem dotčen, neplatnosti právního úkonu nedovolá. Neplatnosti se nemůže dovolávat ten, kdo ji sám způsobil. Totéž platí, nebyl-li právní úkon učiněn ve formě, kterou vyžaduje dohoda účastníků (§ 40). Je-li právní úkon v rozporu s obecně závazným právním předpisem o cenách, je neplatný pouze v rozsahu, ve kterém odporuje tomuto předpisu, jestliže se ten, kdo je takovým úkonem dotčen, neplatnosti dovolá.
+Jde-li o důvod neplatnosti právního úkonu podle ustanovení § 49a, 140, § 145 odst. 2, § 479, 589, § 701 odst. 1, § 775 a § 852b odst. 2 a 3, považuje se právní úkon za platný, pokud se ten, kdo je takovým úkonem dotčen, neplatnosti právního úkonu nedovolá. Neplatnosti se nemůže dovolávat ten, kdo ji sám způsobil. Totéž platí, nebyl-li právní úkon učiněn ve formě, kterou vyžaduje dohoda účastníků (§ 40). Je-li právní úkon v rozporu s obecně závazným právním předpisem o cenách, je neplatný pouze v rozsahu, ve kterém odporuje tomuto předpisu, jestliže se ten, kdo je takovým úkonem dotčen, neplatnosti dovolá.
 
 ###### § 41
 
@@ -500,7 +500,7 @@ Tato hlava zapracovává příslušné předpisy Evropských společenství<sup>
 
 (2) Dodavatelem je osoba, která při uzavírání a plnění smlouvy jedná v rámci své obchodní nebo jiné podnikatelské činnosti.
 
-(3) Spotřebitelem je osoba, která při uzavírání a plnění smlouvy nejedná v rámci své obchodní nebo jiné podnikatelské činnosti.
+(3) Spotřebitelem je fyzická osoba, která při uzavírání a plnění smlouvy nejedná v rámci své obchodní nebo jiné podnikatelské činnosti nebo v rámci samostatného výkonu svého povolání.
 
 ###### § 53
 
@@ -722,7 +722,7 @@ b) o existenci garančních fondů, zejména Garančního fondu obchodníků s c
 
 (1) Smluvní ujednání spotřebitelských smluv se nemohou odchýlit od zákona v neprospěch spotřebitele. Spotřebitel se zejména nemůže vzdát práv, které mu zákon poskytuje, nebo jinak zhoršit své smluvní postavení.
 
-(2) Ujednání ve spotřebitelských smlouvách ve smyslu § 56 se považují za platná, pokud se spotřebitel nedovolá jejich neplatnosti (§ 40a). Ovlivňuje-li však takové ujednání přímo i další ujednání smlouvy, může se spotřebitel dovolat neplatnosti celé smlouvy.
+(2) Ujednání ve spotřebitelských smlouvách podle § 56 jsou neplatná.
 
 (3) V pochybnostech o významu spotřebitelských smluv platí výklad pro spotřebitele příznivější.
 
