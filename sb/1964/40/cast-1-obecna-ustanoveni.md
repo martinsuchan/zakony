@@ -774,99 +774,105 @@ c) na dodávku zboží nebo služeb, které byly uzavřeny podle katalogu dodava
 
 d) pojistné a o cenných papírech.
 
-**Zvláštní ustanovení o ochraně spotřebitele při uzavírání smlouvy o užívání budovy nebo její části na časový úsek**
+**Smlouvy, ve kterých se sjednává dočasné užívání ubytovacího zařízení nebo s tím spojené služby**
 
 ###### § 58
 
-(1) Spotřebitelská smlouva, ve které se sjednává mezi spotřebitelem a poskytovatelem právo užívat budovu nebo její část na jeden či více stanovených nebo stanovitelných časových úseků během roku a která je uzavřena na dobu delší než 3 roky, musí mít písemnou formu, musí být vyhotovena v českém jazyce a vedle náležitostí příslušného smluvního typu musí obsahovat také
+(1) Ustanovení § 59 až 71 se použijí na spotřebitelskou smlouvu, ve které se za úplatu sjednává
 
-a) jméno, příjmení, datum narození a bydliště spotřebitele,
+a) užívání jednoho nebo více ubytovacích zařízení na více než jeden časový úsek, je-li smlouva uzavřena na dobu delší než 1 rok (dále jen „dočasné užívání ubytovacího zařízení“),
 
-b) obchodní firmu, sídlo, předmět podnikání a identifikační číslo poskytovatele, který je právnickou osobou, a jméno a příjmení osoby oprávněné jednat jeho jménem,
+b) výhoda spojená s ubytováním, je-li smlouva uzavřena na dobu delší než 1 rok (dále jen „dlouhodobý rekreační produkt“),
 
-c) jméno a příjmení, popřípadě obchodní firmu, bydliště, předmět podnikání a identifikační číslo poskytovatele, který je fyzickou osobou,
+c) pomoc při úplatném převodu dočasného užívání ubytovacího zařízení nebo dlouhodobého rekreačního produktu (dále jen „další prodej“), nebo
 
-d) jméno a příjmení, bydliště nebo sídlo vlastníka budovy či její části,
+d) účast ve výměnném systému, který umožňuje spotřebitelům vzájemně převést právo užívat ubytovací zařízení nebo jiné služby spojené s dočasným užíváním ubytovacího zařízení (dále jen „výměna“).
 
-e) právní vztah poskytovatele k budově či její části,
-
-f) vymezení práva užívat budovu či její část na jeden či více stanovených nebo stanovitelných časových úseků během roku, které je předmětem smlouvy, a stanovení podmínek, za kterých lze toto právo uplatnit na území státu, v němž se budova nalézá, a prohlášení, že byly tyto podmínky respektovány,
-
-g) polohové určení, přesný popis a vybavenost budovy či její části, u budovy též evidenční nebo popisné číslo,
-
-h) informaci o stupni rozestavěnosti budovy či její části, včetně rozestavěnosti inženýrských sítí a termínu dokončení, uvedení čísla stavebního povolení a úplného názvu a adresy stavebního úřadu, informace o podmínkách vypořádání provedených plateb, pokud budova či její část nebude dokončena řádně a včas,
-
-i) vymezení základních služeb, které se s právem užívání poskytují (například osvětlení, voda, vytápění), a rozsah dalších služeb, včetně služeb spojených s právem užívat společné prostory a zařízení,
-
-j) vymezení rozsahu užívání společných prostor a zařízení,
-
-k) vymezení zásad, kterými se bude řídit správa, údržba a opravy budovy či její části,
-
-l) stanovení data, od kterého lze čerpat právo vyplývající ze smlouvy, dobu jeho trvání, přesné stanovení časových úseků nebo způsob jejich určení,
-
-m) cenu, kterou spotřebitel uhradí za právo užívat budovu či její část, odhad a způsob výpočtu variabilní částky splatné za kalendářní rok, jejíž součástí jsou zálohy na úhradu za užívání společných prostor a zařízení, na poskytování služeb, na správu objektu, na opravy a údržbu budovy, místní poplatky a příspěvky na tvorbu rezerv pro krytí neočekávaných rizik, jakož i další platby spojené s užíváním,
-
-n) způsob platby,
-
-o) podmínky pro zapojení do systému výměny užívacího práva organizovaného poskytovatelem nebo třetí stranou určenou poskytovatelem a o veškerých nákladech s tím spojených,
-
-p) poučení o právu na odstoupení od smlouvy, včetně stanovení náležitostí a formy oznámení o odstoupení, způsobu a místa doručení a označení osoby, které se toto oznámení doručuje, druh a výše plateb, jejichž úhradu může v takovém případě poskytovatel požadovat,
-
-r) podmínky převodu nebo přechodu práva vyplývajícího ze smlouvy na třetí osobu,
-
-s) datum uzavření smlouvy.
-
-(2) Jestliže smlouva neobsahuje některou z těchto náležitostí, není neplatná; spotřebitel však má právo v tomto případě od smlouvy odstoupit ve lhůtách uvedených v § 63.
+(2) Ustanovení § 59 až 71 se použijí i na smlouvu o smlouvě budoucí, ve které se spotřebitel zavazuje uzavřít smlouvu podle odstavce 1.
 
 ###### § 59
 
-(1) Poskytovatelem se rozumí osoba, která při uzavírání a plnění smlouvy jedná v rámci své podnikatelské činnosti a která přenechává právo uvedené ve smlouvě.
+Pokud smlouva podle § 58 obsahuje ujednání, které umožňuje obnovit smlouvu nebo prodloužit závazek bez výslovného projevu spotřebitele tak, že celková doba trvání závazku může přesáhnout jeden rok, má se za to, že je smlouva uzavřena na dobu delší než jeden rok.
 
-(2) Budovou nebo její částí se rozumí stavba určená pro bydlení nebo stavba určená pro ubytování.
+###### § 60 – Informace poskytované před uzavřením smlouvy
 
-###### § 60
+(1) Poskytovatel, za kterého se pro účely § 58 až 71 považuje osoba, která jedná v rámci své obchodní nebo jiné podnikatelské činnosti nebo kdokoliv, kdo jedná jejím jménem nebo v jejím zastoupení, poskytne spotřebiteli s dostatečným časovým předstihem předtím, než strany uzavřou smlouvu podle § 58 nebo než je spotřebitel vázán svým návrhem na uzavření smlouvy podle § 58, bezplatně na formuláři jasným a srozumitelným způsobem informace, které spolu s náležitostmi formuláře stanoví vláda nařízením.
 
-(1) Poskytovatel je povinen před uzavřením smlouvy písemně poskytnout každé osobě, která o to požádá, úplné a pravdivé informace uvedené v § 58 odst. 1 s výjimkou písmen a), l) a s) a poučení, jak a kde lze získat další informace.
-
-(2) Písemné informace poskytnuté před uzavřením smlouvy jsou nedílnou součástí smlouvy. Změny poskytnutých informací, pokud se strany nedohodnou jinak, mohou vyplývat pouze z okolností, které nemůže poskytovatel ovlivnit. Na každou změnu těchto informací musí poskytovatel spotřebitele nejpozději 10 dnů před uzavřením smlouvy písemně upozornit.
-
-(3) Údaj, kde lze informace podle odstavce 1 získat, musí obsahovat rovněž každá reklama týkající se práva užívat budovu či její část.
+(2) Poskytovatel rovněž výslovně upozorní spotřebitele na jeho právo odstoupit od smlouvy, na délku lhůty pro odstoupení a na zákaz přijetí záloh, jiných plnění nebo jejich zajištění v průběhu lhůty pro odstoupení.
 
 ###### § 61
 
-Poskytovatel nesmí na spotřebiteli požadovat
+(1) Poskytovatel je povinen v každé reklamě nebo nabídce dočasného užívání ubytovacího zařízení, dlouhodobého rekreačního produktu, dalšího prodeje nebo výměny uvést, jak a kde lze získat informace podle § 60 odst. 1.
 
-a) žádné jiné platby než ty, které jsou dohodnuty ve smlouvě,
+(2) Jsou-li dočasné užívání ubytovacího zařízení, dlouhodobý rekreační produkt, další prodej nebo výměna nabízeny v rámci nabídkové nebo prodejní akce, je poskytovatel povinen na pozvánce zřetelně uvést obchodní účel a povahu akce a po celou dobu trvání této akce dát spotřebiteli k dispozici informace podle § 60 odst. 1.
 
-b) jakékoli platby před uzavřením smlouvy ani po dobu, po kterou může spotřebitel uplatnit právo na odstoupení od smlouvy podle § 63 odst. 1 písm. a) až c).
+###### § 62 – Informace uváděné ve smlouvě
 
-###### § 62
+(1) Součástí smlouvy podle § 58 musí být informace poskytnuté poskytovatelem spotřebiteli podle § 60 odst. 1. To neplatí, jestliže si změnu v obsahu smlouvy smluvní strany výslovně sjednaly nebo pokud je změna vyvolána nepředvídatelnými okolnostmi, které jsou na vůli poskytovatele nezávislé a kterým nebylo možné zabránit.
 
-Jestliže cena je plně nebo částečně hrazena úvěrem, který poskytuje poskytovatel, nebo úvěrem poskytnutým třetí osobou na základě smlouvy o poskytování úvěru mezi třetí osobou a poskytovatelem, a spotřebitel využije svého práva odstoupit od smlouvy, musí poskytovatel zrušit smlouvu o úvěru uzavřenou se spotřebitelem nebo zajistit její zrušení. Zrušení této smlouvy nesmí být spojováno s uplatněním jakýchkoliv sankcí ze strany poskytovatele nebo třetí osoby.
+(2) Má-li se obsah smlouvy lišit od informací podle § 60 odst. 1, musí poskytovatel spotřebitele na změny písemně upozornit tak, aby k nim měl spotřebitel snadný přístup, a to ještě před uzavřením smlouvy. Změny musí být ve smlouvě výslovně označeny.
+
+(3) Poskytovatel uvede ve smlouvě bydliště, místo podnikání nebo sídlo každé ze smluvních stran a datum a místo jejího uzavření.
 
 ###### § 63
 
-(1) Spotřebitel má právo odstoupit od smlouvy ve lhůtě
+(1) Poskytovatel zajistí, aby ujednání o právu na odstoupení od smlouvy, o délce lhůty pro odstoupení a o zákazu přijetí záloh, jiných plnění nebo jejich zajištění v průběhu lhůty pro odstoupení podepsal spotřebitel každé zvlášť.
 
-a) 15 kalendářních dnů od uzavření smlouvy bez uvedení důvodu,
+(2) Součástí smlouvy podle § 58 je formulář pro odstoupení od smlouvy vyplněný poskytovatelem. Náležitosti formuláře stanoví vláda nařízením.
 
-b) 3 měsíců od uzavření smlouvy, jestliže smlouva neobsahuje náležitosti podle § 58 odst. 1; jestliže však jsou chybějící náležitosti v průběhu této lhůty řádně předány, má spotřebitel právo odstoupit od smlouvy s uvedením důvodu ve lhůtě 15 kalendářních dnů od poskytnutí těchto náležitostí,
-
-c) 15 kalendářních dnů ode dne uplynutí tříměsíční lhůty s uvedením důvodu, jestliže poskytovatel neposkytne spotřebiteli náležitosti podle § 58 odst. 1 ani do 3 měsíců od podpisu smlouvy a spotřebitel neuplatní právo na odstoupení od smlouvy podle písmene b),
-
-d) 3 měsíců od sjednaného termínu dokončení rozestavěné budovy či její části, jestliže nebyla v tomto termínu dokončena řádně a včas.
-
-(2) Uplatní-li spotřebitel právo na odstoupení od smlouvy podle odstavce 1, má poskytovatel právo pouze na náhradu prokazatelně vynaložených výdajů spojených s uzavřením a následným odstoupením od smlouvy [§ 58 odst. 1 písm. p)]. Uplatnění práva na odstoupení podle odstavce 1 písm. b), c) a d) nesmí být ze strany poskytovatele spojováno s žádnými finančními nároky.
+(3) Poskytovatel ihned po uzavření smlouvy předá spotřebiteli její podepsané vyhotovení.
 
 ###### § 64
 
-(1) Spotřebitel nesmí být zbaven ochrany dle předchozích ustanovení bez ohledu na právo, kterým se smluvní vztah řídí, pokud se budova či její část nachází na území České republiky nebo má-li spotřebitel trvalý pobyt v České republice.
+(1) Informace podle § 60 odst. 1 poskytne poskytovatel spotřebiteli písemně, a to tak, aby k nim měl spotřebitel snadný přístup.
 
-(2) Stejná ochrana náleží spotřebiteli v případech, kdy se budova nebo její část nachází na území členského státu Evropské unie.
+(2) Smlouva podle § 58 musí být uzavřena písemně.
 
-###### § 65
+(3) Odstoupení od smlouvy musí být vždy učiněno písemně.
 
-Má-li spotřebitel trvalý pobyt mimo území České republiky v některém z členských států Evropské unie nebo je jeho státním příslušníkem, musí být smlouva vyhotovena rovněž v jazyce či jednom z jazyků tohoto členského státu. Výběr jazyka v tomto případě náleží spotřebiteli. Poskytovatel je povinen v takovém případě předat spotřebiteli úřední překlad smlouvy v jazyce či v jednom z jazyků členského státu Evropské unie, v němž se budova či její část nachází.
+###### § 65 – Jazyk
+
+(1) Má-li spotřebitel bydliště v některém z členských států Evropské unie nebo v některém ze států tvořících Evropský hospodářský prostor nebo je-li státním příslušníkem některého z těchto států, musí mu poskytovatel informace stanovené v § 60 poskytnout podle volby spotřebitele v jazyce nebo v jednom z jazyků tohoto státu, pokud se jedná o úřední jazyk Evropské unie nebo některého ze států tvořících Evropský hospodářský prostor.
+
+(2) Smlouva podle § 58 musí být uzavřena podle volby spotřebitele v jazyce členského státu Evropské unie nebo některého ze států tvořících Evropský hospodářský prostor, v němž má spotřebitel bydliště nebo jehož je státním příslušníkem, pokud se jedná o úřední jazyk Evropské unie nebo některého ze států tvořících Evropský hospodářský prostor. Liší-li se tento jazyk od jazyka členského státu Evropské unie nebo některého ze států tvořících Evropský hospodářský prostor, na jehož území se nachází nemovitost nebo její část, na niž se vztahuje smlouva, ve které se sjednává dočasné užívání ubytovacího zařízení, předá poskytovatel spotřebiteli překlad textu smlouvy do tohoto jazyka, pokud se jedná o úřední jazyk Evropské unie nebo některého ze států tvořících Evropský hospodářský prostor.
+
+###### § 66
+
+(1) Uzavřel-li spotřebitel smlouvu, ve které se sjednává dlouhodobý rekreační produkt, nepřihlíží se k ujednání, které ho zavazuje hradit platby na základě této smlouvy jinak než v rovnoměrných platbách rozdělených do ročních splátek v téže výši. To neplatí, pokud si strany sjednají změnu výše ročních splátek po prvním roce podle vývoje cen. Výzvu k provedení splátky zašle poskytovatel spotřebiteli písmeně vždy nejpozději 14 dnů přede dnem splatnosti.
+
+(2) Spotřebitel má právo závazek ze smlouvy, kterou byl sjednán dlouhodobý rekreační produkt, po zaplacení druhé splátky písemně vypovědět bez uvedení důvodu ve lhůtě 14 dnů ode dne, kdy byl vyzván k zaplacení kterékoliv následující splátky; lhůta je zachována, pokud spotřebitel před jejím uplynutím výpověď alespoň odešle. V takovém případě nemá poskytovatel právo požadovat po spotřebiteli žádné další plnění.
+
+###### § 67 – Odstoupení od smlouvy
+
+(1) Spotřebitel má právo odstoupit od smlouvy podle § 58 ve lhůtě 14 dnů od jejího uzavření bez uvedení důvodu a bez jakékoliv sankce. Byla-li mu již poskytnuta služba, není z toho poskytovateli ničeho povinen.
+
+(2) Neobdrží-li spotřebitel alespoň jedno vyhotovení smlouvy zároveň s jejím uzavřením, počne mu běžet lhůta pro odstoupení od smlouvy ode dne, kdy toto vyhotovení obdrží.
+
+(3) Nepředá-li poskytovatel spotřebiteli řádně vyplněný formulář pro odstoupení od smlouvy podle § 63 odst. 2, činí lhůta pro odstoupení 1 rok a 14 dnů ode dne, kdy byla smlouva uzavřena, popřípadě ode dne, kdy spotřebitel obdržel její vyhotovení, nastal-li tento den později. Je-li spotřebiteli předán řádně vyplněný formulář pro odstoupení od smlouvy písemně do 1 roku ode dne, kdy byla smlouva uzavřena, popřípadě ode dne, kdy spotřebitel obdržel její vyhotovení, nastal-li tento den později, končí lhůta pro odstoupení čtrnáctým dnem od předání formuláře.
+
+(4) Neposkytl-li poskytovatel spotřebiteli informace podle § 60 odst. 1, činí lhůta pro odstoupení od smlouvy 3 měsíce a 14 dnů ode dne, kdy byla smlouva uzavřena, popřípadě ode dne, kdy spotřebitel obdržel její vyhotovení, nastal-li tento den později. Byly-li však tyto informace spotřebiteli poskytnuty do 3 měsíců ode dne, kdy byla smlouva uzavřena, popřípadě ode dne, kdy spotřebitel obdržel její vyhotovení, nastal-li tento den později, končí lhůta pro odstoupení čtrnáctým dnem od poskytnutí informací.
+
+(5) Lhůta k uplatnění práva na odstoupení od smlouvy je zachována, pokud je odstoupení od smlouvy spotřebitelem odesláno před uplynutím této lhůty.
+
+**Zvláštní ustanovení o odstoupení od smlouvy**
+
+###### § 68
+
+Uzavírá-li spotřebitel současně smlouvu, ve které se sjednává dočasné užívání ubytovacího zařízení, a smlouvu, ve které se sjednává výměna, běží pro obě smlouvy pouze jedna lhůta určená podle smlouvy, ve které se sjednává dočasné užívání ubytovacího zařízení.
+
+###### § 69
+
+(1) Dokud neuplyne lhůta pro odstoupení od smlouvy, ve které se sjednává dočasné užívání ubytovacího zařízení, dlouhodobý rekreační produkt nebo výměna, nesmí poskytovatel ani jiná osoba po spotřebiteli požadovat ani přijmout na základě této smlouvy platbu zálohy ani jiné plnění nebo jejich zajištění. Uzná-li v této době spotřebitel dluh z této smlouvy, je uznání dluhu neplatné.
+
+(2) V případě smlouvy, ve které se sjednává další prodej, nesmí poskytovatel ani jiná osoba po spotřebiteli požadovat ani přijmout jakékoli platby záloh ani jiné plnění nebo jejich zajištění, dokud nedojde k nabytí nebo převodu práva, nebo dokud povinnost poskytovatele z této smlouvy nezanikne z jiného právního důvodu. Uzná-li v této době spotřebitel dluh z této smlouvy, je uznání dluhu neplatné.
+
+###### § 70
+
+Odstoupí-li spotřebitel od smlouvy, ve které se sjednává dočasné užívání ubytovacího zařízení nebo dlouhodobý rekreační produkt, vztahují se účinky odstoupení i na smlouvu, ve které se sjednává výměna, jakož i na každou další vedlejší smlouvu nebo ujednání, aniž by s tím byly spojeny jakékoliv náklady pro spotřebitele.
+
+###### § 71
+
+Je-li finanční závazek spotřebitele hrazen odloženou platbou, půjčkou, úvěrem nebo jinou obdobnou finanční službou, kterou poskytuje spotřebiteli poskytovatel nebo třetí osoba na základě ujednání mezi touto třetí osobou a poskytovatelem, vztahují se účinky odstoupení od smlouvy podle § 58 i na smlouvu o odložené platbě, půjčce, úvěru nebo jiné obdobné finanční službě, aniž by s tím byly spojeny jakékoliv náklady pro spotřebitele.
 
 ## Hlava osmá – PROMLČENÍ
 

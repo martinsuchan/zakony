@@ -710,7 +710,9 @@ Ustanovení o kupní smlouvě se přiměřeně použijí i na smlouvu, podle kte
 
 ###### § 612
 
-Jestliže fyzická nebo právnická osoba prodává zboží jako podnikatel (dále jen „prodávající“) v rámci své podnikatelské činnosti, platí kromě obecných ustanovení o kupní smlouvě i následující ustanovení § 613 až 627.
+(1) Jestliže fyzická nebo právnická osoba prodává zboží jako podnikatel (dále jen „prodávající“) v rámci své podnikatelské činnosti, platí kromě obecných ustanovení o kupní smlouvě i následující ustanovení § 613 až 627.
+
+(2) Ustanovení tohoto oddílu se použijí i pro spotřebitelskou smlouvu o zhotovení věci na zakázku.
 
 ###### § 613
 
@@ -760,15 +762,15 @@ Věci, které mají vady, jež nebrání, aby mohlo být věci užíváno k urč
 
 ###### § 620
 
-(1) Při prodeji spotřebního zboží je záruční doba 24 měsíců; jde-li o prodej potravinářského zboží, je záruční doba osm dní, u prodeje krmiv tři týdny a u prodeje zvířat šest týdnů. Je-li na prodávané věci, jejím obalu nebo návodu k ní připojeném vyznačena v souladu se zvláštními právními předpisy<sup>4a)</sup> lhůta k použití věci, skončí záruční doba uplynutím této lhůty.
+(1) Při prodeji spotřebního zboží je záruční doba 24 měsíců.
 
 (2) U věcí, které jsou určeny k tomu, aby se jich užívalo po delší dobu, může být zvláštním právním předpisem záruční doba prodloužena nad dobu uvedenou v odstavci 1; prodloužení záruční doby se může týkat i jen některé součástky věci.
 
 (3) Na žádost kupujícího je prodávající povinen poskytnout záruku písemnou formou (záruční list). Záruční list musí obsahovat jméno a příjmení, název nebo obchodní firmu prodávajícího, jeho identifikační číslo, sídlo, jde-li o právnickou osobu, nebo bydliště, jde-li o fyzickou osobu. Umožňuje-li to povaha věci, postačuje namísto záručního listu vydat kupujícímu doklad o zakoupení věci obsahující uvedené údaje.
 
-(4) Pokud je to s ohledem na poskytovanou záruku potřebné, prodávající v záručním listě srozumitelným způsobem vysvětlí obsah poskytované záruky, uvede její rozsah, podmínky, dobu platnosti a způsob, jakým je možno uplatnit nároky z ní plynoucí. V záručním listu prodávající zároveň uvede, že poskytnutím záruky nejsou dotčena práva kupujícího, která se ke koupi věci váží podle zvláštních právních předpisů. Nesplněním povinností týkajících se vydání záručního listu není platnost záruky dotčena.
+(4) Pokud je to s ohledem na poskytovanou záruku potřebné, prodávající v záručním listě srozumitelným způsobem vysvětlí obsah poskytované záruky, uvede její rozsah, podmínky, dobu platnosti a způsob, jakým je možno uplatnit nároky z ní plynoucí. V záručním listu prodávající zároveň uvede, že poskytnutím záruky nejsou dotčena práva kupujícího, která se ke koupi věci váží. Nesplněním povinností týkajících se vydání záručního listu není platnost záruky dotčena.
 
-(5) Prohlášením v záručním listě vydaném kupujícímu může prodávající poskytnout záruku přesahující rozsah záruky stanovené v tomto zákoně; v záručním listě pak určí prodávající podmínky a rozsah prodloužení záruky.
+(5) Prohlášením v záručním listě vydaném kupujícímu může prodávající poskytnout záruku přesahující rozsah záruky stanovené v tomto zákoně; tato záruka musí být vždy v souladu se záručními podmínkami danými výrobcem a s jakoukoli související reklamou. V takovém případě musí záruční list vždy obsahovat náležitosti a být vydán v souladu s podmínkami podle odstavců 3 a 4.
 
 ###### § 621
 

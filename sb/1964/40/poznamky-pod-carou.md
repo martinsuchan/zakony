@@ -12,11 +12,10 @@
 
 <sup>2b)</sup> Směrnice Rady 85/577/EHS ze dne 20. prosince 1985 o ochraně spotřebitele v případě smluv uzavřených mimo obchodní prostory.\
 Směrnice Rady 93/13/EHS ze dne 5. dubna 1993 o nepřiměřených podmínkách ve spotřebitelských smlouvách.\
-Směrnice Evropského parlamentu a Rady 94/47/ES ze dne 26. října 1994 o ochraně nabyvatelů ve vztahu k některým aspektům smluv o nabytí práva k užívání nemovitostí na časový úsek.\
 Směrnice Evropského parlamentu a Rady 97/7/ES ze dne 20. května 1997 o ochraně spotřebitele v případě smluv uzavřených na dálku.\
 Směrnice Evropského parlamentu a Rady 2000/31/ES ze dne 8. června 2000 o některých právních aspektech služeb informační společnosti, zejména elektronického obchodu, na vnitřním trhu.\
 Směrnice Evropského parlamentu a Rady 2002/65/ES ze dne 23. září 2002 o uvádění finančních služeb pro spotřebitele na trh na dálku a o změně směrnice Rady 90/619/EHS a směrnic 97/7/ES a 98/27/ES.\
-Směrnice Evropského parlamentu a Rady 2007/64/ES ze dne 13. listopadu 2007 o platebních službách na vnitřním trhu, kterou se mění směrnice 97/7/ES, 2002/65/ES, 2005/60/ES a 2006/48/ES a zrušuje směrnice 97/5/ES.
+Směrnice Evropského parlamentu a Rady 2008/122/ES ze dne 14. ledna 2009 o ochraně spotřebitele ve vztahu k některým aspektům smluv o dočasném užívání ubytovacího zařízení (timeshare), o dlouhodobých rekreačních produktech, o dalším prodeji a o výměně.
 
 <sup>2c)</sup> § 2, § 3 písm. bb), § 23 a 66 zákona č. 37/2004 Sb., o pojistné smlouvě a o změně souvisejících zákonů (zákon o pojistné smlouvě).
 
@@ -49,8 +48,6 @@ Zákon SNR č. 266/1992 Sb., o katastru nemovitostí Slovenské republiky.
 § 276 až 302 občanského soudního řádu.
 
 <sup>4)</sup> Směrnice Evropského parlamentu a Rady 1999/44/ES, o určitých aspektech prodeje spotřebního zboží a záruk na spotřební zboží.
-
-<sup>4a)</sup> Například zákon č. 110/1997 Sb., o potravinách a tabákových výrobcích a o změně a doplnění některých souvisejících zákonů, ve znění pozdějších předpisů.
 
 <sup>5)</sup> § 1 zákona č. 53/1966 Sb., o ochraně zemědělského půdního fondu, ve znění zákona č. 75/1976 Sb.\
 § 2 zákona č. 61/1977 Sb., o lesích.
