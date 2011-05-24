@@ -1236,7 +1236,15 @@ Pronajímatel je oprávněn provádět stavební úpravy bytu a jiné podstatné
 
 (1) Nájemné při uzavírání nájemní smlouvy nebo změna nájemného v průběhu trvání nájemního vztahu se sjednává dohodou mezi pronajímatelem a nájemcem, nestanoví-li tento zákon nebo zvláštní právní předpis jinak.
 
-(2) Způsob výpočtu úhrady za plnění poskytovaná s užíváním bytu a způsob jejich placení stanoví zvláštní právní předpis.
+(2) Nedošlo-li ke sjednání nájemného dohodou, může pronajímatel písemně navrhnout nájemci zvýšení nájemného. Souhlasí-li nájemce s návrhem na zvýšení nájemného, zvyšuje se nájemné počínaje třetím kalendářním měsícem od doručení návrhu. Nesdělí-li nájemce pronajímateli písemně do dvou měsíců od doručení návrhu, že se zvýšením nájemného souhlasí, má pronajímatel právo navrhnout ve lhůtě dalších tří měsíců, aby výši nájemného určil soud. Soud na návrh pronajímatele rozhodne o určení nájemného, které je v místě a čase obvyklé. Výši nájemného soud určí ke dni podání návrhu soudu.
+
+(3) Soud může rozhodnout podle odstavce 2 také v případě nájmu, kde bylo nájemné sjednáno dohodou, a jde o nájem na dobu neurčitou, jestliže došlo k podstatné změně okolností, z nichž při sjednávání nájemného pronajímatel nebo nájemce vycházel.
+
+(4) Navrhuje-li nájemce snížení nájemného, použijí se ustanovení odstavců 2 a 3 obdobně.
+
+(5) Ustanovení odstavců 2 až 4 se nepoužije pro určení nájemného u družstevního bytu.
+
+(6) Způsob výpočtu úhrady za plnění poskytovaná s užíváním bytu a způsob jejich placení stanoví zvláštní právní předpis.
 
 ###### § 697
 
