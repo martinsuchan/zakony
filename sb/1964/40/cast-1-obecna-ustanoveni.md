@@ -184,7 +184,7 @@ K založení sdružení se vyžaduje písemná zakladatelská smlouva uzavřená
 
 (1) Před zánikem sdružení se vyžaduje likvidace, jestliže jmění sdružení nepřechází na právního nástupce.
 
-(2) Sdružení zaniká výmazem z registrace.
+(2) Sdružení zaniká výmazem z registrace. Před provedením výmazu krajský úřad zkoumá, zda jeho provedení nebrání probíhající trestní stíhání proti sdružení nebo výkon trestu, který mu byl uložen podle zvláštního právního předpisu.
 
 ###### § 21
 
