@@ -758,7 +758,7 @@ k) dovolují dodavateli převést práva a povinnosti ze smlouvy bez souhlasu sp
 
 ###### § 57
 
-(1) Byla-li spotřebitelská smlouva uzavřena mimo prostory obvyklé k podnikání dodavatele nebo nemá-li dodavatel žádné stálé místo k podnikání, může spotřebitel od smlouvy písemně odstoupit bez uvedení důvodů a bez jakékoliv sankce do 14 dnů od jejího uzavření; nedošlo-li dosud ke splnění dodávky zboží či služeb dodavatelem, může od smlouvy odstoupit bez uvedení důvodů a bez jakékoliv sankce do 1 měsíce. To neplatí ohledně smluv, u nichž si spotřebitel výslovně sjednal návštěvu dodavatele za účelem objednávky. Dodavatel je zároveň povinen vrátit spotřebiteli zaplacené finanční částky do 30 dnů od odstoupení od smlouvy.
+(1) Byla-li spotřebitelská smlouva uzavřena mimo prostory obvyklé k podnikání dodavatele nebo nemá-li dodavatel žádné stálé místo k podnikání, může spotřebitel od smlouvy písemně odstoupit bez uvedení důvodů a bez jakékoliv sankce do 14 dnů od jejího uzavření; nedošlo-li dosud ke splnění dodávky zboží či služeb dodavatelem, může od smlouvy odstoupit bez uvedení důvodů a bez jakékoliv sankce do 1 měsíce. To neplatí ohledně smluv o opravě nebo údržbě provedené v místě určeném spotřebitelem na jeho žádost, pokud dodavatel neprovedl jinou než vyžádanou opravu nebo údržbu nebo nedodal jiné zboží než nutné k provedení opravy nebo údržby. Dodavatel je zároveň povinen vrátit spotřebiteli zaplacené finanční částky do 30 dnů od odstoupení od smlouvy.
 
 (2) Dodavatel musí spotřebitele písemně upozornit na právo odstoupit od smlouvy nejpozději při uzavření smlouvy; písemné upozornění musí obsahovat i označení osoby, u níž je třeba toto právo uplatnit, včetně bydliště či sídla takové osoby.
 
