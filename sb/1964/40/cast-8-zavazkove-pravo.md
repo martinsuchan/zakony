@@ -554,7 +554,9 @@ Mají-li věřitel a dlužník vzájemné pohledávky, jejichž plnění je stej
 
 ###### § 583 – Neuplatnění práva
 
-K zániku práva proto, že nebylo ve stanovené době uplatněno, dochází jen v případech v zákoně uvedených. K zániku soud přihlédne, i když to dlužník nenamítne.
+(1) K zániku práva proto, že nebylo ve stanovené době uplatněno, dochází jen v případech v zákoně uvedených. K zániku soud přihlédne, i když to dlužník nenamítne.
+
+(2) Doba stanovená k uplatnění práva podle odstavce 1 neběží, pokud ohledně něj probíhá mediace podle zákona o mediaci.
 
 ###### § 584 – Splynutí
 
