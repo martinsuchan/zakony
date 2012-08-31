@@ -966,7 +966,7 @@ Změna v osobě věřitele nebo dlužníka nemá na běh promlčecí doby vliv.
 
 ###### § 112
 
-Uplatní-li věřitel v promlčecí době právo u soudu nebo u jiného příslušného orgánu a v zahájeném řízení řádně pokračuje, promlčecí doba od tohoto uplatnění po dobu řízení neběží. To platí i o právu, které bylo pravomocně přiznáno a pro které byl u soudu nebo u jiného příslušného orgánu navržen výkon rozhodnutí.
+Uplatní-li věřitel v promlčecí době právo u soudu nebo u jiného příslušného orgánu a v zahájeném řízení řádně pokračuje nebo je-li ohledně jeho práva zahájena mediace podle zákona o mediaci, promlčecí doba neběží od tohoto uplatnění po dobu řízení nebo od tohoto zahájení po dobu mediace. To platí i o právu, které bylo pravomocně přiznáno a pro které byl u soudu nebo u jiného příslušného orgánu navržen výkon rozhodnutí.
 
 ###### § 113
 
