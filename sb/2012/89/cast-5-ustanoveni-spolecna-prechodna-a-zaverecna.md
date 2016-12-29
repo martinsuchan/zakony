@@ -100,7 +100,7 @@ Bylo-li zahájeno řízení podle § 5 zákona č. 40/1964 Sb., občanského zá
 
 ###### § 3033
 
-(1) Osoby, které byly zbaveny způsobilosti k právním úkonům přede dnem nabytí účinnosti tohoto zákona nebo jejichž způsobilost k právním úkonům byla přede dnem nabytí účinnosti tohoto zákona omezena, nabudou svéprávnosti nejpozději uplynutím tří let ode dne nabytí účinnosti tohoto zákona, ledaže soud rozhodne jinak.
+(1) Osoby, které byly zbaveny způsobilosti k právním úkonům přede dnem nabytí účinnosti tohoto zákona nebo jejichž způsobilost k právním úkonům byla přede dnem nabytí účinnosti tohoto zákona omezena, nabudou svéprávnosti nejpozději uplynutím pěti let ode dne nabytí účinnosti tohoto zákona, ledaže soud rozhodne jinak.
 
 (2) Dokud jiný právní předpis nestanoví něco jiného, přechází opatrovnictví podle § 468 na obec, na jejímž území má opatrovanec bydliště.
 
