@@ -216,9 +216,7 @@ Závislá práce nezletilých mladších než patnáct let nebo nezletilých, kt
 
 ###### § 35
 
-(1) Nezletilý, který dovršil patnáct let a ukončil povinnou školní docházku, se může zavázat k výkonu závislé práce podle jiného právního předpisu.
-
-(2) Zákonný zástupce nezletilého, který nedosáhl věku šestnáct let, může rozvázat jeho pracovní poměr nebo smlouvu o výkonu práce zakládající mezi zaměstnancem a zaměstnavatelem obdobný závazek, pokud to je nutné v zájmu vzdělávání, vývoje nebo zdraví nezletilého, způsobem stanoveným jiným právním předpisem.
+Nezletilý, který dovršil patnáct let, se může zavázat k výkonu závislé práce podle jiného právního předpisu. Jako den nástupu do práce nesmí být sjednán den, který by předcházel dni, kdy nezletilý ukončí povinnou školní docházku.
 
 ###### § 36
 
@@ -350,7 +348,9 @@ Soud může v průběhu řízení o omezení svéprávnosti svěřit třetí oso
 
 ###### § 59
 
-Soud může svéprávnost omezit v souvislosti s určitou záležitostí na dobu nutnou pro její vyřízení, nebo na jinak určenou určitou dobu, nejdéle však na tři roky; uplynutím doby právní účinky omezení zanikají. Zahájí-li se však v této době řízení o prodloužení doby omezení, trvají právní účinky původního rozhodnutí až do vydání nového rozhodnutí, nejdéle však jeden rok.
+(1) Soud může svéprávnost omezit v souvislosti s určitou záležitostí na dobu nutnou pro její vyřízení, nebo na jinak určenou určitou dobu, nejdéle však na tři roky. Je-li zjevné, že se stav člověka v této době nezlepší, může soud svéprávnost omezit na dobu delší, nejdéle však na pět let.
+
+(2) Uplynutím doby omezení svéprávnosti právní účinky omezení zanikají. Zahájí-li se však v této době řízení o prodloužení doby omezení, trvají právní účinky původního rozhodnutí až do nového rozhodnutí, nejdéle však jeden rok.
 
 ###### § 60
 
@@ -656,7 +656,7 @@ Rozhodl-li soud o přípustnosti učiněného opatření, schvaluje se tím nuce
 
 (1) Člověk má právo rozhodnout, jak bude po jeho smrti naloženo s jeho tělem.
 
-(2) Provést pitvu nebo použít lidské tělo po smrti člověka pro potřeby lékařské vědy, výzkumu nebo k výukovým účelům bez souhlasu zemřelého lze jen, pokud tak stanoví jiný zákon.
+(2) Provést pitvu nebo použít lidské tělo po smrti člověka bez souhlasu zemřelého lze jen, pokud tak stanoví jiný zákon.
 
 ###### § 114
 
@@ -665,18 +665,6 @@ Rozhodl-li soud o přípustnosti učiněného opatření, schvaluje se tím nuce
 (2) Náklady pohřbu a opatření pohřebiště se hradí z pozůstalosti. Pokud pozůstalost nestačí ke krytí nákladů toho způsobu pohřbu, jaký si zesnulý přál, musí být pohřben alespoň slušným způsobem podle místních zvyklostí.
 
 (3) Jiný právní předpis stanoví, jakým způsobem a na čí náklady bude pohřben člověk, jehož pozůstalost ke krytí nákladů pohřbu nestačí a není-li nikdo ochoten uhradit náklady pohřbu dobrovolně.
-
-###### § 115
-
-Zemře-li člověk, aniž projeví souhlas s pitvou nebo s použitím svého těla po smrti způsobem podle § 113, platí, že s provedením pitvy nebo s takovým použitím svého těla nesouhlasí.
-
-###### § 116
-
-Kdo souhlasí, aby po jeho smrti bylo jeho tělo pitváno nebo použito způsobem podle § 113, zapíše své stanovisko do rejstříku vedeného podle jiného právního předpisu; tento souhlas lze projevit i ve veřejné listině, nebo vůči poskytovateli zdravotních služeb s účinky vůči tomuto poskytovateli.
-
-###### § 117
-
-Souhlas s pitvou nebo s použitím svého těla po smrti pro potřeby lékařské vědy, výzkumu nebo k výukovým účelům lze odvolat. Odvolá-li souhlas člověk ve zdravotnickém zařízení, může tak učinit prohlášením v písemné formě.
 
 ### Díl 3 – Právnické osoby
 
@@ -969,8 +957,6 @@ Statutárnímu orgánu náleží veškerá působnost, kterou zakladatelské pr�
 (1) Člen statutárního orgánu může zastupovat právnickou osobu ve všech záležitostech.
 
 (2) Náleží-li působnost statutárního orgánu více osobám, tvoří kolektivní statutární orgán. Neurčí-li zakladatelské právní jednání, jak jeho členové právnickou osobu zastupují, činí tak každý člen samostatně. Vyžaduje-li zakladatelské právní jednání, aby členové statutárního orgánu jednali společně, může člen právnickou osobu zastoupit jako zmocněnec samostatně, jen byl-li zmocněn k určitému právnímu jednání.
-
-(3) Má-li právnická osoba s kolektivním statutárním orgánem zaměstnance, pověří jednoho člena statutárního orgánu právním jednáním vůči zaměstnancům; jinak tuto působnost vykonává předseda statutárního orgánu.
 
 ###### § 165
 
@@ -2834,7 +2820,7 @@ Má-li zastoupený pro tutéž záležitost více zástupců, má se za to, že 
 
 (1) Ujednají-li si to strany, zastupuje jedna z nich druhou v ujednaném rozsahu jako zmocněnec.
 
-(2) Zmocnitel uvede rozsah zástupčího oprávnění v plné moci. Netýká-li se zastoupení jen určitého právního jednání, udělí se plná moc v písemné formě. Vyžaduje-li se pro právní jednání zvláštní forma, udělí se v téže formě i plná moc.
+(2) Zmocnitel uvede rozsah zástupčího oprávnění v plné moci. Netýká-li se zastoupení jen určitého právního jednání, udělí se plná moc v písemné formě. Vyžaduje-li se pro právní jednání zvláštní forma, udělí se v téže formě i plná moc. Vyžaduje-li se pro právní jednání forma veřejné listiny, postačí, bude-li plná moc k tomuto právnímu jednání udělena v písemné formě s úředně ověřeným podpisem.
 
 ###### § 442
 
@@ -3186,7 +3172,7 @@ Na ovladatelné přírodní síly, se kterými se obchoduje, se použijí přim�
 
 ###### § 498 – Nemovité a movité věci
 
-(1) Nemovité věci jsou pozemky a podzemní stavby se samostatným účelovým určením, jakož i věcná práva k nim, a práva, která za nemovité věci prohlásí zákon. Stanoví-li jiný právní předpis, že určitá věc není součástí pozemku, a nelze-li takovou věc přenést z místa na místo bez porušení její podstaty, je i tato věc nemovitá.
+(1) Nemovité věci jsou pozemky a podzemní stavby se samostatným účelovým určením, jakož i věcná práva k nim, a práva, která za nemovité věci prohlásí zákon. Stanoví-li zákon, že určitá věc není součástí pozemku, a nelze-li takovou věc přenést z místa na místo bez porušení její podstaty, je i tato věc nemovitá.
 
 (2) Veškeré další věci, ať je jejich podstata hmotná nebo nehmotná, jsou movité.
 
@@ -3242,7 +3228,7 @@ Součástí pozemku je rostlinstvo na něm vzešlé.
 
 ###### § 509
 
-Inženýrské sítě, zejména vodovody, kanalizace nebo energetické či jiné vedení, nejsou součástí pozemku. Má se za to, že součástí inženýrských sítí jsou i stavby a technická zařízení, která s nimi provozně souvisí.
+Liniové stavby, zejména vodovody, kanalizace nebo energetická či jiná vedení, a jiné předměty, které ze své povahy pravidelně zasahují více pozemků, nejsou součástí pozemku. Má se za to, že součástí liniových staveb jsou i stavby a technická zařízení, která s nimi provozně souvisí.
 
 **Příslušenství věci**
 

@@ -52,7 +52,7 @@ Ustanovení tohoto zákona o vlastníku pozemku platí obdobně pro vlastníka n
 
 (1) Ustanovení tohoto zákona o právnických osobách a spolku se použijí na odborové organizace a organizace zaměstnavatelů přiměřeně jen v tom rozsahu, v jakém to neodporuje jejich povaze zástupců zaměstnanců a zaměstnavatelů podle mezinárodních smluv, kterými je Česká republika vázána a které upravují svobodu sdružování a ochranu práva svobodně se sdružovat.
 
-(2) Odborová organizace, organizace zaměstnavatelů a jejich pobočné organizace vznikají dnem následujícím po dni, v němž bylo doručeno příslušnému orgánu veřejné moci oznámení o jejich založení.
+(2) Odborová organizace a organizace zaměstnavatelů vznikají dnem následujícím po dni, v němž bylo doručeno příslušnému orgánu veřejné moci oznámení o jejich založení; to platí obdobně, pokud dochází ke změně nebo zániku odborové organizace.
 
 ###### § 3026
 
@@ -146,6 +146,8 @@ Součástí společného jmění není věc vydaná podle právních předpisů 
 
 (2) Ustanovení společenské smlouvy nebo statutu právnických osob uvedených v odstavci 1, která odporují donucujícím ustanovením tohoto zákona, pozbývají závaznosti dnem nabytí jeho účinnosti; právnická osoba přizpůsobí do tří let ode dne nabytí účinnosti tohoto zákona společenskou smlouvu nebo statut úpravě tohoto zákona a doručí je orgánu veřejné moci, který vede veřejný rejstřík, do něhož je právnická osoba zapsána. Neučiní-li tak, příslušný orgán veřejné moci ji k tomu vyzve a stanoví ve výzvě dodatečnou přiměřenou lhůtu ke splnění této povinnosti; uplyne-li dodatečná lhůta marně, soud právnickou osobu na návrh orgánu veřejné moci nebo osoby, která na tom osvědčí právní zájem, zruší a nařídí její likvidaci.
 
+(3) Ustanovení odstavce 2 části věty druhé za středníkem se na odborové organizace a organizace zaměstnavatelů nevztahuje.
+
 ###### § 3042
 
 Odporuje-li název právnické osoby ustanovením tohoto zákona, přizpůsobí právnická osoba svůj název požadavkům tohoto zákona do dvou let ode dne nabytí jeho účinnosti. Není povinna tak učinit tehdy, jsou-li pro to důležité důvody, zejména užívala-li právnická osoba svůj název dlouhodobě a je-li pro ni tak příznačný, že jeho zaměnitelnost nebo klamavost nelze rozumně předpokládat.
@@ -168,7 +170,7 @@ Ustanovení § 128 se použije i na zakladatelská právní jednání a na přem
 
 ###### § 3046
 
-Odborová organizace, organizace zaměstnavatelů včetně organizací mezinárodních a jejich organizační jednotky evidované podle zákona č. 83/1990 Sb., o sdružování občanů, ve znění pozdějších předpisů, se považují za odborové organizace, organizace zaměstnavatelů, mezinárodní odborové organizace a jejich pobočné organizace podle tohoto zákona.
+Odborová organizace, organizace zaměstnavatelů včetně organizací mezinárodních a jejich organizační jednotky evidované podle zákona č. 83/1990 Sb., o sdružování občanů, ve znění pozdějších předpisů, se považují za odborové organizace a organizace zaměstnavatelů podle tohoto zákona.
 
 ###### § 3047
 

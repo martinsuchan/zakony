@@ -336,7 +336,7 @@ e) nabyl jeden z manželů náhradou za poškození, zničení nebo ztrátu své
 
 (2) Součástí společného jmění je zisk z toho, co náleží výhradně jednomu z manželů.
 
-(3) Součástí společného jmění je také podíl manžela v obchodní společnosti nebo družstvu, stal-li se manžel v době trvání manželství společníkem obchodní společnosti nebo členem družstva. To neplatí, pokud jeden z manželů nabyl podíl způsobem zakládajícím podle odstavce 1 jeho výlučné vlastnictví.
+(3) Součástí společného jmění je také podíl manžela v obchodní společnosti nebo družstvu, stal-li se manžel v době trvání manželství společníkem obchodní společnosti nebo členem družstva. To neplatí, pokud jeden z manželů nabyl podíl způsobem zakládajícím podle odstavce 1 jeho výlučné vlastnictví. Nabytí podílu nezakládá účast druhého manžela na této společnosti nebo družstvu, s výjimkou bytových družstev.
 
 ###### § 710
 
@@ -1530,9 +1530,9 @@ Co rodiče získají použitím majetku dítěte, nabývá dítě.
 
 ###### § 901
 
-(1) Povinnost a právo rodiče pečovat o jmění dítěte zaniká prohlášením úpadku na majetek rodiče. Není-li tu druhý rodič, který by mohl pečovat o jmění dítěte, soud jmenuje i bez návrhu opatrovníka pro správu jmění dítěte.
+(1) Povinnost a právo rodiče pečovat o jmění dítěte zaniká prohlášením konkursu na majetek rodiče nebo zastavením insolvenčního řízení z důvodu, že pro uspokojení věřitelů je majetek rodiče zcela nepostačující. Není-li tu druhý rodič, který by mohl pečovat o jmění dítěte, soud jmenuje i bez návrhu opatrovníka pro správu jmění dítěte.
 
-(2) Po uplynutí tří let od zrušení konkursu může soud na návrh rodiče nebo opatrovníka pro správu jmění dítěte omezení rodičovské odpovědnosti zrušit, ledaže by obnovení povinnosti a práva rodiče pečovat o jmění dítěte bylo v rozporu se zájmy dítěte.
+(2) Po uplynutí tří let od zrušení konkursu nebo zastavení insolvenčního řízení z důvodu, že pro uspokojení věřitelů je majetek dlužníka zcela nepostačující, může soud na návrh rodiče nebo opatrovníka pro správu jmění dítěte omezení rodičovské odpovědnosti zrušit, ledaže by obnovení povinnosti a práva rodiče pečovat o jmění dítěte bylo v rozporu se zájmy dítěte.
 
 ###### § 902
 
@@ -1646,7 +1646,9 @@ Nežijí-li spolu rodiče nezletilého dítěte, které nenabylo plné svépráv
 
 ###### § 921
 
-Výživné se plní v pravidelných dávkách a je splatné vždy na měsíc dopředu, ledaže soud rozhodl jinak nebo se osoba výživou povinná dohodla s osobou oprávněnou jinak.
+(1) Výživné se plní v pravidelných dávkách a je splatné vždy na měsíc dopředu, ledaže soud rozhodl jinak nebo se osoba výživou povinná dohodla s osobou oprávněnou jinak.
+
+(2) Po osobě výživou povinné, která je v prodlení s placením výživného, může osoba oprávněná požadovat zaplacení úroku z prodlení.
 
 ###### § 922
 
