@@ -3268,7 +3268,7 @@ Závěť, kterou zůstavitel nenapsal vlastní rukou, musí vlastní rukou podep
 
 ###### § 1537
 
-Zůstavitel může projevit poslední vůli ve veřejné listině. Pořizuje-li závěť v této formě osoba nevidomá nebo osoba se smyslovým postižením, která nemůže číst nebo psát, použije se § 1535 obdobně.
+Zůstavitel může projevit poslední vůli ve veřejné listině.
 
 ###### § 1538
 

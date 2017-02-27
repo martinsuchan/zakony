@@ -988,7 +988,7 @@ Odstoupí-li spotřebitel od smlouvy uvedené v § 1852 odst. 1 písm. a), vztah
 
 ###### § 1867
 
-Uzavřel-li spotřebitel na období delší než jeden rok smlouvu, kterou nabyl za úplatu právo na výhodu spojenou s ubytováním, popřípadě s dopravou nebo jinými službami, a zaplatil-li druhou splátku, má právo kdykoli poté a bez uvedení důvodu od smlouvy v písemné formě odstoupit ve lhůtě čtrnácti dnů ode dne, kdy ho podnikatel vyzval k zaplacení kterékoli další platby nebo splátky.
+Uzavřel-li spotřebitel na období delší než jeden rok smlouvu, kterou nabyl za úplatu právo na výhodu spojenou s ubytováním, popřípadě s dopravou nebo jinými službami, má právo ve lhůtě čtrnácti dnů ode dne, kdy obdržel výzvu podle § 1866 odst. 2, počínaje obdržením výzvy k zaplacení druhé splátky, vypovědět smlouvu bez výpovědní doby, a to bez uvedení důvodu a bez jakékoliv sankce. Toto ustanovení se nedotýká jiných způsobů zániku závazku stanovených zákonem nebo smlouvou.
 
 ### Díl 5 – Společné dluhy a pohledávky
 
@@ -1672,7 +1672,7 @@ Byla-li pohledávka postupně převedena na několik osob, může dlužník pou�
 
 (1) Zakazuje se započtení proti pohledávce výživného pro nezletilého, který není plně svéprávný.
 
-(2) Zakazuje se započtení proti pohledávce na náhradu újmy způsobené na zdraví, ledaže se jedná o vzájemnou pohledávku na náhradu téhož druhu, a proti pohledávce mzdy, platu, odměny ze smlouvy o výkonu závislé práce zakládající mezi zaměstnancem a zaměstnavatelem obdobný závazek a náhradě mzdy nebo platu ve výši přesahující jejich polovinu.
+(2) Zakazuje se započtení proti pohledávce na náhradu újmy způsobené na zdraví, ledaže se jedná o vzájemnou pohledávku na náhradu téhož druhu.
 
 ###### § 1989
 
@@ -1992,7 +1992,7 @@ Pomine-li důvod trvání zajišťovacího převodu práva, umožní věřitel o
 
 ###### § 2045
 
-(1) Dluh lze zajistit dohodou věřitele a dlužníka o srážkách ze mzdy nebo platu, z odměny ze smlouvy o výkonu závislé práce zakládající mezi zaměstnancem a zaměstnavatelem obdobný závazek nebo z náhrady mzdy nebo platu ve výši nepřesahující jejich polovinu. Nejde-li o srážky podle věty první k uspokojení práva zaměstnavatele, je třeba k uzavření dohody předchozího souhlasu zaměstnavatele.
+(1) Dluh lze zajistit dohodou věřitele a dlužníka o srážkách ze mzdy nebo platu, z odměny ze smlouvy o výkonu závislé práce zakládající mezi zaměstnancem a zaměstnavatelem obdobný závazek nebo z náhrady mzdy nebo platu. Nejde-li o srážky podle věty první k uspokojení práva zaměstnavatele, je třeba k uzavření dohody předchozího souhlasu zaměstnavatele.
 
 (2) Proti plátci mzdy nebo platu nabývá věřitel práva na výplatu srážek okamžikem, kdy byla plátci dohoda předložena.
 
@@ -3198,7 +3198,7 @@ Strany si mohou ujednat každoroční zvyšování nájemného.
 
 ###### § 2254 – Jistota
 
-(1) Ujednají-li strany, že nájemce dá pronajímateli peněžitou jistotu, že zaplatí nájemné a splní jiné povinnosti vyplývající z nájmu, nesmí být jistota vyšší než šestinásobek měsíčního nájemného.
+(1) Ujednají-li strany, že nájemce dá pronajímateli peněžitou jistotu, že zaplatí nájemné a splní jiné povinnosti vyplývající z nájmu, nesmí být jistota vyšší než trojnásobek měsíčního nájemného.
 
 (2) Při skončení nájmu pronajímatel vrátí jistotu nájemci; započte si přitom, co mu nájemce případně z nájmu dluží. Nájemce má právo na úroky z jistoty od jejího poskytnutí alespoň ve výši zákonné sazby.
 
@@ -3482,9 +3482,11 @@ Zemře-li nájemce, nájem služebního bytu skončí. Osoba, která v bytě byd
 
 ###### § 2301
 
-(1) Ustanovení § 2279 se u bytu zvláštního určení nepoužije. Zemře-li nájemce, nájem bytu zvláštního určení skončí a pronajímatel vyzve osoby, které bydlely v bytě společně s nájemcem, aby byt vyklidily nejpozději do tří měsíců ode dne, kdy výzvu obdrží; nejsou-li v bytě takové osoby, pronajímatel vyzve obdobně nájemcovy dědice.
+(1) Zemře-li nájemce, nájem bytu zvláštního určení skončí a pronajímatel vyzve členy nájemcovy domácnosti, kteří v bytě žili ke dni smrti nájemce a nemají vlastní byt, aby byt vyklidili nejpozději do šesti měsíců ode dne, kdy výzvu obdrží. Nejsou-li v bytě takové osoby, pronajímatel vyzve nájemcovy dědice, aby byt vyklidili nejpozději do tří měsíců ode dne, kdy výzvu obdrží.
 
-(2) Nájem bytu zvláštního určení může pronajímatel vypovědět pouze s předchozím souhlasem toho, kdo takový byt svým nákladem zřídil, popřípadě jeho právního nástupce.
+(2) Pokud v bytě zvláštního určení žila ke dni smrti nájemce osoba zdravotně postižená nebo osoba, která dosáhla věku sedmdesáti let, která žila s nájemcem nejméně jeden rok ve společné domácnosti a nemá vlastní byt, přejde na ni nájem ke dni smrti nájemce, pokud se pronajímatel s touto osobou nedohodnou jinak.
+
+(3) Nájem bytu zvláštního určení může pronajímatel vypovědět pouze s předchozím souhlasem toho, kdo takový byt svým nákladem zřídil, popřípadě jeho právního nástupce.
 
 ##### Pododdíl 3 – Zvláštní ustanovení o nájmu prostoru sloužícího podnikání
 
