@@ -856,22 +856,6 @@ d) řízení orgánu veřejné moci nebo výkonu veřejné správy bez zákonné
 
 Veřejně prospěšná je právnická osoba, jejímž posláním je přispívat v souladu se zakladatelským právním jednáním vlastní činností k dosahování obecného blaha, pokud na rozhodování právnické osoby mají podstatný vliv jen bezúhonné osoby, pokud nabyla majetek z poctivých zdrojů a pokud hospodárně využívá své jmění k veřejně prospěšnému účelu.
 
-###### § 147
-
-Veřejně prospěšná právnická osoba má právo na zápis statusu veřejné prospěšnosti do veřejného rejstříku, pokud splní podmínky stanovené jiným právním předpisem.
-
-###### § 148
-
-Je-li ve veřejném rejstříku zapsán status veřejné prospěšnosti, vymaže jej ten, kdo veřejný rejstřík vede, pokud se právnická osoba statusu veřejné prospěšnosti vzdá, nebo pokud o jeho odnětí rozhodne soud. Výmazem z veřejného rejstříku status veřejné prospěšnosti zaniká.
-
-###### § 149
-
-Soud o odnětí statusu veřejné prospěšnosti rozhodne na návrh osoby, která na tom má právní zájem, nebo i bez návrhu v případě, že právnická osoba přestane splňovat podmínky pro jeho nabytí a nedostatek ani na výzvu soudu v přiměřené lhůtě neodstraní.
-
-###### § 150
-
-Jen právnická osoba, jejíž status veřejné prospěšnosti je ve veřejném rejstříku zapsán, má právo uvést ve svém názvu, že je veřejně prospěšná.
-
 **Orgány právnické osoby**
 
 ###### § 151
@@ -1376,10 +1360,6 @@ Pokračuje-li spolek v činnosti i poté, co byl jeho zápis do veřejného rejs
 
 (2) Hlavní spolek nezanikne dříve, než zaniknou všechny pobočné spolky.
 
-###### § 231
-
-Nabytím statusu veřejné prospěšnosti pro hlavní spolek nabývají tento status i pobočné spolky. Vzdá-li se hlavní spolek statusu veřejné prospěšnosti, nebo je-li mu odejmut, pozbývají jej i pobočné spolky.
-
 **Členství**
 
 ###### § 232
@@ -1634,7 +1614,7 @@ Likvidátor zpeněží likvidační podstatu pouze v tom rozsahu, v jakém to je
 
 ###### § 272
 
-(1) Likvidátor naloží s likvidačním zůstatkem podle stanov. Určí-li stanovy spolku se statusem veřejné prospěšnosti, že má být likvidační zůstatek použit k jiným než veřejně prospěšným cílům, nepřihlíží se k tomu.
+(1) Likvidátor naloží s likvidačním zůstatkem podle stanov.
 
 (2) Nelze-li s likvidačním zůstatkem naložit podle stanov, nabídne likvidátor likvidační zůstatek spolku s účelem obdobným. Není-li to možné, nabídne likvidátor likvidační zůstatek obci, na jejímž území má spolek sídlo. Nepřijme-li obec nabídku do dvou měsíců, nabývá likvidační zůstatek kraj, na jehož území má spolek sídlo. Získá-li likvidační zůstatek obec nebo kraj, použije jej jen k veřejně prospěšnému cíli.
 
