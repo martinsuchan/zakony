@@ -2,8 +2,8 @@
 
 ze dne 3. února 2012
 
-> **Znění účinné od 28. 2. 2017** · poslední změna: 460/2016 Sb.  
-> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/2012/89/2017-02-28) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
+> **Znění účinné od 1. 1. 2018** · poslední změna: 460/2016 Sb., 303/2017 Sb.  
+> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/2012/89/2018-01-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
 
 Parlament se usnesl na tomto zákoně České republiky:
 

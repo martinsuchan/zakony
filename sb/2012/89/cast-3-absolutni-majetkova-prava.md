@@ -844,15 +844,13 @@ Spoluvlastník může se svým podílem nakládat podle své vůle. Takové nakl
 
 ###### § 1124
 
-(1) Bylo-li spoluvlastnictví založeno pořízením pro případ smrti nebo jinou právní skutečností tak, že spoluvlastníci nemohli svá práva a povinnosti od počátku ovlivnit, a převádí-li některý ze spoluvlastníků svůj podíl, mají ostatní spoluvlastníci k podílu po dobu šesti měsíců ode dne vzniku spoluvlastnictví předkupní právo, ledaže spoluvlastník podíl převádí jinému spoluvlastníku nebo svému manželu, sourozenci nebo příbuznému v řadě přímé. Neujednají-li si spoluvlastníci, jak předkupní právo vykonají, mají právo vykoupit podíl poměrně podle velikosti podílů.
+(1) Převádí-li se spoluvlastnický podíl na nemovité věci, mají spoluvlastníci předkupní právo, ledaže jde o převod osobě blízké. Nedohodnou-li se spoluvlastníci o výkonu předkupního práva, mají právo vykoupit podíl poměrně podle velikosti podílů.
 
-(2) Předkupní právo mají spoluvlastníci i v případě, že některý ze spoluvlastníků převádí podíl bezúplatně; tehdy mají spoluvlastníci právo podíl vykoupit za obvyklou cenu. To platí i v jiných případech zákonného předkupního práva.
+(2) Odstavec 1 se použije i v případě, že některý ze spoluvlastníků převádí podíl bezúplatně; tehdy mají spoluvlastníci právo podíl vykoupit za obvyklou cenu.
 
 ###### § 1125
 
-(1) Vzniklo-li spoluvlastnictví k zemědělskému závodu pořízením pro případ smrti nebo jinou právní skutečností tak, že spoluvlastníci nemohli svá práva a povinnosti od počátku ovlivnit, a převádí-li některý ze spoluvlastníků svůj podíl, mají ostatní spoluvlastníci k podílu předkupní právo; předkupní právo se vztahuje i na dědický podíl. Neujednají-li si spoluvlastníci nebo spoludědicové, jak předkupní právo vykonají, mají právo vykoupit podíl poměrně podle velikosti podílů.
-
-(2) Převádí-li spoluvlastník svůj podíl osobě, která by byla jeho dědicem podle ustanovení o zákonné posloupnosti dědiců, nebo jinému spoluvlastníku, odstavec 1 se nepoužije. To platí i v případě, že se spoluvlastník předkupního práva v písemné formě vzdal.
+Spoluvlastník se může vzdát předkupního práva podle § 1124 s účinky pro své právní nástupce. Jde-li o nemovitou věc zapsanou do veřejného seznamu, vzdání se předkupního práva se do něj zapíše.
 
 #### Oddíl 3 – Správa společné věci
 
@@ -2782,7 +2780,11 @@ K majetku, který je povinen vydat, má správce zadržovací právo k zajiště
 
 ###### § 1451
 
-Svěřenský fond vznikne, když svěřenský správce přijme pověření k jeho správě; je-li svěřenských správců více, postačí, pokud pověření přijme alespoň jeden z nich. Byl-li však svěřenský fond zřízen pořízením pro případ smrti, vznikne smrtí zůstavitele.
+(1) Svěřenský fond je zřízen, když svěřenský správce přijme pověření k jeho správě; je-li svěřenských správců více, postačí, pokud pověření přijme alespoň jeden z nich.
+
+(2) Svěřenský fond vzniká dnem zápisu do evidence svěřenských fondů.
+
+(3) Byl-li však svěřenský fond zřízen pořízením pro případ smrti, vznikne smrtí zůstavitele. Do evidence svěřenských fondů se zapíše po svém vzniku.
 
 ###### § 1452
 
@@ -2798,9 +2800,11 @@ c) vymezení účelu svěřenského fondu,
 
 d) podmínky pro plnění ze svěřenského fondu,
 
-e) údaj o době trvání svěřenského fondu; není-li uvedena, platí, že fond byl zřízen na dobu neurčitou, a
+e) údaj o době trvání svěřenského fondu; není-li uvedena, platí, že fond byl zřízen na dobu neurčitou,
 
-f) má-li být ze svěřenského fondu plněno určité osobě jako obmyšlenému, určení této osoby, nebo způsobu, jak bude obmyšlený určen.
+f) má-li být ze svěřenského fondu plněno určité osobě jako obmyšlenému, určení této osoby, nebo způsobu, jak bude obmyšlený určen, a
+
+g) počet svěřenských správců a způsob jejich jednání.
 
 (3) Statut vyžaduje formu veřejné listiny.
 
@@ -2834,7 +2838,9 @@ Svěřenskému správci náleží plná správa majetku ve svěřenském fondu. 
 
 (2) Nevyužije-li zakladatel práva podle odstavce 1, jmenuje obmyšleného a určí mu plnění ze svěřenského fondu svěřenský správce. Jedná-li se o svěřenský fond zřízený k soukromému účelu, může svěřenský správce vykonat toto právo, jestliže statut určí okruh osob, ze kterého lze obmyšleného jmenovat.
 
-(3) Obmyšlenému lze přiznat právo na plody nebo užitky ze svěřenského fondu nebo právo na majetek ze svěřenského fondu, případně na podíly na nich.
+(3) Jmenování nebo jiné určení obmyšleného svěřenského fondu zřízeného k soukromému účelu je účinné dnem, kdy byl obmyšlený zapsán do evidence svěřenských fondů.
+
+(4) Obmyšlenému lze přiznat právo na plody nebo užitky ze svěřenského fondu nebo právo na majetek ze svěřenského fondu, případně na podíly na nich.
 
 ###### § 1458
 
@@ -2924,7 +2930,7 @@ Při zániku správy svěřenského fondu vydá svěřenský správce majetek to
 
 ###### § 1474
 
-Naloží-li svěřenský správce při zániku správy s majetkem podle statutu, popřípadě vydá-li majetek podle § 1472 nebo převede-li jej podle § 1473, svěřenský fond zanikne.
+Naloží-li svěřenský správce při zániku správy s majetkem podle statutu, popřípadě vydá-li majetek podle § 1472 nebo převede-li jej podle § 1473, svěřenský fond zanikne. Svěřenský správce podá návrh na výmaz svěřenského fondu z evidence svěřenských fondů do třiceti dnů od zániku svěřenského fondu.
 
 ## HLAVA III – DĚDICKÉ PRÁVO
 
