@@ -510,7 +510,7 @@ a) svoji totožnost, popřípadě telefonní číslo nebo adresu pro doručován
 
 b) označení zboží nebo služby a popis jejich hlavních vlastností,
 
-c) cenu zboží nebo služby, případně způsob jejího výpočtu včetně všech daní a poplatků,
+c) cenu zboží nebo služby, případně způsob jejího výpočtu včetně všech daní, poplatků a jiných obdobných peněžitých plnění,
 
 d) způsob platby a způsob dodání nebo plnění,
 
@@ -606,7 +606,7 @@ c) v případě, že se jedná o smlouvu, jejímž předmětem je opakované pln
 
 d) v případě smlouvy uzavírané na dobu neurčitou nebo jejímž předmětem je opakované plnění, údaj o ceně nebo způsobu jejího určení za jedno zúčtovací období, kterým je vždy jeden měsíc, pokud je tato cena neměnná,
 
-e) v případě smluv uzavíraných na dobu neurčitou nebo jejímž předmětem je opakované plnění, údaje o veškerých daních, poplatcích a nákladech na dodání zboží nebo služby určených způsobem podle písmena b),
+e) v případě smluv uzavíraných na dobu neurčitou nebo jejímž předmětem je opakované plnění, údaje o veškerých daních, poplatcích, jiných obdobných peněžitých plněních a nákladech na dodání zboží nebo služby určených způsobem podle písmena b),
 
 f) pokud lze využít práva na odstoupení od smlouvy, podmínky, lhůtu a postupy pro uplatnění tohoto práva, jakož i formulář pro odstoupení od smlouvy, jehož náležitosti stanoví prováděcí právní předpis,
 
@@ -624,7 +624,7 @@ j) údaj o existenci, způsobu a podmínkách mimosoudního vyřizování stíž
 
 ###### § 1821
 
-Pokud podnikatel spotřebiteli nesdělil údaje o dalších daních a poplatcích, které spotřebitel ponese podle § 1811 odst. 2 písm. c) nebo o nákladech podle § 1811 odst. 2 písm. e) nebo podle § 1820 odst. 1 písm. g), není spotřebitel povinen tyto daně, poplatky nebo náklady podnikateli hradit.
+Pokud podnikatel spotřebiteli nesdělil údaje o dalších daních, poplatcích a jiných obdobných peněžitých plněních, které spotřebitel ponese podle § 1811 odst. 2 písm. c) nebo o nákladech podle § 1811 odst. 2 písm. e) nebo podle § 1820 odst. 1 písm. g), není spotřebitel povinen tyto daně, poplatky, jiná obdobná peněžitá plnění nebo náklady podnikateli hradit.
 
 ###### § 1822 – Obsah smlouvy
 
@@ -776,7 +776,7 @@ V případě pochybností musí podnikatel prokázat, že sdělil spotřebiteli 
 
 ###### § 1840
 
-Ustanovení tohoto pododdílu se nepoužijí na smlouvu
+(1) Ustanovení tohoto pododdílu se nepoužijí na smlouvu
 
 a) jejímž předmětem je poskytování sociálních služeb, sociálního bydlení, péče o děti a podpora osob, které se trvale nebo dočasně nacházejí v nouzové situaci,
 
@@ -788,15 +788,15 @@ d) jejímž předmětem je vznik, převod či zánik práva k nemovité věci a 
 
 e) jejímž předmětem je výstavba nové budovy a podstatná přestavba budovy,
 
-f) o zájezdu,
+f) o dodávce potravin, nápojů nebo jiného zboží běžné spotřeby dodávaného do spotřebitelovy domácnosti nebo do jiného místa, které spotřebitel určil,
 
-g) o dodávce potravin, nápojů nebo jiného zboží běžné spotřeby dodávaného do spotřebitelovy domácnosti nebo do jiného místa, které spotřebitel určil,
+g) o přepravě osoby,
 
-h) o přepravě osoby,
+h) uzavřenou při použití prodejních automatů nebo automatizovaných obchodních prostor, nebo
 
-i) uzavřenou při použití prodejních automatů nebo automatizovaných obchodních prostor, nebo
+i) uzavřenou s poskytovatelem veřejně dostupné služby elektronických komunikací prostřednictvím telefonního automatu za účelem jeho používání nebo uzavřenou za účelem jediného spojení spotřebitele telefonem, faxem nebo internetem.
 
-j) uzavřenou s poskytovatelem veřejně dostupné služby elektronických komunikací prostřednictvím telefonního automatu za účelem jeho používání nebo uzavřenou za účelem jediného spojení spotřebitele telefonem, faxem nebo internetem.
+(2) Ustanovení tohoto pododdílu se nepoužijí ani na smlouvu o zájezdu. Má-li však být tato smlouva uzavřena s použitím elektronických prostředků, použijí se ustanovení § 1824 a 1827.
 
 ##### Pododdíl 2 – Finanční služby
 
@@ -820,7 +820,7 @@ b) hlavní předmět svého podnikání,
 
 c) název a sídlo orgánu odpovědného za výkon dohledu nebo státního dozoru nad činností podnikatele, jde-li o podnikání na základě povolení,
 
-d) celkovou cenu poskytované služby včetně všech poplatků, jakož i daní placených prostřednictvím podnikatele a jiných souvisejících nákladů; nelze-li přesnou celkovou cenu určit předem, pak veškeré údaje o způsobu výpočtu konečné ceny umožňující spotřebiteli si tuto cenu ověřit,
+d) celkovou cenu poskytované služby včetně všech daní, poplatků a jiných obdobných peněžitých plnění placených prostřednictvím podnikatele a jiných souvisejících nákladů; nelze-li přesnou celkovou cenu určit předem, pak veškeré údaje o způsobu výpočtu konečné ceny umožňující spotřebiteli si tuto cenu ověřit,
 
 e) údaje o dalších daních nebo nákladech, které se prostřednictvím podnikatele nehradí nebo které podnikatel nevybírá,
 
@@ -982,7 +982,7 @@ Odstoupí-li spotřebitel od smlouvy uvedené v § 1852 odst. 1 písm. a), vztah
 
 ###### § 1866
 
-(1) Uzavřel-li spotřebitel na období delší než jeden rok smlouvu, kterou nabyl za úplatu právo na výhodu spojenou s ubytováním, popřípadě s dopravou nebo jinými službami, nepřihlíží se k ujednání, které ho zavazuje hradit platby na základě této smlouvy, včetně členského poplatku, jinak než v rovnoměrných platbách rozdělených do ročních splátek v téže výši. To neplatí, pokud si strany ujednají změnu výše ročních splátek po prvním roce podle vývoje cen.
+(1) Uzavřel-li spotřebitel na období delší než jeden rok smlouvu, kterou nabyl za úplatu právo na výhodu spojenou s ubytováním, popřípadě s dopravou nebo jinými službami, nepřihlíží se k ujednání, které ho zavazuje hradit platby na základě této smlouvy, včetně úplaty za členství, jinak než v rovnoměrných platbách rozdělených do ročních splátek v téže výši. To neplatí, pokud si strany ujednají změnu výše ročních splátek po prvním roce podle vývoje cen.
 
 (2) Podnikatel vyzve v textové podobě spotřebitele k zaplacení pokaždé nejpozději čtrnáct dnů předem; jinak je dluh splatný ve lhůtě čtrnácti dnů poté, co podnikatel spotřebitele k zaplacení vyzval.
 
@@ -4722,185 +4722,289 @@ c) převedl-li obchodní zástupce práva a povinnosti z obchodního zastoupení
 
 ###### § 2521
 
-Smlouvou o zájezdu se pořadatel zavazuje obstarat pro zákazníka předem připravený soubor služeb cestovního ruchu (zájezd) a zákazník se zavazuje zaplatit souhrnnou cenu.
+(1) Smlouvou o zájezdu se pořadatel zavazuje obstarat pro zákazníka zájezd a zákazník se zavazuje zaplatit celkovou cenu.
+
+(2) Zájezdem je soubor služeb cestovního ruchu podle zákona upravujícího některé podmínky podnikání a výkon některých činností v oblasti cestovního ruchu.
 
 ###### § 2522
 
-(1) Platí, že zájezd je soubor služeb cestovního ruchu, pokud je uspořádán na dobu delší než dvacet čtyři hodiny nebo zahrnuje-li přenocování a obsahuje-li alespoň dvě z těchto plnění:
-
-a) ubytování,
-
-b) dopravu,
-
-c) jinou službu cestovního ruchu, která není doplňkem dopravy nebo ubytování a tvoří významnou část souboru nabízených služeb.
-
-(2) Účtuje-li pořadatel jednotlivá dílčí plnění v rámci téhož zájezdu odděleně, nezprošťuje ho to povinností podle tohoto dílu.
+Obstarává-li se zájezd na základě několika smluv, použijí se ustanovení tohoto dílu na všechny smlouvy.
 
 ###### § 2523
 
-(1) Za pořadatele se považuje ten, kdo nabízí zájezd veřejnosti nebo skupině osob podnikatelským způsobem, a to i prostřednictvím třetí osoby.
+(1) Za pořadatele se považuje ten, kdo nabízí zájezd veřejnosti nebo skupině osob podnikatelským způsobem, a to i prostřednictvím třetí osoby. Za pořadatele se považuje také podnikatel, který předává údaje o zákazníkovi dalšímu podnikateli podle zákona upravujícího některé podmínky podnikání a výkon některých činností v oblasti cestovního ruchu.
 
 (2) Kdo zprostředkuje nebo zařídí jednotlivé služby cestovního ruchu, se považuje za pořadatele, vyvolá-li na základě zvláštních okolností u třetích osob představu, že služby cestovního ruchu poskytuje jako zájezd na vlastní odpovědnost.
 
 ###### § 2524
 
-Pořadatel sdělí zákazníkovi vhodným způsobem ještě před uzavřením smlouvy údaje o pasových a vízových požadavcích, lhůtách pro jejich vyřízení a sdělí mu také, jaké zdravotní doklady jsou pro cestu a pobyt požadovány.
+(1) Pořadatel nebo zprostředkovatel prodeje zájezdu sdělí zákazníkovi jasným, srozumitelným a zřetelným způsobem před tím, než učiní závaznou objednávku, nebo před uzavřením smlouvy údaje uvedené v zákoně upravujícím některé podmínky podnikání a výkon některých činností v oblasti cestovního ruchu.
 
-**Potvrzení zájezdu**
+(2) Pokud pořadatel nebo zprostředkovatel prodeje zájezdu nesdělil zákazníkovi celkovou cenu zájezdu včetně daní, poplatků a jiných obdobných peněžitých plnění a veškerých případných dalších nákladů, není zákazník povinen tyto daně, poplatky, jiná obdobná peněžitá plnění a další náklady uhradit. To platí i v případě, že nelze tyto daně, poplatky, jiná obdobná peněžitá plnění a další náklady přiměřeným způsobem vyčíslit před uzavřením smlouvy, a v případě, že pořadatel nebo zprostředkovatel prodeje zájezdu nesdělil zákazníkovi druh dalších nákladů, jež mu mohou ještě vzniknout.
+
+**Potvrzení o zájezdu**
 
 ###### § 2525
 
-(1) Pořadatel vydá zákazníkovi při uzavření smlouvy či bezprostředně po jejím uzavření doklad o smlouvě (potvrzení o zájezdu). Potvrzení o zájezdu vyžaduje písemnou formu.
+(1) Pořadatel vydá zákazníkovi při uzavření smlouvy či bezprostředně po jejím uzavření doklad o smlouvě (potvrzení o zájezdu) v textové podobě.
 
 (2) Je-li smlouva vyhotovena v písemné formě, nahradí její stejnopis potvrzení o zájezdu, obsahuje-li všechny náležitosti stanovené pro potvrzení o zájezdu.
 
-(3) Obsahují-li smlouva i potvrzení o zájezdu údaje, které se liší, může se zákazník dovolat toho, co je pro něho výhodnější.
+(3) Je-li smlouva uzavřena za současné fyzické přítomnosti smluvních stran, může zákazník požadovat její vyhotovení na listině.
+
+(4) Obsahují-li smlouva i potvrzení o zájezdu údaje, které se liší, může se zákazník dovolat toho, co je pro něho výhodnější.
+
+(5) U smluv uzavřených mimo obchodní prostory podle § 1828 musí být smlouva nebo potvrzení o zájezdu poskytnuto zákazníkovi na listině; na jiném trvalém nosiči jen, pokud s tím zákazník souhlasí.
 
 ###### § 2526
 
-Spolu s potvrzením o zájezdu vydá pořadatel zákazníkovi doklad o svém pojištění podle jiného právního předpisu vystavený pojistitelem.
+Spolu s potvrzením o zájezdu vydá pořadatel zákazníkovi doklad o sjednaném pojištění pro případ úpadku vystavený pojistitelem nebo doklad o bankovní záruce pro případ úpadku vystavený bankou nebo zahraniční bankou.
 
-###### § 2527
+###### § 2527 – Hlavní náležitosti potvrzení o zájezdu
 
-(1) Pořadatel v potvrzení o zájezdu uvede
+Pořadatel v potvrzení o zájezdu uvede
 
-a) označení smluvních stran,
+a) místo určení cesty nebo pobytu, trasu a délku pobytu včetně termínů a, je-li součástí ubytování, i počet nocí,
 
-b) vymezení zájezdu alespoň uvedením času jeho zahájení a ukončení a všech služeb cestovního ruchu zahrnutých do ceny zájezdu, jakož i místa jejich poskytnutí a doby jejich trvání,
+b) ujednané dopravní prostředky, jejich vlastnosti a kategorie, místa, data a časy odjezdu a příjezdu, trvání a místa zastávek a dopravní spojení; není-li přesný čas ještě stanoven, sdělí pořadatel a tam, kde je to významné, zprostředkovatel prodeje zájezdu zákazníkovi přibližný čas odjezdu a příjezdu,
 
-c) údaj o ceně zájezdu včetně časového rozvrhu plateb a výše zálohy, jakož i o poplatcích, které nejsou zahrnuty do souhrnné ceny,
+c) umístění, hlavní znaky a případnou turistickou kategorii, do níž je podle pravidel státu místa určení cesty nebo pobytu ubytování zařazeno,
 
-d) označení způsobu, jakým má zákazník uplatnit své právo z porušení povinnosti pořadatele včetně údaje o lhůtě, ve které může své právo uplatnit, a
+d) ujednané stravování,
 
-e) výši odstupného, které zákazník pořadateli uhradí, v případech stanovených v § 2536.
+e) návštěvy, výlety nebo jiné služby zahrnuté v celkové ceně zájezdu,
 
-(2) Pořadatel v potvrzení o zájezdu dále uvede, zahrnuje-li zájezd
+f) údaj, zda některá ze služeb cestovního ruchu bude zákazníkovi poskytována v rámci skupiny a, je-li tomu tak a je-li to možné, o přibližné velikosti skupiny, pokud to není zřejmé ze souvislostí,
 
-a) další služby, jejichž cena není zahrnuta v ceně zájezdu, údaj o počtu a výši plateb za tyto služby,
+g) jazyk, v němž se služby cestovního ruchu poskytují, závisí-li využití těchto služeb zákazníkem na ústní komunikaci, a
 
-b) ubytování, údaj o poloze, turistické kategorii, stupni vybavenosti, hlavních charakteristických znacích a souladu s právními předpisy příslušného státu,
+h) údaj, zda jsou cesta nebo pobyt obecně vhodné pro osoby s omezenou schopností pohybu, a na žádost zákazníka údaj o vhodnosti cesty nebo pobytu s ohledem na potřeby zákazníka.
 
-c) dopravu, údaj o druhu, charakteristice a kategorii dopravního prostředku, jakož i údaj o trase cesty, a
+###### § 2528 – Další náležitosti potvrzení o zájezdu
 
-d) stravování, údaj o jeho způsobu a rozsahu.
+(1) Pořadatel v potvrzení o zájezdu dále uvede
 
-(3) Předal-li pořadatel zákazníkovi katalog, který obsahuje všechny stanovené údaje o vymezení zájezdu podle odstavce 1 písm. b), může pořadatel v potvrzení o zájezdu jen odkázat na číslo nebo jiné označení zájezdu v katalogu.
+a) obchodní firmu a adresu sídla nebo adresu bydliště pořadatele, popřípadě i adresu nebo bydliště zprostředkovatele prodeje zájezdu, jejich telefonní čísla a elektronické adresy,
 
-###### § 2528
+b) celkovou cenu zájezdu včetně daní, poplatků nebo jiných obdobných peněžitých plnění a veškerých případných dalších nákladů nebo, nelze-li tyto náklady přiměřeným způsobem vyčíslit před uzavřením smlouvy, uvede druh dalších nákladů, jež mohou zákazníkovi ještě vzniknout,
 
-(1) Podmiňuje-li se uskutečnění zájezdu dosažením určitého počtu zákazníků, uvede to pořadatel v potvrzení o zájezdu výslovně a uvede i lhůtu, v níž musí zákazníkovi nejpozději oznámit zrušení zájezdu proto, že určeného počtu zákazníků nebylo dosaženo.
+c) způsob platby včetně částky nebo procenta z ceny, jež mají být zaplaceny jako záloha, a časový rozvrh pro zaplacení zbývající části ceny, nebo peněžité jistoty, které musí zákazník uhradit nebo poskytnout,
 
-(2) Jsou-li důvody pro určení podmínek, které musí účastník zájezdu splňovat, uvede pořadatel v potvrzení o zájezdu, o jaké podmínky se jedná, a je-li toho třeba, uvede i lhůtu, ve které zákazník může oznámit, že se zájezdu místo něho zúčastní jiná osoba.
+d) nejnižší počet osob nutný k uskutečnění zájezdu a lhůtu, během níž může pořadatel odstoupit od smlouvy podle § 2536 odst. 1 písm. a),
+
+e) obecné údaje o pasových a vízových požadavcích včetně přibližných lhůt pro vyřízení víz a údaje o zdravotních požadavcích státu určení,
+
+f) údaj, že zákazník může odstoupit od smlouvy kdykoli před zahájením zájezdu proti zaplacení přiměřeného odstupného za předčasné ukončení závazku ze smlouvy, případně odstupného stanoveného pořadatelem v souladu se zákonem upravujícím některé podmínky podnikání a výkon některých činností v oblasti cestovního ruchu,
+
+g) údaj o pojištění pro případ krytí nákladů spojených s ukončením závazku ze smlouvy zákazníkem nebo nákladů na pomoc zahrnujících repatriaci v případě úrazu, nemoci nebo smrti,
+
+h) zvláštní požadavky zákazníka, které pořadatel přijal,
+
+i) název a kontaktní údaje subjektu, který má poskytnout ochranu pro případ úpadku, včetně jeho adresy, a je-li to důležité, název příslušného orgánu určeného daným členským státem pro tento účel a jeho kontaktní údaje,
+
+j) jméno, adresu, telefonní číslo, elektronickou adresu a případně faxové číslo místního zástupce pořadatele, kontaktního místa nebo jiné služby, které zákazníkovi umožní urychleně pořadatele kontaktovat a účinně s ním komunikovat, požádat o pomoc, ocitne-li se zákazník v nesnázích, nebo vytknout vadu zájezdu,
+
+k) údaj, že zákazník musí v souladu s § 2537 odst. 2 vytknout vadu zájezdu,
+
+l) údaje umožňující spojit se s nezletilým nebo s osobou, která za nezletilého odpovídá v místě jeho pobytu, cestuje-li nezletilý bez doprovodu osoby, která o něj pečuje, a zahrnuje-li zájezd ubytování,
+
+m) údaje o dostupných vnitřních postupech vyřizování stížností a o způsobech alternativního řešení sporů podle jiného právního předpisu,
+
+n) údaj o právu zákazníka postoupit smlouvu v souladu s § 2532,
+
+o) lhůtu, ve které zákazník může oznámit, že se zájezdu místo něho zúčastní jiná osoba, a
+
+p) případné další podmínky, které musí účastník zájezdu splňovat, jsou-li pro určení podmínek důvody.
+
+(2) V potvrzení o zájezdu pořadatel rovněž sdělí, že odpovídá za řádné poskytnutí všech sjednaných služeb cestovního ruchu a že má povinnost poskytnout zákazníkovi pomoc v nesnázích.
 
 ###### § 2529
 
 (1) Pořadatel doručí zákazníkovi vhodným způsobem nejpozději sedm dnů před zahájením zájezdu další podrobné a pro zákazníka důležité údaje o všech skutečnostech, které zná, nejsou-li již obsaženy ve smlouvě nebo v potvrzení o zájezdu, anebo v katalogu, který zákazníkovi předal.
 
-(2) V rámci toho pořadatel sdělí zejména
+(2) Pořadatel sdělí v rámci údajů podle odstavce 1 zejména údaje o plánovaných časech odjezdu, popřípadě o lhůtách pro odbavení, plánovaných časech zastávek, dopravním spojení a příjezdu.
 
-a) upřesnění údajů stanovených v § 2527 odst. 2,
-
-b) účastní-li se zájezdu nezletilý bez doprovodu osoby, která o něj pečuje, podrobnosti o možnosti spojit se s nezletilým nebo se zástupcem pořadatele v místě pobytu nezletilého,
-
-c) údaje o osobě, na niž se lze během zájezdu obrátit v nesnázích s žádostí o pomoc, především jméno, adresu a číslo telefonu místního zástupce pořadatele a adresu a telefonní číslo zastupitelského úřadu.
-
-(3) Vyžadují-li to okolnosti, předá pořadatel zákazníkovi v téže lhůtě letenku, poukaz k ubytování nebo stravování, doklad nutný pro poskytnutí fakultativních výletů nebo jiný doklad, jehož je pro uskutečnění zájezdu třeba.
+(3) Spolu s poskytnutím údajů podle odstavce 2 předá pořadatel zákazníkovi v téže lhůtě nezbytné stvrzenky, poukázky a přepravní doklady, zejména letenku, poukaz k ubytování nebo stravování, doklad nutný pro poskytnutí fakultativních výletů nebo jiný doklad, jehož je pro uskutečnění zájezdu třeba.
 
 (4) Je-li smlouva uzavřena v době kratší než sedm dnů před zahájením zájezdu, splní pořadatel povinnosti podle odstavců 1 a 3 již při uzavření smlouvy.
 
-###### § 2530 – Změna ceny zájezdu
+**Změna ceny zájezdu**
 
-(1) Pořadatel může zvýšit cenu zájezdu z důvodů stanovených v odstavci 2, je-li to ve smlouvě ujednáno společně s přesně určeným způsobem výpočtu zvýšení ceny.
+###### § 2530
 
-(2) Cenu zájezdu může pořadatel zvýšit, zvýší-li se do jedenadvacátého dne před sjednaným okamžikem zahájení zájezdu
+(1) Pořadatel může zvýšit cenu zájezdu z důvodů stanovených v odstavci 2, pokud
 
-a) cena za dopravu včetně cen pohonných hmot,
+a) je to výslovně ujednáno,
 
-b) platby spojené s dopravou, jako jsou letištní, přístavní či jiné poplatky zahrnuté v ceně zájezdu, nebo
+b) zákazník má právo na snížení ceny zájezdu z důvodu snížení nákladů uvedených v odstavci 2, ke kterému dojde v době mezi uzavřením smlouvy a zahájením zájezdu, a
 
-c) směnný kurs české koruny použitý pro stanovení ceny zájezdu v průměru o více než 10 %.
+c) je ujednán způsob výpočtu cenových úprav.
+
+(2) Cenu zájezdu může pořadatel zvýšit, zvýší-li se
+
+a) cena za dopravu vyplývající ze zvýšení cen pohonných hmot nebo jiných zdrojů energie,
+
+b) daně, jakákoli dodatečná obdobná peněžitá plnění nebo úplaty z cestovních služeb poskytovaných podle smlouvy třetími stranami, které se přímo nepodílejí na poskytnutí zájezdu, včetně plateb spojených s dopravou, nebo
+
+c) směnný kurs české koruny použitý pro stanovení ceny zájezdu.
 
 (3) Odešle-li pořadatel oznámení o zvýšení ceny zákazníkovi později než dvacátý první den před zahájením zájezdu, nemá zvýšení ceny právní účinky.
 
-###### § 2531 – Změna smlouvy
+###### § 2530a
 
-(1) Nutí-li vnější okolnosti pořadatele změnit podmínky zájezdu, navrhne zákazníkovi změnu smlouvy. Má-li být v důsledku změny smlouvy změněna i cena zájezdu, uvede pořadatel v návrhu i výši nové ceny.
+(1) Pořadatel doručí oznámení o zvýšení ceny podle § 2530 odst. 2 v textové podobě zákazníkovi nejpozději dvacátý den před zahájením zájezdu. Oznámení musí být jasné a srozumitelné a musí obsahovat zdůvodnění zvýšení ceny a výpočet tohoto zvýšení. Doručí-li pořadatel oznámení o zvýšení ceny zákazníkovi později než dvacátý den před zahájením zájezdu, nemá zvýšení ceny právní účinky.
 
-(2) Nesouhlasí-li zákazník se změnou smlouvy, má právo od smlouvy odstoupit; pořadatel může určit pro odstoupení přiměřenou lhůtu, která nesmí být kratší než pět dnů a musí skončit před zahájením zájezdu. Neodstoupí-li zákazník od smlouvy v určené lhůtě, platí, že se změnou smlouvy souhlasí.
+(2) V případě snížení ceny zájezdu podle § 2530 odst. 1 má pořadatel právo na odečtení skutečných administrativních nákladů od částky, jež má být zákazníkovi vrácena. Na žádost zákazníka je pořadatel povinen tyto skutečné administrativní náklady doložit.
+
+###### § 2531 – Změna závazku ze smlouvy
+
+(1) Pořadatel může změnit závazek ze smlouvy,
+
+a) vyhradil-li si toto právo ve smlouvě,
+
+b) jde-li o nepodstatnou změnu a
+
+c) oznámí-li zákazníkovi v textové podobě jasným a srozumitelným způsobem údaje o změně.
+
+(2) Navrhne-li pořadatel v souladu s § 2530 zvýšení ceny zájezdu o více než osm procent, může zákazník návrh přijmout nebo může odstoupit od smlouvy ve lhůtě podle smlouvy, aniž by musel hradit odstupné za předčasné ukončení závazku. Lhůta pro odstoupení nesmí být kratší než pět dnů a musí skončit před zahájením zájezdu. Neodstoupí-li zákazník od smlouvy v určené lhůtě, platí, že se změnou ceny zájezdu souhlasí. Obdobně se postupuje i v případě, že vnější okolnosti nutí pořadatele podstatně změnit některou z hlavních náležitostí zájezdu uvedených v § 2527 nebo nemůže-li pořadatel splnit zvláštní požadavky zákazníka, které přijal podle § 2528 odst. 1 písm. h).
+
+(3) Pořadatel oznámí zákazníkovi společně s předložením návrhu na změnu závazku podle odstavce 2 jasným, srozumitelným a zřetelným způsobem a bez zbytečného odkladu informace zaznamenané v textové podobě, a to
+
+a) dopad navrhovaných změn na cenu zájezdu,
+
+b) lhůtu, v níž může zákazník odstoupit od smlouvy,
+
+c) důsledky pro zákazníka, neodstoupí-li včas od smlouvy, a
+
+d) údaje o případném náhradním zájezdu a jeho ceně.
+
+(4) Náležitosti zájezdu uvedené v § 2527 a § 2528 písm. b) až d) a f) mohou být měněny pouze s výslovným souhlasem zákazníka.
+
+(5) Jestliže se v důsledku změny závazku ze smlouvy v souladu s odstavcem 2 sníží jakost nebo náklady zájezdu, má zákazník právo na přiměřenou slevu.
 
 ###### § 2532 – Postoupení smlouvy
 
 (1) Splňuje-li třetí osoba podmínky účasti na zájezdu, může jí zákazník smlouvu postoupit.
 
-(2) Změna v osobě zákazníka je vůči pořadateli účinná, doručí-li mu postupitel o tom včas oznámení spolu s prohlášením postupníka, že s uzavřenou smlouvou souhlasí a že splní podmínky účasti na zájezdu. Oznámení je včasné, je-li doručeno alespoň sedm dnů před zahájením zájezdu; kratší lhůtu lze ujednat, je-li smlouva uzavřena v době kratší než sedm dnů před zahájením zájezdu.
+(2) Změna v osobě zákazníka je vůči pořadateli účinná, doručí-li mu postupitel o tom včas oznámení v textové podobě spolu s prohlášením postupníka, že s uzavřenou smlouvou souhlasí a že splní podmínky účasti na zájezdu. Oznámení je včasné, je-li doručeno alespoň sedm dnů před zahájením zájezdu; kratší lhůtu lze ujednat, je-li smlouva uzavřena v době kratší než sedm dnů před zahájením zájezdu.
 
-(3) Postupitel a postupník jsou zavázáni společně a nerozdílně k zaplacení ceny zájezdu a k úhradě nákladů, které pořadateli v souvislosti se změnou zákazníka vzniknou.
+(3) Pořadatel nebo zprostředkovatel prodeje zájezdu
+
+a) sdělí postupiteli skutečné náklady spojené s postoupením smlouvy; tyto náklady nesmějí být nepřiměřené a nesmějí překročit náklady skutečně vynaložené na postoupení smlouvy, a
+
+b) doloží postupiteli náklady uvedené pod písmenem a).
+
+(4) Postupitel a postupník jsou zavázáni společně a nerozdílně k zaplacení doplatku ceny zájezdu a k úhradě jakýchkoli dodatečných nákladů, které pořadateli v souvislosti se změnou v osobě zákazníka vzniknou.
 
 **Odstoupení od smlouvy**
 
 ###### § 2533
 
-Zákazník může před zahájením zájezdu od smlouvy odstoupit vždy, avšak pořadatel jen tehdy, byl-li zájezd zrušen, anebo porušil-li zákazník svou povinnost.
+(1) Zákazník může před zahájením zájezdu od smlouvy odstoupit vždy, avšak pořadatel jen tehdy, byl-li zájezd zrušen, anebo porušil-li zákazník svou povinnost.
+
+(2) Je-li ujednáno odstupné, musí být jeho výše přiměřená. Přiměřenost odstupného se odvíjí od doby mezi okamžikem odstoupení od smlouvy a okamžikem zahájení zájezdu s ohledem na očekávané úspory nákladů a na příjmy z náhradního využití služeb cestovního ruchu. Není-li ujednáno odstupné, odpovídá jeho výše ceně zájezdu snížené o úspory nákladů a o příjmy z náhradního využití služeb cestovního ruchu. Na žádost zákazníka pořadatel výši odstupného odůvodní.
 
 ###### § 2534
 
-(1) Odstoupil-li zákazník od smlouvy podle § 2531 odst. 2, nebo zrušil-li pořadatel zájezd z jiného důvodu než pro porušení povinnosti zákazníkem, nabídne pořadatel zákazníkovi náhradní zájezd celkově odpovídající alespoň tomu, co bylo původně ujednáno, pokud je v pořadatelových možnostech takový zájezd nabídnout.
-
-(2) Dohodnou-li se strany o náhradním zájezdu, nemá pořadatel právo zvýšit cenu, i když je náhradní zájezd vyšší jakosti. Je-li náhradní zájezd nižší jakosti, vyplatí pořadatel zákazníkovi rozdíl v ceně bez zbytečného odkladu.
+Odstoupil-li zákazník od smlouvy podle § 2531 odst. 2, vrátí pořadatel bez zbytečného odkladu, nejpozději do 14 dnů od odstoupení od smlouvy, veškeré platby uhrazené zákazníkem nebo v jeho prospěch. Ustanovení § 2542 až 2544a, § 2913 odst. 2 a § 2918 o náhradě škody se použijí přiměřeně.
 
 ###### § 2535
 
-(1) Zruší-li pořadatel zájezd ve lhůtě kratší než dvacet dnů před jeho zahájením, uhradí zákazníkovi penále ve výši 10 % z ceny zájezdu. Právo zákazníka na náhradu škody tím není dotčeno.
-
-(2) Pořadatel se zprostí povinností podle odstavce 1 důkazem, že zájezd byl zrušen v souladu s § 2528 odst. 1 nebo vzhledem k vyšší moci.
+Zákazník má právo odstoupit od smlouvy před zahájením zájezdu bez zaplacení odstupného, jestliže v místě určení cesty nebo pobytu nebo jeho bezprostředním okolí nastaly nevyhnutelné a mimořádné okolnosti, které mají významný dopad na poskytování zájezdu nebo na přepravu osob do místa určení cesty nebo pobytu. V takovém případě má zákazník právo na vrácení veškerých uhrazených plateb za zájezd, nemá však právo na náhradu škody.
 
 ###### § 2536
 
-(1) Odstoupí-li od smlouvy zákazník z jiného důvodu, než je porušení povinnosti pořadatele, zaplatí pořadateli odstupné podle § 2527 odst. 1 písm. e). Stejné odstupné zákazník zaplatí, odstoupí-li od smlouvy pořadatel pro porušení povinnosti zákazníka.
+(1) Pořadatel může odstoupit od smlouvy, pokud
 
-(2) Odstoupí-li zákazník od smlouvy proto, že pořadatel porušil svou povinnost, nemá zákazník povinnost platit odstupné. To platí i tehdy, nebyl-li zákazníkovi poskytnut náhradní zájezd.
+a) počet osob přihlášených na zájezd je nižší než nejnižší počet určený ve smlouvě a pořadatel oznámil zákazníkovi zrušení zájezdu ve lhůtě určené ve smlouvě, která nesmí být kratší než
+
+1. dvacet dní před zahájením zájezdu v případě cest trvajících déle než šest dní,
+
+2. sedm dní před zahájením zájezdu v případě cest trvajících dva až šest dní,
+
+3. čtyřicet osm hodin před zahájením zájezdu v případě cest trvajících méně než dva dny, nebo
+
+b) mu v plnění závazku brání nevyhnutelné a mimořádné okolnosti a zrušení zájezdu oznámil zákazníkovi bez zbytečného odkladu ještě před zahájením zájezdu.
+
+(2) Pořadatel v těchto případech vrátí zákazníkovi veškeré uhrazené platby za zájezd, nevzniká mu však vůči zákazníkovi povinnost k náhradě škody.
+
+###### § 2536a
+
+Při odstoupení od smlouvy pořadatel vrátí bez zbytečného odkladu, nejpozději do čtrnácti dnů po ukončení závazku ze smlouvy, veškeré platby uhrazené zákazníkem nebo v jeho prospěch za zájezd, v případech stanovených tímto zákonem pak snížené o odstupné za předčasné ukončení závazku ze smlouvy.
 
 **Vady zájezdu**
 
 ###### § 2537
 
-(1) Nemá-li zájezd vlastnosti, o nichž pořadatel zákazníka ujistil nebo které zákazník vzhledem k nabídce a zvyklostem důvodně očekával, zajistí pořadatel nápravu, pokud si nevyžádá neúměrné náklady.
+(1) Zájezd má vadu, není-li některá ze služeb cestovního ruchu zahrnutých do zájezdu poskytována v souladu se smlouvou.
 
-(2) Nezjedná-li pořadatel nápravu ani v přiměřené lhůtě, kterou mu zákazník určí, může si zákazník zjednat nápravu sám a pořadatel mu nahradí účelně vynaložené náklady. Určení lhůty k nápravě není třeba, pokud pořadatel odmítl nápravu zjednat nebo vyžaduje-li se okamžitá náprava vzhledem k zvláštnímu zájmu zákazníka.
+(2) Zákazník bez zbytečného odkladu vytkne pořadateli vadu zájezdu. Zákazník zároveň určí přiměřenou lhůtu k odstranění vady, ledaže pořadatel odmítne odstranit vadu nebo je zapotřebí okamžité nápravy. Zákazník má právo vytknout vadu rovněž prostřednictvím zprostředkovatele prodeje zájezdu. Za doručení zprávy, žádosti nebo stížnosti zákazníka pořadateli se pro běh lhůt včetně promlčecí lhůty považuje i jejich doručení zprostředkovateli prodeje zájezdu.
+
+(3) Pořadatel odstraní vadu zájezdu, ledaže to není možné, anebo odstranění vady vyžaduje nepřiměřené náklady s ohledem na rozsah vady a hodnotu dotčených služeb cestovního ruchu.
+
+(4) Neodstraní-li pořadatel vadu ve lhůtě podle odstavce 2, má zákazník právo odstranit vadu sám a požadovat náhradu nezbytných nákladů. Jde-li o podstatnou vadu, může zákazník odstoupit od smlouvy bez zaplacení odstupného.
 
 ###### § 2538
 
-Vyskytnou-li se po odjezdu podstatné vady zájezdu a nepřijme-li pořadatel opatření, aby zájezd mohl pokračovat, nebo odmítne-li zákazník takové opatření z řádného důvodu, zajistí pořadatel na své náklady přepravu zákazníka na místo odjezdu, popřípadě na jiné ujednané místo.
+(1) Vyskytnou-li se po odjezdu podstatné vady zájezdu, nabídne pořadatel bez dodatečných nákladů pro zákazníka vhodné náhradní řešení, pokud možno stejné nebo vyšší jakosti, než jaká byla sjednána ve smlouvě, aby zájezd mohl pokračovat; to platí i v případech, kdy je návrat zákazníka do místa odjezdu uskutečněn jiným než sjednaným způsobem.
+
+(2) Je-li navrhované náhradní řešení nižší jakosti, než jakou určuje smlouva, poskytne pořadatel zákazníkovi přiměřenou slevu.
+
+(3) Zákazník může navrhované náhradní řešení odmítnout pouze tehdy, není-li srovnatelné s tím, co bylo ve smlouvě sjednáno, nebo není-li poskytnutá sleva přiměřená.
 
 ###### § 2539
 
-(1) Nelze-li pokračování zájezdu zajistit jinak než prostřednictvím služeb cestovního ruchu nižší jakosti, než jakou určuje smlouva, vrátí pořadatel zákazníkovi rozdíl v ceně.
+(1) Zahrnuje-li zájezd přepravu osob, pořadatel v případě podle § 2537 odst. 4 poskytne zákazníkovi bez zbytečného odkladu a bez dodatečných nákladů pro zákazníka rovnocennou přepravu do místa odjezdu, nebo do jiného místa, na němž se smluvní strany dohodly.
 
-(2) Zajistí-li pořadatel pokračování zájezdu s vyššími náklady, jdou takové náklady k jeho tíži.
+(2) Nelze-li v důsledku nevyhnutelných a mimořádných okolností zajistit návrat zákazníka v souladu se smlouvou, nese pořadatel náklady na nezbytné ubytování, pokud možno v rovnocenné kategorii, a to nejvýše za tři noci na jednoho zákazníka. Pokud jsou v právních předpisech Evropské unie o právech cestujících vztahujících se k příslušnému dopravnímu prostředku stanovena pro návrat delší období, uplatní se tato období.
+
+(3) Omezení výše nákladů podle odstavce 2 se nevztahuje na osoby s omezenou schopností pohybu ve smyslu čl. 2 písm. a) nařízení (ES) č. 1107/2006 o právech osob se zdravotním postižením a osob s omezenou schopností pohybu a orientace v letecké dopravě, a na všechny osoby, které je doprovázejí, těhotné ženy a nezletilé bez doprovodu, jakož i na osoby, které potřebují zvláštní lékařskou pomoc, za předpokladu, že pořadateli sdělily své zvláštní potřeby alespoň čtyřicet osm hodin před zahájením zájezdu.
+
+(4) Pořadatel se nemůže zprostit povinnosti podle odstavce 2 v důsledku nevyhnutelné a mimořádné okolnosti, nesvědčí-li taková okolnost ve prospěch příslušného dopravce podle právních předpisů Evropské unie.
 
 ###### § 2540
 
-Má-li zájezd vadu a vytkl-li ji zákazník bez zbytečného odkladu, má zákazník právo na slevu z ceny ve výši přiměřené rozsahu a trvání vady. Nevytkl-li zákazník vadu zájezdu bez zbytečného odkladu vlastním zaviněním, soud mu právo na slevu z ceny nepřizná, jestliže pořadatel namítne, že zákazník své právo neuplatnil ani do jednoho měsíce od skončení zájezdu ani u něho, ani u osoby, která uzavření smlouvy zprostředkovala.
+(1) Má-li zájezd vadu a vytkl-li ji zákazník bez zbytečného odkladu v souladu s § 2537 odst. 2, má zákazník právo na slevu z ceny ve výši přiměřené rozsahu a trvání vady.
+
+(2) Jde-li o právo zákazníka na slevu, nepřihlíží se k ujednání kratší než dvouleté promlčecí lhůty.
 
 ###### § 2541 – Pomoc v nesnázích
 
-Ocitne-li se po zahájení zájezdu zákazník v nesnázích, poskytne mu pořadatel neprodleně pomoc.
+(1) Ocitne-li se po zahájení zájezdu zákazník v nesnázích nebo v situaci podle § 2539 odst. 2, poskytne mu pořadatel neprodleně pomoc, zejména tím, že mu
+
+a) sdělí údaje o zdravotních službách, místních úřadech a konzulární pomoci,
+
+b) je nápomocen se zprostředkováním komunikace na dálku a
+
+c) pomůže najít náhradní cestovní řešení.
+
+(2) Zavinil-li si zákazník nesnáze sám, může pořadatel za svou pomoc požadovat přiměřenou náhradu skutečně vynaložených nákladů.
 
 **Náhrada škody**
 
 ###### § 2542
 
-Pořadatel odpovídá zákazníkovi za splnění povinností ze smlouvy o zájezdu bez zřetele na to, zda v rámci zájezdu poskytují jednotlivé služby cestovního ruchu jiné osoby.
+(1) Pořadatel odpovídá zákazníkovi za splnění povinností ze smlouvy o zájezdu bez zřetele na to, zda v rámci zájezdu poskytují jednotlivé služby cestovního ruchu jiné osoby.
+
+(2) Vytkl-li zákazník pořadateli vadu podle § 2537 a neodstranil-li ji pořadatel, má zákazník právo na náhradu škody.
+
+(3) Pořadatel se povinnosti k náhradě škody též zprostí, prokáže-li, že porušení smluvní povinnosti lze přičíst třetí osobě, která se nepodílí na poskytování služeb cestovního ruchu zahrnutých do zájezdu, a nebylo možné je předvídat nebo odvrátit.
+
+(4) Jde-li o právo zákazníka na náhradu škody, nepřihlíží se k ujednání kratší než dvouleté promlčecí lhůty.
 
 ###### § 2543
 
-(1) Při porušení povinnosti, za niž odpovídá, nahradí pořadatel zákazníkovi vedle škody na majetku také újmu za narušení dovolené, zejména byl-li zájezd zmařen nebo podstatně zkrácen.
+(1) Při porušení povinnosti, za niž odpovídá, nahradí pořadatel zákazníkovi bez zbytečného odkladu vedle škody také újmu za narušení dovolené, zejména byl-li zájezd zmařen nebo podstatně zkrácen.
 
 (2) Odstoupí-li zákazník od smlouvy nebo uplatní-li právo z vady zájezdu, není tím dotčeno jeho právo na náhrady podle odstavce 1.
 
 ###### § 2544
 
-Umožňuje-li mezinárodní smlouva, kterou je Česká republika vázána, omezení výše náhrady škody vzniklé porušením povinnosti ze smlouvy o zájezdu, hradí pořadatel škodu jen do výše tohoto omezení, ujedná-li to ve smlouvě. To neplatí, byla-li škoda způsobena úmyslně nebo z hrubé nedbalosti.
+Umožňuje-li mezinárodní smlouva, kterou je Česká republika vázána, omezení výše náhrady škody vzniklé porušením povinnosti ze smlouvy o zájezdu nebo podmínek náhrady škody, hradí pořadatel škodu jen do výše tohoto omezení. V ostatních případech se nepřihlíží k ujednání, které předem vylučuje nebo omezuje povinnost pořadatele k náhradě zaviněné škody nebo újmy způsobené na zdraví, anebo k ujednání o nižším rozsahu náhrady újmy, než činí trojnásobek celkové ceny zájezdu.
+
+###### § 2544a
+
+Právem zákazníka na náhradu škody a na poskytnutí slevy nejsou dotčena jeho práva jako cestujícího podle přímo použitelných předpisů Evropské unie<sup>2)</sup> a podle mezinárodních úmluv. Náhrada škody nebo sleva poskytnutá zákazníkovi pořadatelem ze smlouvy a náhrada škody nebo sleva podle přímo použitelných předpisů Evropské unie a podle mezinárodních smluv se navzájem odečítají.
 
 **Zahraniční školní pobyt**
 
@@ -4933,6 +5037,10 @@ Zájezdem podle tohoto dílu není soubor služeb cestovního ruchu poskytnutý 
 ###### § 2549
 
 Ujednání ve smlouvě, která se odchylují od ustanovení tohoto dílu v neprospěch zákazníka, jsou neplatná.
+
+###### § 2549a
+
+K ujednáním omezujícím nebo vylučujícím zvláštní práva stanovená k ochraně zákazníka se nepřihlíží. To platí i v případě, že se zákazník vzdá zvláštního práva, které mu zákon poskytuje.
 
 ### Díl 7 – Závazky ze smluv o přepravě
 
