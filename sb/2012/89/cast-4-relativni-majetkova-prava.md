@@ -526,9 +526,11 @@ i) údaje o součinnosti digitálního obsahu s hardwarem a softwarem, které js
 
 (3) Ustanovení odstavce 2 se nepoužije na smlouvu
 
-a) uzavíranou za účelem vyřizování záležitostí každodenního života, pokud má dojít k vzájemnému plnění bezprostředně po jejím uzavření, a
+a) uzavíranou za účelem vyřizování záležitostí každodenního života, pokud má dojít k vzájemnému plnění bezprostředně po jejím uzavření,
 
-b) o dodání digitálního obsahu, pokud byl dodán na hmotném nosiči.
+b) o dodání digitálního obsahu, pokud byl dodán na hmotném nosiči, a
+
+c) o finanční službě.
 
 ###### § 1812
 
@@ -788,13 +790,15 @@ d) jejímž předmětem je vznik, převod či zánik práva k nemovité věci a 
 
 e) jejímž předmětem je výstavba nové budovy a podstatná přestavba budovy,
 
-f) o dodávce potravin, nápojů nebo jiného zboží běžné spotřeby dodávaného do spotřebitelovy domácnosti nebo do jiného místa, které spotřebitel určil,
+f) o finanční službě,
 
-g) o přepravě osoby,
+g) o dodávce potravin, nápojů nebo jiného zboží běžné spotřeby dodávaného do spotřebitelovy domácnosti nebo do jiného místa, které spotřebitel určil,
 
-h) uzavřenou při použití prodejních automatů nebo automatizovaných obchodních prostor, nebo
+h) o přepravě osoby,
 
-i) uzavřenou s poskytovatelem veřejně dostupné služby elektronických komunikací prostřednictvím telefonního automatu za účelem jeho používání nebo uzavřenou za účelem jediného spojení spotřebitele telefonem, faxem nebo internetem.
+i) uzavřenou při použití prodejních automatů nebo automatizovaných obchodních prostor, nebo
+
+j) uzavřenou s poskytovatelem veřejně dostupné služby elektronických komunikací prostřednictvím telefonního automatu za účelem jeho používání nebo uzavřenou za účelem jediného spojení spotřebitele telefonem, faxem nebo internetem.
 
 (2) Ustanovení tohoto pododdílu se nepoužijí ani na smlouvu o zájezdu. Má-li však být tato smlouva uzavřena s použitím elektronických prostředků, použijí se ustanovení § 1824 a 1827.
 
@@ -853,6 +857,14 @@ o) dobu, po kterou zůstávají poskytnuté údaje včetně údaje o ceně v pla
 (1) Uzavřená smlouva musí být v souladu s údaji, které byly spotřebiteli sděleny před uzavřením smlouvy. Má-li se obsah smlouvy přesto od těchto údajů lišit, musí to být spotřebiteli sděleno před uzavřením smlouvy a změny musí být ve smlouvě výslovně označeny; jinak platí jako obsah smlouvy údaj pro spotřebitele příznivější.
 
 (2) Údaje, které byly spotřebiteli sděleny před uzavřením smlouvy, musí být v souladu s údaji, které je třeba spotřebiteli sdělit podle právního řádu rozhodného pro uzavření smlouvy.
+
+###### § 1844a
+
+(1) Kontaktuje-li podnikatel spotřebitele prostřednictvím telefonu, na začátku každého hovoru musí být spotřebiteli sdělen obchodní účel hovoru a údaje sloužící k určení totožnosti podnikatele.
+
+(2) Jestliže s tím v případě podle odstavce 1 spotřebitel vysloví souhlas, je možné mu místo údajů uvedených v § 1843 odst. 1 sdělit pouze totožnost osoby, která je v kontaktu se spotřebitelem, a její vztah k podnikateli, hlavní vlastnosti finanční služby a údaje uvedené v § 1843 odst. 1 písm. d), e) a g).
+
+(3) Podnikatel dále v případě podle odstavce 1 informuje spotřebitele o tom, že další údaje jsou k dispozici na vyžádání, a o povaze těchto údajů. Povinnost podnikatele poskytnout údaje následně za podmínek a v rozsahu stanoveném v § 1845 není tímto ustanovením dotčena.
 
 ###### § 1845
 
