@@ -844,13 +844,15 @@ Spoluvlastník může se svým podílem nakládat podle své vůle. Takové nakl
 
 ###### § 1124
 
-(1) Převádí-li se spoluvlastnický podíl na nemovité věci, mají spoluvlastníci předkupní právo, ledaže jde o převod osobě blízké. Nedohodnou-li se spoluvlastníci o výkonu předkupního práva, mají právo vykoupit podíl poměrně podle velikosti podílů.
+(1) Bylo-li spoluvlastnictví založeno pořízením pro případ smrti nebo jinou právní skutečností tak, že spoluvlastníci nemohli svá práva a povinnosti od počátku ovlivnit, a převádí-li některý ze spoluvlastníků svůj podíl, mají ostatní spoluvlastníci k podílu po dobu šesti měsíců ode dne vzniku spoluvlastnictví předkupní právo, ledaže spoluvlastník podíl převádí jinému spoluvlastníku nebo svému manželu, sourozenci nebo příbuznému v řadě přímé. Neujednají-li si spoluvlastníci, jak předkupní právo vykonají, mají právo vykoupit podíl poměrně podle velikosti podílů.
 
-(2) Odstavec 1 se použije i v případě, že některý ze spoluvlastníků převádí podíl bezúplatně; tehdy mají spoluvlastníci právo podíl vykoupit za obvyklou cenu.
+(2) Předkupní právo mají spoluvlastníci i v případě, že některý ze spoluvlastníků převádí podíl bezúplatně; tehdy mají spoluvlastníci právo podíl vykoupit za obvyklou cenu. To platí i v jiných případech zákonného předkupního práva.
 
 ###### § 1125
 
-Spoluvlastník se může vzdát předkupního práva podle § 1124 s účinky pro své právní nástupce. Jde-li o nemovitou věc zapsanou do veřejného seznamu, vzdání se předkupního práva se do něj zapíše.
+(1) Vzniklo-li spoluvlastnictví k zemědělskému závodu pořízením pro případ smrti nebo jinou právní skutečností tak, že spoluvlastníci nemohli svá práva a povinnosti od počátku ovlivnit, a převádí-li některý ze spoluvlastníků svůj podíl, mají ostatní spoluvlastníci k podílu předkupní právo; předkupní právo se vztahuje i na dědický podíl. Neujednají-li si spoluvlastníci nebo spoludědicové, jak předkupní právo vykonají, mají právo vykoupit podíl poměrně podle velikosti podílů.
+
+(2) Převádí-li spoluvlastník svůj podíl osobě, která by byla jeho dědicem podle ustanovení o zákonné posloupnosti dědiců, nebo jinému spoluvlastníku, odstavec 1 se nepoužije. To platí i v případě, že se spoluvlastník předkupního práva v písemné formě vzdal.
 
 #### Oddíl 3 – Správa společné věci
 
@@ -1098,9 +1100,7 @@ b) údaje o jednotce, zejména
 
 c) jaká věcná a jiná práva a jaké závady přecházejí se vznikem vlastnického práva k jednotce na všechny vlastníky jednotek nebo na některé z nich.
 
-(2) Má-li rozdělením vzniknout alespoň pět jednotek, z nichž mají být alespoň tři ve vlastnictví tří různých vlastníků, uvedou se v prohlášení i náležitosti stanov společenství vlastníků jednotek (dále jen „společenství vlastníků“). Nevznikne-li v souvislosti s rozdělením společenství vlastníků, určí prohlášení správce pravidla pro správu domu, pravidla pro užívání společných částí a příspěvky na náklady spojené se správou domu a pozemku.
-
-(3) K prohlášení se přiloží půdorysy všech podlaží, popřípadě jejich schémata, určující polohu bytů a společných částí domu, spolu s údaji o podlahových plochách bytů.
+(2) K prohlášení se přiloží půdorysy všech podlaží, popřípadě jejich schémata, určující polohu bytů a společných částí domu, spolu s údaji o podlahových plochách bytů.
 
 ###### § 1167
 
@@ -1114,9 +1114,17 @@ Dojde-li k zápisu vlastnického práva k jednotkám do veřejného seznamu, nel
 
 ###### § 1169 – Změna prohlášení
 
-(1) Vlastníci jednotek mohou prohlášení změnit. Je-li jednotka zatížena, lze prohlášení změnit s předchozím souhlasem osoby oprávněné z věcného práva.
+(1) Vlastníci jednotek mohou prohlášení změnit. Ke změně prohlášení se vyžaduje písemný souhlas vlastníka jednotky, jehož práv a povinností se změna dotkne. Je-li jednotka zatížena, vyžaduje se rovněž písemný souhlas osoby oprávněné z věcného práva, pokud se jejích práv a povinností změna dotkne. Pro účinnost změny prohlášení se vyžaduje souhlas většiny hlasů všech vlastníků jednotek, ledaže se změna dotýká práv a povinností všech vlastníků jednotek.
 
-(2) Ke změně prohlášení se vyžaduje dohoda dotčených vlastníků jednotek o změně jejich práv a povinností uzavřená v písemné formě. Účinnosti dohoda nabývá, pokud s ní v písemné formě souhlasí vlastníci jednotek s většinou hlasů, popřípadě s kvalifikovanou většinou hlasů určenou v prohlášení, a to i když nejsou stranami dohody.
+(2) Ke změně prohlášení postačí souhlas většiny hlasů všech vlastníků jednotek, týká-li se změna
+
+a) společných částí, při které se nemění velikost podílu na společných částech, nejde-li o části ve výlučném užívání vlastníka jednotky,
+
+b) účelu užívání bytu na základě žádosti jeho vlastníka, nebo
+
+c) pravidel pro správu domu a pozemku a užívání společných částí, jsou-li určena v prohlášení.
+
+(3) Pro přezkoumání rozhodnutí o změně prohlášení se ustanovení § 1209 použije přiměřeně.
 
 ##### Pododdíl 3 – Výstavba domu s jednotkami
 
@@ -1128,11 +1136,9 @@ Dojde-li k zápisu vlastnického práva k jednotkám do veřejného seznamu, nel
 
 a) údaje stanovené jako náležitosti prohlášení o rozdělení práva k domu a pozemku na vlastnické právo k jednotkám,
 
-b) způsob úhrady nákladů výstavby, popřípadě ocenění svépomocně prováděných prací,
+b) způsob úhrady nákladů výstavby, popřípadě ocenění svépomocně prováděných prací, a
 
-c) velikost spoluvlastnických podílů k domu, a má-li být dům součástí pozemku, velikost spoluvlastnických podílů k pozemku, na dobu, než výstavbou vznikne první jednotka; spoluvlastnické podíly se určí ve velikosti odpovídající velikosti podílu vlastníka jednotky na společných částech, a
-
-d) má-li výstavbou vzniknout dům alespoň s pěti jednotkami, náležitosti stanov společenství vlastníků, pokud již nebylo založeno.
+c) velikost spoluvlastnických podílů k domu, a má-li být dům součástí pozemku, velikost spoluvlastnických podílů k pozemku, na dobu, než výstavbou vznikne první jednotka; spoluvlastnické podíly se určí ve velikosti odpovídající velikosti podílu vlastníka jednotky na společných částech.
 
 (3) Smlouva vyžaduje písemnou formu.
 
@@ -1144,7 +1150,7 @@ Je-li smlouva o výstavbě uzavřena v době, kdy je dům již rozestavěn, ale 
 
 (1) Má-li jednotka vzniknout nástavbou, přístavbou nebo stavební úpravou domu a nejsou-li v domě jednotky dosud vymezeny, ujednají strany ve smlouvě i vymezení jednotek v domě a vlastník nebo osoba k tomu oprávněná z jiného věcného práva převede na zájemce o nabytí nové jednotky spoluvlastnický podíl k nemovité věci ve velikosti odpovídající velikosti jeho spoluvlastnického podílu jako vlastníka jednotky na společných částech.
 
-(2) Má-li vzniknout nová jednotka nebo má-li být dosavadní jednotka změněna nástavbou, přístavbou nebo stavební úpravou v domě, kde jsou jednotky již vymezeny, ujednají strany ve smlouvě i změny velikosti spoluvlastnických podílů po vzniku nové jednotky nebo změně dosavadní jednotky a jejich převody tak, aby odpovídaly nově určeným velikostem spoluvlastnických podílů.
+(2) Má-li vzniknout nová jednotka nebo má-li být dosavadní jednotka změněna nástavbou, přístavbou nebo stavební úpravou v domě, kde jsou jednotky již vymezeny, ujednají strany ve smlouvě i změny velikosti spoluvlastnických podílů po vzniku nové jednotky nebo změně dosavadní jednotky tak, aby odpovídaly nově určeným velikostem spoluvlastnických podílů.
 
 ###### § 1173
 
@@ -1162,51 +1168,57 @@ Neobsahuje-li smlouva o výstavbě výslovné ujednání o odchylkách od určen
 
 (1) Vlastník jednotky má právo svobodně spravovat, výlučně užívat a uvnitř stavebně upravovat svůj byt jakož i užívat společné části, nesmí však ztížit jinému vlastníku jednotky výkon stejných práv ani ohrozit, změnit nebo poškodit společné části.
 
-(2) Vlastník jednotky udržuje svůj byt, jak to vyžaduje nezávadný stav a dobrý vzhled domu; to platí i o společných částech, které má vlastník jednotky vyhrazeny ve výlučném užívání.
+(2) Vlastník jednotky spravuje svůj byt, jak to vyžaduje nezávadný stav a dobrý vzhled domu; jde-li však o společné části uvnitř bytu a společné části, které slouží vlastníku jednotky k výlučnému užívání, provádí a hradí pouze údržbu a drobné opravy.
 
 ###### § 1176
 
-Vznikem vlastnického práva k jednotce vzniká vlastníku jednotky povinnost řídit se pravidly pro správu domu a pro užívání společných částí, pokud byl s těmito pravidly seznámen nebo pokud je měl a mohl znát, jakož i zajistit jejich dodržování osobami, jimž umožnil přístup do domu nebo bytu.
+Vznikem vlastnického práva k jednotce vzniká vlastníku jednotky povinnost řídit se pravidly pro správu domu a pozemku a užívání společných částí, pokud byl s těmito pravidly seznámen nebo pokud je měl a mohl znát, jakož i zajistit jejich dodržování osobami, jimž umožnil přístup do domu nebo bytu.
 
 ###### § 1177
 
-(1) Kdo nabyl jednotku do vlastnictví, oznámí to včetně své adresy a počtu osob, které budou mít v bytě domácnost, vlastníkům jednotek prostřednictvím osoby odpovědné za správu domu nejpozději do jednoho měsíce ode dne, kdy se dozvěděl nebo mohl dozvědět, že je vlastníkem. To obdobně platí i v případě změny údajů uvedených v oznámení.
-
-(2) Vlastník jednotky oznámí bez zbytečného odkladu osobě odpovědné za správu domu změny v počtu osob, které mají v bytě domácnost a bydlí v něm po dobu, která činí v souhrnu nejméně tři měsíce v jednom kalendářním roce. To platí i tehdy, přenechal-li vlastník jednotky byt k užívání jiné osobě; v takovém případě oznámí i jméno a adresu této osoby.
+Vlastník jednotky oznámí bez zbytečného odkladu osobě odpovědné za správu domu a pozemku (dále jen „osoba odpovědná za správu domu“) své jméno, bydliště, jméno a bydliště osoby, které přenechal byt k užívání na dobu nikoli přechodnou, a počet osob, které budou mít v bytě domácnost. To platí i v případě změny těchto údajů.
 
 ###### § 1178
 
-Požádá-li o to vlastník jednotky, sdělí mu osoba odpovědná za správu domu jméno a adresu kteréhokoli vlastníka jednotky nebo nájemce v domě.
+(1) Osoba odpovědná za správu domu vede seznam vlastníků jednotek a osob, kterým vlastník přenechal byt k užívání, v rozsahu stanoveném v § 1177.
+
+(2) Požádá-li o to vlastník jednotky, sdělí mu osoba odpovědná za správu domu jméno a bydliště kteréhokoli vlastníka jednotky nebo osoby, které přenechal byt k užívání.
 
 ###### § 1179
 
-Vlastník jednotky má právo seznámit se, jak osoba odpovědná za správu domu hospodaří a jak dům nebo pozemek spravuje. U této osoby může vlastník jednotky nahlížet do smluv uzavřených ve věcech správy, jakož i do účetních knih a dokladů.
+Vlastník jednotky má právo seznámit se, jak osoba odpovědná za správu domu hospodaří a jak dům nebo pozemek spravuje. U této osoby může vlastník jednotky nahlížet do smluv uzavřených ve věcech správy, jakož i do účetních knih a dokladů, a pořizovat si z nich výpisy, opisy a kopie.
 
 ###### § 1180
 
-(1) Nebylo-li jinak určeno, přispívá vlastník jednotky na správu domu a pozemku ve výši odpovídající jeho podílu na společných částech. Slouží-li některá ze společných částí jen některému vlastníku jednotky k výlučnému užívání, stanoví se výše příspěvku i se zřetelem k povaze, rozměrům a umístění této části a rozsahu povinnosti vlastníka jednotky spravovat tuto část na vlastní náklad.
+(1) Vlastník jednotky přispívá na správu domu a pozemku v poměru odpovídajícím jeho podílu na společných částech, nebylo-li v prohlášení určeno jinak, zejména se zřetelem k povaze, rozměrům a umístění společné části, která slouží jen některému vlastníku jednotky k výlučnému užívání, a k rozsahu povinnosti vlastníka jednotky spravovat tuto část na vlastní náklad.
 
 (2) Příspěvky určené na odměňování osoby, která dům spravuje, nebo členů jejích orgánů, na vedení účetnictví a na podobné náklady vlastní správní činnosti se rozvrhnou na každou jednotku stejně.
 
 ###### § 1181
 
-(1) Vlastník jednotky platí zálohy na plnění spojená nebo související s užíváním bytu (služby) a má právo, aby mu osoba odpovědná za správu domu zálohy včas vyúčtovala, zpravidla nejpozději do čtyř měsíců od skončení zúčtovacího období.
-
-(2) Není-li určena doba splatnosti nedoplatku nebo přeplatku záloh, jsou splatné k témuž dni do tří měsíců po uplynutí lhůty uvedené v odstavci 1.
+Vlastník jednotky platí zálohy na plnění spojená nebo související s užíváním bytu (služby) a má právo, aby mu osoba odpovědná za správu domu zálohy včas vyúčtovala.
 
 ###### § 1182
 
-Upravuje-li vlastník jednotky stavebně svůj byt, umožní do bytu přístup pro ověření, zda stavební úpravy neohrožují, nepoškozují nebo nemění společné části, pokud byl k tomu předem vyzván osobou odpovědnou za správu domu.
+(1) Vlastník jednotky předem oznámí osobě odpovědné za správu domu stavební úpravu uvnitř svého bytu.
+
+(2) Upravuje-li vlastník jednotky stavebně svůj byt, umožní osobě odpovědné za správu domu na základě její předchozí výzvy ověření, zda stavební úpravy neohrožují, nepoškozují nebo nemění společné části, a to popřípadě i přístupem do bytu.
+
+(3) Vlastník jednotky předem oznámí osobě odpovědné za správu domu podnikání nebo jinou činnost v bytě, která může vést k narušení obvyklého klidu a pořádku v domě na dobu nikoli přechodnou.
 
 ###### § 1183
 
 (1) Vlastník jednotky se zdrží všeho, co brání údržbě, opravě, úpravě, přestavbě či jiné změně domu nebo pozemku, o nichž bylo řádně rozhodnuto; jsou-li prováděny uvnitř bytu nebo na společné části, která slouží výlučně k užívání vlastníka jednotky, umožní do nich přístup, pokud k tomu byl předem vyzván osobou odpovědnou za správu domu. To platí i pro umístění, údržbu a kontrolu zařízení pro měření spotřeby vody, plynu, tepla a jiných energií.
 
-(2) Při poškození jednotky prováděním prací podle odstavce 1, nahradí vlastníku jednotky škodu společenství vlastníků, a nevzniklo-li, nahradí ji poměrně spoluvlastníci domu. Prováděl-li však tyto práce ve svém zájmu jen některý vlastník jednotky, nahradí škodu sám.
+(2) Při poškození jednotky prováděním prací podle odstavce 1, nahradí vlastníku jednotky škodu společenství vlastníků jednotek (dále jen „společenství vlastníků“), a nevzniklo-li, nahradí ji poměrně spoluvlastníci domu. Prováděl-li však tyto práce ve svém zájmu jen některý vlastník jednotky, nahradí škodu sám.
 
 ###### § 1184
 
-Na návrh osoby odpovědné za správu domu nebo dotčeného vlastníka jednotky může soud nařídit prodej jednotky toho vlastníka, který porušuje povinnost uloženou mu vykonatelným rozhodnutím soudu způsobem podstatně omezujícím nebo znemožňujícím práva ostatních vlastníků jednotek.
+(1) Na návrh osoby odpovědné za správu domu může soud nařídit prodej jednotky toho vlastníka, který i přes písemnou výstrahu osoby odpovědné za správu domu porušuje své povinnosti způsobem podstatně omezujícím nebo znemožňujícím výkon práv ostatních vlastníků jednotek.
+
+(2) Ve výstraze podle odstavce 1 se uvede důvod jejího udělení, upozornění na možnost podání návrhu na nařízení prodeje jednotky a výzva, aby se vlastník porušování povinností zdržel, popřípadě aby následky porušování povinností odstranil; k tomu se vlastníkovi vždy poskytne přiměřená lhůta, nejméně však 30 dnů.
+
+(3) S podáním návrhu podle odstavce 1 musí vyslovit souhlas většina všech vlastníků jednotek; při určení většiny potřebné pro vyslovení souhlasu se nepřihlíží k hlasu vlastníka podle odstavce 1.
 
 ###### § 1185 – Spoluvlastnictví jednotky
 
@@ -1218,9 +1230,11 @@ Na návrh osoby odpovědné za správu domu nebo dotčeného vlastníka jednotky
 
 ###### § 1186
 
-(1) Při převodu vlastnického práva k jednotce nevzniká osobě odpovědné za správu domu povinnost příspěvky na správu domu ke dni účinnosti převodu vypořádat.
+(1) Při převodu vlastnického práva k jednotce nevzniká osobě odpovědné za správu domu povinnost vypořádat příspěvky na správu domu a zálohy na plnění spojená nebo související s užíváním bytu.
 
-(2) Převádí-li vlastník vlastnické právo k jednotce, doloží nabyvateli potvrzením osoby odpovědné za správu domu, jaké dluhy související se správou domu a pozemku přejdou na nabyvatele jednotky, popřípadě že takové dluhy nejsou. Za dluhy, které na nabyvatele jednotky přešly, ručí převodce osobě odpovědné za správu domu.
+(2) Při převodu vlastnického práva k jednotce přecházejí s jednotkou na nabyvatele dluhy převodce vůči osobě odpovědné za správu domu na příspěvcích na správu domu a pozemku a na plněních spojených nebo souvisejících s užíváním bytu a zálohách na tato plnění, měl-li je a mohl-li je nabyvatel zjistit. Za dluhy, které na nabyvatele jednotky přešly, ručí převodce osobě odpovědné za správu domu.
+
+(3) Převádí-li vlastník vlastnické právo k jednotce, doloží nabyvateli potvrzením osoby odpovědné za správu domu, jaké má dluhy podle odstavce 2, popřípadě že takové dluhy nejsou; potvrzení vydá nabyvateli se souhlasem převodce také osoba odpovědná za správu domu. Má se za to, že nabyvatel nemohl tyto dluhy zjistit, pokud je nemohl zjistit z potvrzení osoby odpovědné za správu domu nebo nevydala-li tato osoba potvrzení bez zbytečného odkladu, ač o něj byla požádána.
 
 ###### § 1187
 
@@ -1230,37 +1244,39 @@ Na návrh osoby odpovědné za správu domu nebo dotčeného vlastníka jednotky
 
 ###### § 1188
 
-(1) Vznikne-li jednotka v domě ve vlastnictví nebo ve spoluvlastnictví právnické osoby a je-li nájemcem člen nebo společník této právnické osoby, který se podílel prací nebo majetkovou účastí na pořízení nemovité věci, lze vlastnické právo k jednotce převést jen na něho. To platí i v případě, že se na pořízení nemovité věci podílel právní předchůdce společníka nebo člena.
-
-(2) Vyžaduje-li jiný právní předpis k platnosti převodu stanovení hodnoty převáděného majetku na základě posudku znalce jmenovaného soudem, jeho ustanovení se nepoužijí.
+Vznikne-li jednotka v domě ve vlastnictví nebo ve spoluvlastnictví právnické osoby a je-li nájemcem člen nebo společník této právnické osoby, který se podílel prací nebo majetkovou účastí na pořízení nemovité věci, lze vlastnické právo k jednotce převést jen na něho. To platí i v případě, že se na pořízení nemovité věci podílel právní předchůdce společníka nebo člena.
 
 ##### Pododdíl 5 – Správa domu a pozemku
 
 ###### § 1189
 
-(1) Správa domu a pozemku zahrnuje vše, co nenáleží vlastníku jednotky a co je v zájmu všech spoluvlastníků nutné nebo účelné pro řádnou péči o dům a pozemek jako funkční celek a zachování nebo zlepšení společných částí. Správa domu zahrnuje i činnosti spojené s přípravou a prováděním změn společných částí domu nástavbou, přístavbou, stavební úpravou nebo změnou v užívání, jakož i se zřízením, udržováním nebo zlepšením zařízení v domě nebo na pozemku sloužících všem spoluvlastníkům domu.
+(1) Správa domu a pozemku zahrnuje vše, co nenáleží vlastníku jednotky a co je v zájmu všech spoluvlastníků nutné nebo účelné pro řádnou péči o dům a pozemek jako funkční celek a zachování nebo zlepšení společných částí. Správa domu a pozemku zahrnuje i činnosti spojené s údržbou a opravou společných částí, přípravou a prováděním změn společných částí domu nástavbou, přístavbou, stavební úpravou nebo změnou v užívání, jakož i se zřízením, udržováním nebo zlepšením zařízení v domě nebo na pozemku sloužících všem spoluvlastníkům domu.
 
 (2) Má se za to, že se správa vztahuje i na společné části, které slouží výlučně k užívání jen některému spoluvlastníku.
 
 ###### § 1190
 
-Osobou odpovědnou za správu domu a pozemku je společenství vlastníků. Nevzniklo-li společenství vlastníků, je osobou odpovědnou za správu domu správce.
+Osobou odpovědnou za správu domu je společenství vlastníků. Nevzniklo-li společenství vlastníků, je osobou odpovědnou za správu domu správce.
 
 **Správa bez vzniku společenství vlastníků**
 
 ###### § 1191
 
-Nevzniklo-li společenství vlastníků, použijí se na správu pravidla určená v prohlášení a pro rozhodování ve věcech správy se přiměřeně použijí ustanovení o shromáždění; k rozhodnutí svolá vlastníky jednotek správce.
+(1) Nevzniklo-li společenství vlastníků, použijí se na správu pravidla pro správu domu a pozemku a užívání společných částí určená v prohlášení; bylo-li založeno společenství vlastníků a nejsou-li v prohlášení určena tato pravidla, použijí se na správu pravidla obsažená ve stanovách.
+
+(2) Pro rozhodování v záležitostech správy domu a pozemku se použijí obdobně ustanovení tohoto zákona o shromáždění. Vlastníky jednotek svolává správce. K přijetí rozhodnutí se vyžaduje souhlas většiny hlasů všech vlastníků jednotek a souhlas většiny všech vlastníků jednotek, ledaže prohlášení nebo stanovy vyžadují počet vyšší; ustanovení § 1209 není dotčeno.
 
 ###### § 1192
 
-(1) Má-li některý vlastník jednotky na společných částech podíl větší než poloviční, stává se správcem. Není-li takový vlastník jednotky, zvolí vlastníci jednotek správce většinou hlasů. Na návrh některého vlastníka jednotky soud správce odvolá a jmenuje nového správce, pokud je pro to důležitý důvod.
-
-(2) Správce může samostatně činit, co je nutné k zachování spravovaného majetku; pokud je určeno něco jiného, nepřihlíží se k tomu. To neplatí pro rozhodování o záležitostech, které podle tohoto zákona náleží do působnosti shromáždění.
+Z právních jednání správce jsou vlastníci jednotek oprávněni a zavázáni společně a nerozdílně; jde-li však o právní jednání v záležitosti, která je v působnosti shromáždění, jsou oprávněni a zavázáni, pouze pokud je k němu dán souhlas podle § 1191 odst. 2.
 
 ###### § 1193
 
-Jedná-li se o dům, kde je méně než pět jednotek, nepřihlíží se při rozhodování vlastníků jednotek k hlasům správce převyšujícím součet hlasů všech ostatních vlastníků jednotek.
+(1) První správce je určen v prohlášení. Při volbě nového správce se postupuje podle § 1191 odst. 2. Správce lze odvolat pouze se současným zvolením nového správce.
+
+(2) Má-li některý vlastník jednotky při vzniku jednotek podíl na společných částech větší než poloviční, jde o většinového vlastníka, který je vždy správcem. Přestane-li být správce většinovým vlastníkem, mohou vlastníci jednotek zvolit nového správce.
+
+(3) Je-li pro to důležitý důvod, soud na návrh některého vlastníka jednotky správce, který je většinovým vlastníkem, odvolá a jmenuje nového správce; to platí i v případě soudem jmenovaného správce. Soudem jmenovaný správce může navrhnout soudu, aby jej odvolal, prokáže-li, že na něm nelze spravedlivě požadovat, aby správcem setrval. Přestane-li být soudem odvolaný správce většinovým vlastníkem, zvolí vlastníci jednotek bez zbytečného odkladu nového správce. Okamžikem zvolení nového správce přestává být soudem jmenovaný správce správcem.
 
 **Společenství vlastníků**
 
@@ -1274,7 +1290,11 @@ Jedná-li se o dům, kde je méně než pět jednotek, nepřihlíží se při ro
 
 (1) Společenství vlastníků může nabývat majetek a nakládat s ním pouze pro účely správy domu a pozemku.
 
-(2) K právnímu jednání, kterým společenství vlastníků zajistí dluh jiné osoby, se nepřihlíží.
+(2) Práva a povinnosti ze závazků spojených se správou domu a pozemku vzniklých před vznikem společenství vlastníků, z nichž jsou vlastníci jednotek oprávněni a zavázáni společně a nerozdílně, přechází dnem vzniku společenství vlastníků na společenství vlastníků. Společenství vlastníků oznámí bez zbytečného odkladu po svém vzniku všem věřitelům a dlužníkům, kteří jsou oprávněni a zavázáni z těchto pohledávek a dluhů, že došlo ke vzniku společenství vlastníků. Vlastníci jednotek ručí za splnění dluhu společně a nerozdílně, ledaže věřitel bez zbytečného odkladu vyslovil souhlas s tím, aby vlastníci jednotek ručili podle § 1194 odst. 2.
+
+(3) K právnímu jednání, kterým společenství vlastníků zajistí dluh jiné osoby, se nepřihlíží.
+
+(4) Společenství vlastníků, které vzniklo po převodu jednotek z vlastnictví právnické osoby podle § 1188 do vlastnictví jeho členů, může dluh z úvěru poskytnutého této právnické osobě na opravu, údržbu nebo stavební úpravu domu, převzít, přistoupit k němu nebo jej zajistit, pokud s tím souhlasí všichni jeho členové; souhlas musí mít písemnou formu s úředně ověřeným podpisem. Je-li pro to důležitý důvod a lze-li to po členu spravedlivě požadovat, může společenství vlastníků navrhnout soudu, aby prohlášení vůle člena, který nesouhlasil s převzetím, přistoupením nebo zajištěním takového dluhu, bylo nahrazeno soudním rozhodnutím.
 
 ###### § 1196
 
@@ -1284,13 +1304,13 @@ Jedná-li se o dům, kde je méně než pět jednotek, nepřihlíží se při ro
 
 ###### § 1197
 
-Sdruží-li se společenství vlastníků s jiným společenstvím vlastníků ke spolupráci při naplňování svého účelu nebo stane-li se členem právnické osoby sdružující společenství vlastníků nebo vlastníky jednotek nebo jinak působící v oblasti bydlení, nesmí se zavázat k jiné majetkové účasti, než je poskytnutí členského vkladu nebo poskytování členských příspěvků. Zaváže-li se společenství vlastníků podílet se na ztrátě jiné osoby, hradit její dluhy nebo je zajistit, nepřihlíží se k tomu.
+Sdruží-li se společenství vlastníků s jiným společenstvím vlastníků ke spolupráci při naplňování svého účelu nebo stane-li se členem právnické osoby sdružující společenství vlastníků nebo vlastníky jednotek nebo jinak působící v oblasti bydlení, nesmí se zavázat k jiné majetkové účasti, než je poskytnutí členského vkladu nebo poskytování členských příspěvků. Zaváže-li se společenství vlastníků podílet se na ztrátě jiné osoby, hradit její dluhy nebo je zajistit, nepřihlíží se k tomu, ledaže se jedná o případ uvedený v § 1195 odst. 4.
 
 ###### § 1198
 
-(1) Nebylo-li společenství vlastníků založeno již dříve, založí je vlastníci jednotek, kde je alespoň pět jednotek, z nichž alespoň tři jsou ve vlastnictví tří různých vlastníků, nejpozději po vzniku vlastnického práva k první převedené jednotce.
+(1) Nebylo-li společenství vlastníků založeno již dříve, založí je vlastníci jednotek v domě, kde je alespoň pět jednotek, z nichž alespoň čtyři jsou ve vlastnictví čtyř různých vlastníků.
 
-(2) Do veřejného seznamu se nezapíše vlastnické právo k další převedené jednotce, pokud není prokázán vznik společenství vlastníků. To neplatí při nabytí jednotky do vlastnictví prvním vlastníkem.
+(2) Do veřejného seznamu se nezapíše vlastnické právo k jednotce převáděné dalšímu vlastníku, pokud není prokázán vznik společenství vlastníků.
 
 ###### § 1199
 
@@ -1298,7 +1318,7 @@ Je-li v domě méně než pět jednotek, může být společenství vlastníků 
 
 ###### § 1200 – Založení společenství vlastníků
 
-(1) Společenství vlastníků se založí schválením stanov. Nebylo-li společenství vlastníků založeno prohlášením o rozdělení práva k domu a pozemku na vlastnické právo k jednotkám nebo ujednáním ve smlouvě o výstavbě, vyžaduje se ke schválení stanov souhlas vlastníků všech jednotek.
+(1) Společenství vlastníků se založí schválením stanov; společenství vlastníků může založit i jediný vlastník všech jednotek. Ke schválení stanov se vyžaduje jejich přijetí na ustavující schůzi většinou hlasů všech vlastníků jednotek, nebo shoda všech vlastníků jednotek na jejich obsahu; ustanovení § 1209 není dotčeno.
 
 (2) Stanovy obsahují alespoň
 
@@ -1306,31 +1326,23 @@ a) název obsahující slovo „společenství vlastníků“ a označení domu,
 
 b) sídlo určené v domě, pro který společenství vlastníků vzniklo; není-li to možné, na jiném vhodném místě,
 
-c) členská práva a povinnosti vlastníků jednotek, jakož i způsob jejich uplatňování,
+c) členská práva a povinnosti vlastníků jednotek,
 
 d) určení orgánů, jejich působnosti, počtu členů volených orgánů a jejich funkčního období, jakož i způsobu svolávání, jednání a usnášení,
 
 e) určení prvních členů statutárního orgánu,
 
-f) pravidla pro správu domu a pozemku a užívání společných částí,
+f) pravidla pro správu domu a pozemku a užívání společných částí.
 
-g) pravidla pro tvorbu rozpočtu společenství, pro příspěvky na správu domu a úhradu cen služeb a pro způsob určení jejich výše placené jednotlivými vlastníky jednotek.
+(3) Údaj podle odstavce 2 písm. e) lze po vzniku společenství vlastníků ze stanov vypustit; stanovy mohou svěřit toto rozhodnutí do působnosti statutárního orgánu. Toto rozhodnutí se nepovažuje za rozhodnutí o změně stanov.
 
-(3) Stanovy vyžadují formu veřejné listiny. To neplatí, zakládá-li se společenství prohlášením o rozdělení práva k domu a pozemku na vlastnické právo k jednotkám ujednáním ve smlouvě o výstavbě.
+(4) Rozhodnutí ustavující schůze o přijetí stanov se osvědčuje veřejnou listinou, která obsahuje schválený text stanov. Zakládá-li se společenství vlastníků přijetím stanov všemi vlastníky jednotek, vyžadují stanovy formu veřejné listiny. Zakládá-li společenství vlastníků jediný vlastník všech jednotek, stanovy formu veřejné listiny nevyžadují.
+
+(5) Při změně stanov se forma veřejné listiny nevyžaduje.
 
 ###### § 1201
 
-Bylo-li společenství vlastníků založeno prohlášením o rozdělení práva k domu a pozemku na vlastnické právo k jednotkám nebo ujednáním ve smlouvě o výstavbě, nepřihlíží se k změnám stanov provedeným před vznikem společenství vlastníků.
-
-###### § 1202
-
-(1) Dokud má některý zakladatel společenství vlastníků většinu hlasů, je správcem domu a pozemku. Pro tento účel se na strany smlouvy o výstavbě hledí jako na jednu osobu.
-
-(2) Na správu se použijí pravidla určená v prohlášení a pro rozhodování ve věcech správy se obdobně použijí ustanovení o shromáždění. K rozhodnutí svolá vlastníky jednotek správce; při rozhodování se nepřihlíží k hlasům správce převyšujícím součet hlasů všech ostatních vlastníků jednotek.
-
-###### § 1203
-
-Ztratí-li správce většinu hlasů, podá nejpozději do šedesáti dnů jako statutární orgán společenství vlastníků návrh na zápis společenství vlastníků do veřejného rejstříku a nejpozději do devadesáti dnů svolá shromáždění. Neučiní-li to, může tak učinit kterýkoli vlastník jednotky.
+Ke změně stanov před vznikem společenství vlastníků se vyžaduje souhlas většiny hlasů všech vlastníků jednotek, ledaže stanovy vyžadují vyšší počet.
 
 ###### § 1204 – Vznik společenství vlastníků
 
@@ -1350,11 +1362,15 @@ Společenství vlastníků vzniká dnem zápisu do veřejného rejstříku.
 
 (2) Shromáždění je způsobilé usnášet se za přítomnosti vlastníků jednotek, kteří mají většinu všech hlasů. K přijetí rozhodnutí se vyžaduje souhlas většiny hlasů přítomných vlastníků jednotek, ledaže stanovy nebo zákon vyžadují vyšší počet hlasů.
 
+(3) Působnost shromáždění vykonává ve společenství vlastníků s jediným vlastníkem tento vlastník.
+
 ###### § 1207
 
 (1) Statutární orgán svolá shromáždění k zasedání tak, aby se konalo nejméně jedenkrát do roka. Statutární orgán svolá shromáždění i z podnětu vlastníků jednotek, kteří mají více než čtvrtinu všech hlasů, nejméně však dvou z nich; neučiní-li to, svolají tito vlastníci shromáždění k zasedání na náklad společenství vlastníků sami.
 
 (2) Nejsou-li k pozvánce připojeny podklady týkající se pořadu zasedání, umožní svolavatel každému vlastníku jednotky včas se s nimi seznámit.
+
+(3) Pokud o to před rozesláním pozvánky na shromáždění požádají vlastníci jednotek podle odstavce 1, zařadí statutární orgán na pořad shromáždění jimi určenou záležitost za předpokladu, že k takové záležitosti je navrženo usnesení nebo je její zařazení odůvodněno.
 
 ###### § 1208
 
@@ -1362,31 +1378,19 @@ Do působnosti shromáždění patří
 
 a) změna stanov,
 
-b) změna prohlášení o rozdělení práva k domu a pozemku na vlastnické právo k jednotkám,
+b) volba a odvolávání členů volených orgánů a rozhodování o výši jejich odměn,
 
-c) volba a odvolávání členů volených orgánů a rozhodování o výši jejich odměn,
+c) schválení rozpočtu, účetní závěrky, vypořádání výsledku hospodaření a zprávy o hospodaření společenství vlastníků a správě domu a pozemku, jakož i celkové výše příspěvků na správu domu a pozemku pro příští období a rozhodnutí o vyúčtování nebo vypořádání nevyčerpaných příspěvků,
 
-d) schválení účetní závěrky, vypořádání výsledku hospodaření a zprávy o hospodaření společenství vlastníků a správě domu, jakož i celkové výše příspěvků na správu domu pro příští období a rozhodnutí o vyúčtování nebo vypořádání nevyčerpaných příspěvků,
+d) schválení druhu služeb a způsobu rozúčtování cen služeb na jednotky,
 
-e) schválení druhu služeb a výše záloh na jejich úhradu, jakož i způsobu rozúčtování cen služeb na jednotky,
-
-f) rozhodování
+e) rozhodování
 
 1. o členství společenství vlastníků v právnické osobě působící v oblasti bydlení,
 
-2. o změně účelu užívání domu nebo bytu,
+2. o opravě nebo údržbě společné části anebo stavební úpravě společné části, která nevyžaduje změnu prohlášení, převyšují-li náklady částku stanovenou prováděcím právním předpisem; to neplatí, pokud stanovy určí něco jiného,
 
-3. o změně podlahové plochy bytu,
-
-4. o úplném nebo částečném sloučení nebo rozdělení jednotek,
-
-5. o změně podílu na společných částech,
-
-6. o změně v určení společné části sloužící k výlučnému užívání vlastníka jednotky,
-
-7. o opravě nebo stavební úpravě společné části, převyšují-li náklady částku stanovenou prováděcím právním předpisem; to neplatí, pokud stanovy určí něco jiného,
-
-g) udělování předchozího souhlasu
+f) udělování předchozího souhlasu
 
 1. k nabytí, zcizení nebo zatížení nemovitých věcí nebo k jinému nakládání s nimi,
 
@@ -1396,31 +1400,35 @@ g) udělování předchozího souhlasu
 
 4. k uzavření smlouvy o zřízení zástavního práva k jednotce, pokud dotčený vlastník jednotky v písemné formě s uzavřením zástavní smlouvy souhlasil,
 
-h) určení osoby, která má zajišťovat některé činnosti správy domu a pozemku, i rozhodnutí o její změně, jakož i schválení smlouvy s touto osobou a schválení změny smlouvy v ujednání o ceně nebo o rozsahu činnosti,
+g) určení osoby, která má zajišťovat některé činnosti správy domu a pozemku, a rozhodnutí o její změně,
 
-i) rozhodování v dalších záležitostech určených stanovami nebo v záležitostech, které si shromáždění k rozhodnutí vyhradí.
+h) rozhodování v dalších záležitostech určených zákonem, stanovami nebo v záležitostech, které si shromáždění k rozhodnutí vyhradí.
 
 ###### § 1209
 
-(1) Je-li pro to důležitý důvod, může přehlasovaný vlastník jednotky nebo i společenství vlastníků, pokud je vlastníkem jednotky, navrhnout soudu, aby o záležitosti rozhodl; v rámci toho může též navrhnout, aby soud dočasně zakázal jednat podle napadeného rozhodnutí. Není-li návrh podán do tří měsíců ode dne, kdy se vlastník jednotky o rozhodnutí dozvěděl nebo dozvědět mohl, jeho právo zaniká.
+(1) Je-li pro to důležitý důvod, může přehlasovaný vlastník jednotky navrhnout soudu, aby o záležitosti týkající se správy domu a pozemku rozhodl; v rámci toho může též navrhnout, aby soud dočasně zakázal jednat podle napadeného rozhodnutí. Není-li návrh podán do tří měsíců ode dne, kdy se vlastník jednotky o rozhodnutí dozvěděl nebo dozvědět mohl, jeho právo zaniká.
 
-(2) Je-li pro to důležitý důvod, může každý vlastník jednotky navrhnout soudu, aby rozhodl o záležitosti, která byla shromáždění řádně předložena k rozhodnutí, ale o které nebylo rozhodnuto pro nezpůsobilost shromáždění usnášet se.
+(2) Soud uspořádá právní poměry vlastníků jednotek podle slušného uvážení. Soud může zejména rozhodnout, zda se má rozhodnutí uskutečnit bez výhrad, s výhradami či proti zajištění, anebo zda se uskutečnit vůbec nemá.
 
-**Rozhodnutí mimo zasedání**
+(3) Je-li pro to důležitý důvod, může každý vlastník jednotky navrhnout soudu, aby rozhodl o záležitosti, která byla shromáždění řádně předložena k rozhodnutí, ale o které nebylo rozhodnuto pro nezpůsobilost shromáždění usnášet se.
 
-###### § 1210
+###### § 1210 – Náhradní shromáždění
 
-(1) Není-li svolané shromáždění způsobilé usnášet se, může osoba, která je oprávněna shromáždění svolat, navrhnout v písemné formě do jednoho měsíce ode dne, na který bylo zasedání svoláno, aby vlastníci jednotek rozhodli o týchž záležitostech mimo zasedání.
+Připouští-li stanovy konání náhradního shromáždění, je náhradní shromáždění způsobilé usnášet se za přítomnosti vlastníků jednotek, kteří mají alespoň 40 % všech hlasů.
 
-(2) V jiných případech lze mimo zasedání rozhodnout, pokud to připustí stanovy.
+**Rozhodování mimo zasedání**
 
 ###### § 1211
 
-Návrh musí obsahovat alespoň návrh usnesení, podklady potřebné pro jeho posouzení nebo údaj, kde jsou uveřejněny, a údaj o lhůtě, ve které se má vlastník jednotky vyjádřit. Neurčí-li stanovy delší lhůtu, platí, že lhůta činí patnáct dní.
+(1) Není-li svolané shromáždění způsobilé usnášet se, může osoba, která je oprávněna shromáždění svolat, navrhnout v písemné formě, aby vlastníci jednotek rozhodli o týchž záležitostech mimo zasedání. V jiných případech lze navrhnout přijetí rozhodnutí mimo zasedání, pokud to připustí stanovy.
+
+(2) Vyžaduje-li zákon nebo stanovy, aby přijetí rozhodnutí shromáždění bylo osvědčeno veřejnou listinou, návrh musí mít formu veřejné listiny; v takovém případě se vlastníkům jednotek zasílá kopie veřejné listiny o návrhu rozhodnutí. Přijetí rozhodnutí se osvědčuje veřejnou listinou.
+
+(3) Návrh musí obsahovat alespoň návrh rozhodnutí, podklady potřebné pro jeho posouzení nebo údaj, kde jsou uveřejněny, a údaj o lhůtě, ve které se má vlastník jednotky vyjádřit. Neurčí-li stanovy delší lhůtu, platí, že lhůta činí patnáct dní.
 
 ###### § 1212
 
-K platnosti hlasování se vyžaduje vyjádření vlastníka jednotky s uvedením dne, měsíce a roku, kdy bylo učiněno, podepsané vlastní rukou na listině obsahující plné znění návrhu rozhodnutí.
+K platnosti hlasování se vyžaduje vyjádření vlastníka jednotky s uvedením dne, měsíce a roku, kdy bylo učiněno, podepsané vlastní rukou na listině obsahující plné znění návrhu rozhodnutí. Vyžaduje-li zákon nebo stanovy, aby přijetí rozhodnutí shromáždění bylo osvědčeno veřejnou listinou, musí být podpis vlastníka jednotky na vyjádření úředně ověřen.
 
 ###### § 1213
 
@@ -1428,7 +1436,7 @@ Statutární orgán oznámí vlastníkům jednotek v písemné formě výsledek 
 
 ###### § 1214
 
-Rozhodnutí se přijímá většinou hlasů všech vlastníků jednotek, ledaže stanovy vyžadují vyšší počet hlasů. Mění-li se však všem vlastníkům jednotek velikost podílů na společných částech nebo mění-li se poměr výše příspěvků na správu domu a pozemku jinak než v důsledku změny podílů na společných částech, vyžaduje se souhlas všech vlastníků jednotek.
+Většina se počítá z celkového počtu hlasů všech vlastníků jednotek, ledaže zákon stanoví, že se počítá z celkového počtu vlastníků jednotek.
 
 **Zrušení společenství vlastníků**
 
@@ -1436,7 +1444,7 @@ Rozhodnutí se přijímá většinou hlasů všech vlastníků jednotek, ledaže
 
 (1) Společenství vlastníků se zrušuje dnem zániku vlastnického práva ke všem jednotkám v domě.
 
-(2) Rozhodnutím vlastníků jednotek lze společenství vlastníků zrušit, pokud bylo založeno dobrovolně nebo pokud počet jednotek v domě klesl na méně než pět. V takovém případě vlastníci jednotek přijmou pravidla pro správu domu a pozemku a pro příspěvky na ni.
+(2) Rozhodnutím vlastníků jednotek lze společenství vlastníků zrušit, pokud bylo založeno dobrovolně nebo pokud počet jednotek v domě nebo počet vlastníků jednotek klesl na méně než pět. V takovém případě vlastníci jednotek přijmou pravidla pro správu domu a pozemku a užívání společných částí.
 
 ###### § 1216
 
@@ -1446,21 +1454,21 @@ Při zrušení společenství vlastníků se neprovádí likvidace. Práva a pov
 
 ###### § 1217
 
-(1) Dohodnou-li se vlastníci jednotek o přeměně bytového vlastnictví v podílové spoluvlastnictví nemovité věci, změní se bytové vlastnictví v podílové spoluvlastnictví zápisem do veřejného seznamu. Má se za to, že se velikost spoluvlastnického podílu každého spoluvlastníka rovná velikosti podílu, jaký měl jako vlastník jednotky na společných částech.
+(1) Dohodnou-li se vlastníci jednotek o přeměně bytového spoluvlastnictví v podílové spoluvlastnictví nemovité věci, změní se bytové spoluvlastnictví v podílové spoluvlastnictví zápisem do veřejného seznamu. Má se za to, že se velikost spoluvlastnického podílu každého spoluvlastníka rovná velikosti podílu, jaký měl jako vlastník jednotky na společných částech.
 
-(2) Jsou-li všechny jednotky v domě ve společném jmění a dohodnou-li se manželé o přeměně bytového vlastnictví na vlastnictví nemovité věci ve společném jmění, změní se bytové vlastnictví ve vlastnictví nemovité věci ve společném jmění zápisem do veřejného seznamu.
+(2) Jsou-li všechny jednotky v domě ve společném jmění a dohodnou-li se manželé o přeměně bytového spoluvlastnictví na vlastnictví nemovité věci ve společném jmění, změní se bytové spoluvlastnictví ve vlastnictví nemovité věci ve společném jmění zápisem do veřejného seznamu.
 
 (3) Dohoda podle odstavců 1 a 2 vyžaduje písemnou formu.
 
 ###### § 1218
 
-(1) Má-li ke všem jednotkám v domě vlastnické právo jediný vlastník a prohlásí-li, že mění vlastnické právo k jednotkám na vlastnické právo k nemovité věci, bytové vlastnictví zanikne zápisem do veřejného seznamu.
+(1) Má-li ke všem jednotkám v domě vlastnické právo jediný vlastník a prohlásí-li, že mění vlastnické právo k jednotkám na vlastnické právo k nemovité věci, bytové spoluvlastnictví zanikne zápisem do veřejného seznamu.
 
 (2) Prohlášení vyžaduje písemnou formu.
 
 ###### § 1219
 
-Je-li jednotka zatížena, vyžaduje se k platnosti dohody nebo prohlášení o zrušení bytového vlastnictví souhlas osoby oprávněné z věcného práva udělený v písemné formě.
+Je-li jednotka zatížena, vyžaduje se k platnosti dohody nebo prohlášení o zrušení bytového spoluvlastnictví souhlas osoby oprávněné z věcného práva udělený v písemné formě.
 
 ##### Pododdíl 7 – Společná ustanovení
 
@@ -1472,7 +1480,9 @@ Je-li jednotka zatížena, vyžaduje se k platnosti dohody nebo prohlášení o 
 
 ###### § 1221
 
-Nevyplývá-li z ustanovení o společenství vlastníků něco jiného, použijí se přiměřeně ustanovení o spolku. Nepoužijí se však ustanovení o shromáždění delegátů, dílčích členských schůzích ani o náhradní členské schůzi.
+(1) Nevyplývá-li z ustanovení o společenství vlastníků něco jiného, použijí se přiměřeně ustanovení o spolku, zejména ustanovení o svolání, zasedání a rozhodování kolektivních orgánů, o neplatnosti rozhodnutí nebo o následcích jeho rozporu s dobrými mravy. Nepoužijí se však ustanovení o shromáždění delegátů ani o dílčích členských schůzích.
+
+(2) Stanoví-li zákon ve věcech bytového spoluvlastnictví působnost vlastníkům jednotek, lze ji vykonat i jejich rozhodnutím přijatým na shromáždění.
 
 ###### § 1222
 
