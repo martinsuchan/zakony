@@ -2,8 +2,8 @@
 
 ze dne 3. února 2012
 
-> **Znění účinné od 1. 12. 2018** · poslední změna: 171/2018 Sb.  
-> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/2012/89/2018-12-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
+> **Znění účinné od 1. 7. 2020** · poslední změna: 163/2020 Sb.  
+> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/2012/89/2020-07-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
 
 Parlament se usnesl na tomto zákoně České republiky:
 

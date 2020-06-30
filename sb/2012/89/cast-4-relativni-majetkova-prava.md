@@ -3120,15 +3120,7 @@ Užívá-li nájemce byt po dobu tří let v dobré víře, že nájem je po pr�
 
 ###### § 2239 – Zakázaná ujednání
 
-Nepřihlíží se k ujednání ukládajícímu nájemci povinnost zaplatit pronajímateli smluvní pokutu, ani k ujednání ukládajícímu nájemci povinnost, která je vzhledem k okolnostem zjevně nepřiměřená.
-
-###### § 2240 – Zvláštní ustanovení o nájmu družstevního bytu
-
-Nájemní smlouvu o nájmu družstevního bytu lze uzavřít za podmínek stanovených jiným zákonem, popřípadě upravených ve stanovách bytového družstva. Totéž platí o právech a povinnostech nájemce a pronajímatele.
-
-###### § 2241
-
-Jedná-li se o byt, který je ve vlastnictví právnické osoby, obývaný z důvodu členství členem nebo společníkem této právnické osoby, upravují práva a povinnosti stran především stanovy nebo společenská smlouva.
+Nepřihlíží se k ujednání ukládajícímu nájemci povinnost, která je vzhledem k okolnostem zjevně nepřiměřená.
 
 **Odevzdání bytu**
 
@@ -3208,9 +3200,9 @@ Strany si mohou ujednat každoroční zvyšování nájemného.
 
 (2) Domáhá-li se nájemce plnění ze smlouvy a pronajímatel odmítá plnit s námitkou nezaplacení nájemného, uloží nájemce dlužné nájemné, popřípadě jeho spornou část do notářské úschovy a vyrozumí o tom pronajímatele.
 
-###### § 2254 – Jistota
+###### § 2254 – Jistota a smluvní pokuta
 
-(1) Ujednají-li strany, že nájemce dá pronajímateli peněžitou jistotu, že zaplatí nájemné a splní jiné povinnosti vyplývající z nájmu, nesmí být jistota vyšší než trojnásobek měsíčního nájemného.
+(1) Ujednají-li strany, že nájemce dá pronajímateli peněžitou jistotu, že zaplatí nájemné a splní jiné povinnosti vyplývající z nájmu, nebo ujednají-li si pro případ porušení těchto povinností smluvní pokutu, nesmí jistota a právo na zaplacení smluvní pokuty v souhrnu přesáhnout trojnásobek měsíčního nájemného.
 
 (2) Při skončení nájmu pronajímatel vrátí jistotu nájemci; započte si přitom, co mu nájemce případně z nájmu dluží. Nájemce má právo na úroky z jistoty od jejího poskytnutí alespoň ve výši zákonné sazby.
 
