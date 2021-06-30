@@ -1374,9 +1374,9 @@ Bylo-li ujednáno plnění ve splátkách a nesplnil-li dlužník některou spl�
 
 ###### § 1932
 
-(1) Má-li dlužník plnit na jistinu, úroky a náklady spojené s uplatněním pohledávky, započte se plnění nejprve na náklady již určené, pak na úroky z prodlení, poté na úroky a nakonec na jistinu, ledaže dlužník projeví při plnění jinou vůli.
+(1) Má-li dlužník plnit na jistinu, úroky a náklady spojené s uplatněním pohledávky, započte se plnění nejprve na náklady již určené, pak na úroky z prodlení, poté na úroky a nakonec na jistinu, ledaže dlužník projeví při plnění jinou vůli a věřitel s tím souhlasí.
 
-(2) Určí-li dlužník, že plní nejprve na jistinu, úročí se náklady i úroky.
+(2) Je-li dlužníkem spotřebitel, který je v prodlení s plněním dluhu, započte se plnění nejprve na náklady již určené, pak na jistinu pohledávky, poté na úroky a nakonec na úroky z prodlení.
 
 ###### § 1933
 
@@ -2022,7 +2022,9 @@ Ustanovení § 2045 a 2046 se použijí i pro jiné příjmy, s nimiž se při v
 
 ###### § 2048
 
-Ujednají-li strany pro případ porušení smluvené povinnosti smluvní pokutu v určité výši nebo způsob, jak se výše smluvní pokuty určí, může věřitel požadovat smluvní pokutu bez zřetele k tomu, zda mu porušením utvrzené povinnosti vznikla škoda. Smluvní pokuta může být ujednána i v jiném plnění než peněžitém.
+(1) Ujednají-li strany pro případ porušení smluvené povinnosti smluvní pokutu v určité výši nebo způsob, jak se výše smluvní pokuty určí, může věřitel požadovat smluvní pokutu bez zřetele k tomu, zda mu porušením utvrzené povinnosti vznikla škoda. Smluvní pokuta může být ujednána i v jiném plnění než peněžitém.
+
+(2) K ujednání, kterým se zavázal k plnění smluvní pokuty nezletilý, který v době ujednání nedovršil patnácti let, se nepřihlíží.
 
 ###### § 2049
 
@@ -3354,7 +3356,7 @@ Podnájem skončí nejpozději s nájmem.
 
 (3) Splňuje-li více členů nájemcovy domácnosti podmínky pro přechod nájmu, přejdou práva a povinnosti z nájmu na všechny společně a nerozdílně.
 
-(4) Každá osoba splňující podmínky pro přechod nájmu může do jednoho měsíce od smrti nájemce písemně oznámit pronajímateli, že v nájmu nehodlá pokračovat; dnem dojití oznámení pronajímateli její nájem zaniká.
+(4) Každá osoba splňující podmínky pro přechod nájmu může do jednoho měsíce od smrti nájemce písemně oznámit pronajímateli, že v nájmu nehodlá pokračovat; tomu, kdo nemůže jednat bez zákonného zástupce, opatrovníka nebo poručníka, skončí tato lhůta uplynutím jednoho měsíce ode dne, kdy zákonného zástupce získal nebo kdy se opatrovník nebo poručník ujal funkce. Dnem dojití oznámení pronajímateli její nájem zaniká.
 
 (5) Zemře-li nájemce družstevního bytu a nejde-li o byt ve společném nájmu manželů, přechází smrtí nájemce jeho členství v družstvu a nájem bytu na toho dědice, kterému připadl členský podíl.
 
@@ -3371,6 +3373,12 @@ Je-li členem nájemcovy domácnosti nájemcův potomek, má přednostní právo
 ###### § 2282
 
 Nepřejdou-li práva a povinnosti z nájmu na člena nájemcovy domácnosti, přejdou na nájemcova dědice. Osoby, které žily s nájemcem ve společné domácnosti až do jeho smrti, jsou s nájemcovým dědicem zavázány společně a nerozdílně z dluhů, které z nájmu vznikly před nájemcovou smrtí.
+
+###### § 2282a
+
+(1) Přejde-li nájem na nezletilého, který ke dni smrti nájemce nenabyl plné svéprávnosti, lze splnění dluhu z nájmu vymoci pouze z majetku podle § 899a odst. 1; to platí i tehdy, je-li jako člen nájemcovy domácnosti zavázán z dluhů, které z nájmu vznikly před jeho smrtí.
+
+(2) Zákonný zástupce, opatrovník nebo poručník, který za nezletilého nájem neukončil, ač mohl rozumně předpokládat, že povinnosti vyplývající z nájmu nebude nezletilý schopen plnit, ručí za dluh z nájmu vzniklý ode dne, kdy se ujal funkce, pokud s nezletilým v bytě po přechodu nájmu žil. Ručitel nemůže vymáhat po dlužníkovi vyrovnání tohoto dluhu.
 
 ###### § 2283
 
@@ -7226,13 +7234,17 @@ Obohatil-li se škůdce na úkor poškozeného protiprávním činem nebo na zá
 
 ###### § 2920
 
-(1) Nezletilý, který nenabyl plné svéprávnosti, nebo ten, kdo je stižen duševní poruchou, nahradí způsobenou škodu, pokud byl způsobilý ovládnout své jednání a posoudit jeho následky; poškozenému náleží náhrada škody i tehdy, nebránil-li se škůdci ze šetrnosti k němu.
+(1) Nezletilý, který dovršil třinácti let a nenabyl plné svéprávnosti, nebo ten, kdo je stižen duševní poruchou, nahradí způsobenou škodu, pokud byl způsobilý ovládnout své jednání a posoudit jeho následky; poškozenému náleží náhrada škody i tehdy, nebránil-li se škůdci ze šetrnosti k němu.
 
-(2) Nebyl-li nezletilý, který nenabyl plné svéprávnosti, nebo ten, kdo je stižen duševní poruchou, způsobilý ovládnout své jednání a posoudit jeho následky, má poškozený právo na náhradu, je-li to spravedlivé se zřetelem k majetkovým poměrům škůdce a poškozeného.
+(2) Nebyl-li nezletilý, který dovršil třinácti let a nenabyl plné svéprávnosti, nebo ten, kdo je stižen duševní poruchou, způsobilý ovládnout své jednání a posoudit jeho následky, má poškozený právo na náhradu, je-li to spravedlivé se zřetelem k majetkovým poměrům škůdce a poškozeného.
+
+(3) Škodu způsobenou nezletilým mladším třinácti let nahradí ten, kdo nad ním zanedbal náležitý dohled. Nedošlo-li ke škodě v důsledku zanedbání náležitého dohledu, nahradí škodu nezletilý, způsobil-li ji činem povahy úmyslného trestného činu nebo je-li to spravedlivé se zřetelem k jeho majetkovým poměrům a majetkovým poměrům poškozeného.
 
 ###### § 2921
 
-Společně a nerozdílně se škůdcem nahradí škodu i ten, kdo nad ním zanedbal náležitý dohled. Není-li škůdce povinen k náhradě, nahradí poškozenému škodu ten, kdo nad škůdcem zanedbal dohled.
+(1) Společně a nerozdílně se škůdcem, je-li jím nezletilý, který dovršil třinácti let, nebo ten, kdo je stižen duševní poruchou, nahradí škodu i ten, kdo nad ním zanedbal náležitý dohled. Není-li škůdce povinen k náhradě, nahradí poškozenému škodu ten, kdo nad škůdcem zanedbal dohled.
+
+(2) Není-li nezletilý škůdce povinen k náhradě a ke škodě nedošlo v důsledku zanedbání náležitého dohledu, nahradí škodu ten, kdo má a vůči dítěti vykonává rodičovskou odpovědnost v plném rozsahu, je-li to spravedlivé se zřetelem k jeho majetkovým poměrům a majetkovým poměrům poškozeného.
 
 ###### § 2922
 

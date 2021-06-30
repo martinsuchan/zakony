@@ -200,7 +200,7 @@ Má se za to, že každý nezletilý, který nenabyl plné svéprávnosti, je zp
 
 (1) Udělil-li zákonný zástupce nezletilému, který nenabyl plné svéprávnosti, ve shodě se zvyklostmi soukromého života souhlas k určitému právnímu jednání nebo k dosažení určitého účelu, je nezletilý schopen v mezích souhlasu sám právně jednat, pokud to není zákonem zvlášť zakázáno; souhlas může být následně omezen i vzat zpět.
 
-(2) Je-li zákonných zástupců více, postačí, projeví-li vůči třetí osobě vůli alespoň jeden z nich. Jedná-li však vůči další osobě více zástupců společně a odporují-li si, nepřihlíží se k projevu žádného z nich.
+(2) Je-li zákonných zástupců více, postačí, projeví-li vůči třetí osobě vůli alespoň jeden z nich; to neplatí, pokud třetí osoba věděla, že si zástupci odporují.
 
 ###### § 33
 
@@ -220,7 +220,9 @@ Nezletilý, který dovršil patnáct let, se může zavázat k výkonu závislé
 
 ###### § 36
 
-Nezletilý, který nenabyl plné svéprávnosti, není nikdy, bez ohledu na obsah ostatních ustanovení, způsobilý jednat samostatně v těch záležitostech, k nimž by i jeho zákonný zástupce potřeboval přivolení soudu.
+(1) Nezletilý, který nenabyl plné svéprávnosti, není nikdy, bez ohledu na obsah ostatních ustanovení, způsobilý jednat samostatně v těch záležitostech, k nimž by i jeho zákonný zástupce potřeboval přivolení soudu.
+
+(2) I když je nezletilý, který nenabyl plné svéprávnosti, způsobilý jednat v určité záležitosti samostatně, lze podmínit, že následky právního jednání nastanou až souhlasem zákonného zástupce nezletilého uděleným v určené lhůtě, jinak ve lhůtě dvou týdnů od vyžádání; to neplatí pro právní jednání osobní povahy a právní jednání podle § 33.
 
 ###### § 37 – Přiznání svéprávnosti
 

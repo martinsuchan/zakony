@@ -1506,21 +1506,33 @@ Nedohodnou-li se rodiče o podstatných věcech při péči o jmění dítěte, 
 
 (1) K právnímu jednání, které se týká existujícího i budoucího jmění dítěte nebo jednotlivé součásti tohoto jmění, potřebují rodiče souhlas soudu, ledaže se jedná o běžné záležitosti, nebo o záležitosti sice výjimečné, ale týkající se zanedbatelné majetkové hodnoty.
 
-(2) Souhlasu soudu je třeba zejména k právnímu jednání, kterým dítě
+(2) Souhlasu soudu je vždy třeba k právnímu jednání, kterým dítě
 
-a) nabývá nemovitou věc nebo její část a kterým s ní nakládá,
+a) nabývá, zcizuje nebo zatěžuje nemovitou věc nebo podíl na ní,
 
-b) zatěžuje majetek jako celek nebo jeho nikoli nepodstatnou část,
+b) zcizuje nebo zatěžuje majetek jako celek, ledaže jeho hodnota nepřevyšuje částku odpovídající dvacetinásobku životního minima jednotlivce podle jiného právního předpisu, nebo nabývá, zcizuje nebo zatěžuje majetek v hodnotě převyšující částku odpovídající stonásobku životního minima jednotlivce podle jiného právního předpisu,
 
-c) nabývá dar, dědictví nebo odkaz nikoli zanedbatelné majetkové hodnoty, nebo takový dar, dědictví nebo odkaz odmítá, nebo takový dar nebo dar představující nikoli nepodstatnou část jeho majetku poskytuje, nebo
+c) uzavírá dohodu dědiců o výši dědických podílů nebo rozdělení pozůstalosti, odmítá dědictví nebo prohlašuje, že nechce odkaz, nebo
 
-d) uzavírá smlouvu zavazující k opětovnému dlouhodobému plnění, smlouvu úvěrovou nebo obdobnou, nebo smlouvu týkající se bydlení, zejména nájmu.
+d) uzavírá smlouvu
 
-(3) K právnímu jednání rodiče, k němuž schází potřebný souhlas soudu, se nepřihlíží.
+1. zavazující k trvajícímu nebo opětovnému plnění nebo smlouvu týkající se jeho bydlení na dobu delší než tři roky nebo na dobu trvající i po nabytí zletilosti dítětem, nebo
+
+2. úvěrovou nebo obdobnou.
+
+(3) Je-li to v zájmu dítěte, může soud zúžit okruh právních jednání, která podléhají souhlasu soudu.
+
+(4) Jednal-li rodič za dítě bez souhlasu soudu, lze právní jednání prohlásit za neplatné, jen působí-li dítěti újmu.
 
 ###### § 899
 
 Co rodiče získají použitím majetku dítěte, nabývá dítě.
+
+###### § 899a
+
+(1) Splnění peněžitého dluhu z právního jednání nezletilého, který nenabyl plné svéprávnosti, lze vymoci pouze z majetku, který nezletilý nabyl před nabytím plné svéprávnosti, a majetku, který nabyl právním jednáním vztahujícím se výlučně k majetku nabytému před nabytím plné svéprávnosti; to neplatí pro peněžitý dluh vzniklý při výdělečné činnosti podle § 33.
+
+(2) Za peněžitý dluh dítěte, který vznikl z právního jednání učiněného před nabytím plné svéprávnosti, ručí rodič, který za dítě jednal nebo mu k právnímu jednání udělil souhlas; tím není dotčen § 876 odst. 3. Ručitel nemůže vymáhat po dlužníkovi vyrovnání tohoto dluhu.
 
 ###### § 900
 
