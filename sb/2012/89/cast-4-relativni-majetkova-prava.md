@@ -506,83 +506,105 @@ Ustanovení tohoto dílu se použijí na smlouvy, které se spotřebitelem uzav�
 
 (2) Směřuje-li jednání stran k uzavření smlouvy a tyto skutečnosti nejsou zřejmé ze souvislostí, sdělí podnikatel spotřebiteli v dostatečném předstihu před uzavřením smlouvy nebo před tím, než spotřebitel učiní závaznou nabídku
 
-a) svoji totožnost, popřípadě telefonní číslo nebo adresu pro doručování elektronické pošty nebo jiný kontaktní údaj,
+a) údaje o své totožnosti, adresu sídla, telefonní číslo a, existuje-li, pak adresu pro doručování elektronické pošty,
 
-b) označení zboží nebo služby a popis jejich hlavních vlastností,
+b) označení zboží nebo služby a popis jejich hlavních vlastností v rozsahu odpovídajícím použitému prostředku komunikace a povaze zboží nebo služby,
 
-c) cenu zboží nebo služby, případně způsob jejího výpočtu včetně všech daní, poplatků a jiných obdobných peněžitých plnění,
+c) celkovou cenu zboží nebo služby včetně všech daní, poplatků a jiných obdobných peněžitých plnění, a pokud povaha zboží nebo služby neumožňuje tuto cenu rozumně určit předem, způsob jejího výpočtu,
 
-d) způsob platby a způsob dodání nebo plnění,
+d) způsob platby, způsob a čas dodání nebo plnění a případně pravidla vyřizování stížností,
 
 e) náklady na dodání, a pokud tyto náklady nelze stanovit předem, údaj, že mohou být dodatečně účtovány,
 
-f) údaje o právech vznikajících z vadného plnění, jakož i o právech ze záruky a další podmínky pro uplatňování těchto práv,
+f) údaj o existenci práv z vadného plnění, případně také o záruce za jakost, poprodejním servisu a jejich podmínkách,
 
-g) údaj o době trvání závazku a podmínky ukončení závazku, má-li být smlouva uzavřena na dobu neurčitou,
+g) údaj o době trvání závazku a podmínky ukončení závazku, má-li být smlouva uzavřena na dobu neurčitou, nebo má-li být závazek automaticky prodlužován,
 
-h) údaje o funkčnosti digitálního obsahu, včetně technických ochranných opatření, a
+h) údaje o funkčnosti digitálního obsahu, služby digitálního obsahu a věci s digitálními vlastnostmi, včetně technických ochranných opatření, a
 
-i) údaje o součinnosti digitálního obsahu s hardwarem a softwarem, které jsou podnikateli známy nebo u nichž lze rozumně očekávat, že by mu mohly být známy.
+i) údaje o možnosti digitálního obsahu, služby digitálního obsahu a věci s digitálními vlastnostmi fungovat společně s technickým a programovým vybavením, které se obvykle s digitálním obsahem, službou digitálního obsahu a věcí s digitálními vlastnostmi téhož druhu používá, aniž je zapotřebí je převést (kompatibilita), nebo s jiným technickým a programovým vybavením, než které se obvykle s digitálním obsahem, službou digitálního obsahu a věcí s digitálními vlastnostmi téhož druhu používá (interoperabilita), které jsou podnikateli známy nebo u nichž lze rozumně očekávat, že by mu mohly být známy.
 
 (3) Ustanovení odstavce 2 se nepoužije na smlouvu
 
 a) uzavíranou za účelem vyřizování záležitostí každodenního života, pokud má dojít k vzájemnému plnění bezprostředně po jejím uzavření,
 
-b) o dodání digitálního obsahu, pokud byl dodán na hmotném nosiči, a
+b) o zájezdu,
 
-c) o finanční službě.
+c) o finanční službě,
+
+d) o přepravě osoby,
+
+e) o dočasném užívání ubytovacího zařízení a jiných rekreačních službách podle § 1852.
 
 ###### § 1812
 
 (1) Lze-li obsah smlouvy vyložit různým způsobem, použije se výklad pro spotřebitele nejpříznivější.
 
-(2) K ujednáním odchylujícím se od ustanovení zákona stanovených k ochraně spotřebitele se nepřihlíží. To platí i v případě, že se spotřebitel vzdá zvláštního práva, které mu zákon poskytuje.
+(2) K ujednáním odchylujícím se v neprospěch spotřebitele od ustanovení zákona stanovených k ochraně spotřebitele se nepřihlíží. To platí i v případě, že se spotřebitel vzdá zvláštního práva, které mu zákon poskytuje.
+
+**Zneužívající ujednání**
 
 ###### § 1813
 
-Má se za to, že zakázaná jsou ujednání, která zakládají v rozporu s požadavkem přiměřenosti významnou nerovnováhu práv nebo povinností stran v neprospěch spotřebitele. To neplatí pro ujednání o předmětu plnění nebo ceně, pokud jsou spotřebiteli poskytnuty jasným a srozumitelným způsobem.
+(1) Zneužívající jsou ujednání, která zakládají v rozporu s požadavkem poctivosti významnou nerovnováhu práv nebo povinností stran v neprospěch spotřebitele. To neplatí pro ujednání o hlavním předmětu závazku ani pro posouzení přiměřenosti vzájemného plnění, pokud jsou spotřebiteli poskytnuty jasným a srozumitelným způsobem.
+
+(2) Zneužívající povaha ujednání se posoudí zejména s ohledem na povahu předmětu závazku, na ostatní smluvní ujednání a na všechny okolnosti při uzavření smlouvy, i s ohledem na ujednání obsažená v jiné smlouvě, na které dané ujednání závisí.
 
 ###### § 1814
 
-Zvláště se zakazují ujednání, která
+(1) Zneužívající jsou vždy ujednání, která
 
 a) vylučují nebo omezují spotřebitelova práva z vadného plnění nebo na náhradu újmy,
 
 b) spotřebitele zavazují plnit, zatímco podnikateli vznikne povinnost plnit splněním podmínky závislé na jeho vůli,
 
-c) umožňují, aby podnikatel nevydal spotřebiteli, co mu spotřebitel vydal, i v případě, že spotřebitel smlouvu neuzavře či od ní odstoupí,
+c) umožňují, aby podnikatel nevydal spotřebiteli, co mu spotřebitel vydal, i v případě, že spotřebitel smlouvu neuzavře nebo nesplní závazek, aniž má spotřebitel právo na přiměřenou náhradu, pokud smlouvu neuzavře nebo závazek nesplní podnikatel,
 
 d) zakládají podnikateli právo odstoupit od smlouvy bez důvodu, zatímco spotřebiteli nikoli,
 
-e) zakládají podnikateli právo vypovědět závazek bez důvodu hodného zvláštního zřetele bez přiměřené výpovědní doby,
+e) umožňují, aby si podnikatel v případě, že ze své vůle ukončí závazek, ponechal peněžitá plnění uhrazená za plnění, které dosud neposkytl,
 
 f) zavazují spotřebitele neodvolatelně k plnění za podmínek, s nimiž neměl možnost seznámit se před uzavřením smlouvy,
 
 g) dovolují podnikateli, aby ze své vůle změnil práva či povinnosti stran,
 
-h) odkládají určení ceny až na dobu plnění,
+h) umožňují podnikateli zvýšit cenu, aniž bude mít spotřebitel při podstatném zvýšení ceny právo od smlouvy odstoupit,
 
-i) umožňují podnikateli cenu zvýšit, aniž bude mít spotřebitel při podstatném zvýšení ceny právo od smlouvy odstoupit,
+i) automaticky prodlužují závazek, je-li konec lhůty pro odmítnutí prodloužení nepřiměřeně vzdálen dni, kdy má k prodloužení dojít,
 
-j) zbavují spotřebitele práva podat žalobu nebo použít jiný procesní prostředek či mu v uplatnění takového práva brání, nebo ukládají spotřebiteli povinnost uplatnit právo výlučně u rozhodčího soudu nebo rozhodce, který není vázán právními předpisy stanovenými na ochranu spotřebitele,
+j) umožňují podnikateli určovat, zda je zboží nebo služba v souladu se smlouvou, nebo mu svěřují výlučné právo vykládat kterékoli smluvní ujednání,
 
-k) přenášejí na spotřebitele povinnost prokázat splnění povinnosti podnikatele, kterou mu ukládají ustanovení o smlouvě o finanční službě, nebo
+k) omezují povinnosti podnikatele, k nimž ho zavázali jeho zástupci, nebo je podmiňují dodržením zvláštní náležitosti,
 
-l) zbavují spotřebitele jeho práva určit, který závazek má být poskytnutým plněním přednostně uhrazen.
+l) ukládají spotřebiteli pro případ porušení povinnosti nepřiměřenou sankci,
+
+m) vylučují nebo omezují právo spotřebitele podat žalobu nebo použít jiný procesní prostředek, omezují důkazní prostředky, které má spotřebitel k dispozici, nebo ukládají spotřebiteli povinnost prokázat skutečnosti, které by podle zákona měl prokázat podnikatel,
+
+n) zbavují spotřebitele jeho práva určit, který závazek má být poskytnutým plněním přednostně uhrazen,
+
+o) zavazují spotřebitele splnit povinnost vůči podnikateli, i když podnikatel povinnost vůči spotřebiteli nesplní, nebo
+
+p) umožňují podnikateli postoupit smlouvu, může-li to vést ke zhoršení postavení spotřebitele.
+
+(2) Má se za to, že zneužívající jsou ujednání, která
+
+a) zakládají podnikateli právo vypovědět závazek bez důvodu hodného zvláštního zřetele bez přiměřené výpovědní doby,
+
+b) odkládají určení ceny až na dobu plnění, nebo
+
+c) vylučují nebo omezují právo spotřebitele vůči podnikateli v případě nesplnění povinnosti ze strany podnikatele, včetně možnosti započtení pohledávky spotřebitele proti pohledávce podnikatele.
 
 ###### § 1815
 
-K nepřiměřenému ujednání se nepřihlíží, ledaže se jej spotřebitel dovolá.
+Ke zneužívajícímu ujednání se nepřihlíží, ledaže se jej spotřebitel dovolá.
 
 ###### § 1816
 
-(1) Hradí-li se cena alespoň zčásti pomocí úvěru nebo zápůjčky poskytnutých podnikatelem a využije-li spotřebitel práva odstoupit od smlouvy, vztahují se účinky odstoupení i na smlouvu o úvěru nebo zápůjčce; to platí i v případě, že úvěr nebo zápůjčku poskytla třetí osoba podle smlouvy uzavřené s podnikatelem. V takovém případě se poskytovateli úvěru nebo zápůjčky, popřípadě i jiné osobě zakazuje uplatnit vůči spotřebiteli jakékoli sankce.
-
-(2) Ustanovení odstavce 1 se použije v případě, že spotřebitelská smlouva byla uzavřena distančním způsobem nebo že se jedná o spotřebitelskou smlouvu o dočasném užívání ubytovacího zařízení a jiných rekreačních službách. V ostatních případech se ustanovení odstavce 1 použije, pokud se od něho strany ve smlouvě o úvěru nebo zápůjčce neodchýlí nebo pokud je nevyloučí.
+Plnil-li podnikatel spotřebiteli něco bez objednávky a ujal-li se spotřebitel držby, hledí se na spotřebitele jako na poctivého držitele. Spotřebitel nemusí na své náklady podnikateli nic vracet, ani ho o tom vyrozumět.
 
 ###### § 1817
 
-Podnikatel nesmí po spotřebiteli požadovat další platbu, než kterou je spotřebitel povinen uhradit na základě hlavního smluvního závazku, pokud spotřebitel nedal k této další platbě výslovný souhlas.
+Podnikatel nesmí po spotřebiteli požadovat další platbu, než kterou je spotřebitel povinen uhradit na základě hlavního smluvního závazku, pokud spotřebitel nedal k této další platbě před uzavřením smlouvy výslovný souhlas. Z předem připraveného nastavení, které by spotřebitel musel odmítnout, nelze výslovný souhlas dovodit.
 
 ###### § 1818
 
@@ -590,65 +612,89 @@ Má-li spotřebitel právo odstoupit od smlouvy podle ustanovení tohoto dílu, 
 
 ###### § 1819
 
-Textová podoba je zachována, jsou-li údaje poskytnuty takovým způsobem, že je lze uchovat a opakovaně zobrazovat.
+Textová podoba je zachována, jsou-li údaje poskytnuty na listině nebo na jiném trvalém nosiči dat, který umožňuje adresátovi uchovat jemu určené údaje tak, aby mohly být využívány po dobu přiměřenou jejich účelu, a který umožňuje jejich nezměněnou reprodukci.
 
-#### Oddíl 2 – Uzavírání smluv distančním způsobem a závazky ze smluv uzavíraných mimo obchodní prostory
+#### Oddíl 2 – Smlouvy uzavírané distančním způsobem a smlouvy uzavírané mimo obchodní prostory
 
 ##### Pododdíl 1 – Obecná ustanovení
 
 ###### § 1820 – Sdělení před uzavřením smlouvy
 
-(1) Směřuje-li jednání stran k uzavření smlouvy a používá-li při něm podnikatel výhradně alespoň jeden komunikační prostředek, který umožňuje uzavřít smlouvu bez současné fyzické přítomnosti stran (dále jen „prostředek komunikace na dálku“) nebo směřuje-li takové jednání k uzavření smlouvy mimo prostor obvyklý pro podnikatelovo podnikání, sdělí podnikatel spotřebiteli v dostatečném předstihu před uzavřením smlouvy nebo před tím, než spotřebitel učiní závaznou nabídku také
+(1) Směřuje-li jednání stran k uzavření smlouvy a používá-li při něm podnikatel výhradně alespoň jeden komunikační prostředek, který umožňuje uzavřít smlouvu bez současné fyzické přítomnosti stran (dále jen „prostředek komunikace na dálku“), nebo směřuje-li takové jednání k uzavření smlouvy mimo prostor obvyklý pro podnikatelovo podnikání, sdělí podnikatel spotřebiteli v dostatečném předstihu před uzavřením smlouvy nebo před tím, než spotřebitel učiní závaznou nabídku,
 
-a) náklady na prostředky komunikace na dálku, pokud se liší od základní sazby,
+a) údaje o hlavních vlastnostech zboží nebo služby v rozsahu odpovídajícím použitému prostředku komunikace na dálku a povaze zboží nebo služby,
 
-b) údaj o případné povinnosti zaplatit zálohu nebo obdobnou platbu, je-li vyžadována,
+b) údaje o své totožnosti,
 
-c) v případě, že se jedná o smlouvu, jejímž předmětem je opakované plnění, nejkratší dobu, po kterou bude smlouva strany zavazovat,
+c) adresu sídla, telefonní číslo a adresu pro doručování elektronické pošty, případně i údaje o jiném prostředku on-line komunikace, který podnikatel též poskytuje za účelem rychlé a účinné komunikace a který spotřebiteli umožňuje uchovat písemnou komunikaci s podnikatelem v textové podobě, včetně data a času jejího uskutečnění; v případě, že podnikatel jedná za jiného podnikatele, také údaje o jeho totožnosti a sídle,
 
-d) v případě smlouvy uzavírané na dobu neurčitou nebo jejímž předmětem je opakované plnění, údaj o ceně nebo způsobu jejího určení za jedno zúčtovací období, kterým je vždy jeden měsíc, pokud je tato cena neměnná,
+d) adresu provozovny, pokud se liší od adresy sídla, a v případě, že podnikatel jedná za jiného podnikatele, také adresu, na niž může spotřebitel zaslat stížnost,
 
-e) v případě smluv uzavíraných na dobu neurčitou nebo jejímž předmětem je opakované plnění, údaje o veškerých daních, poplatcích, jiných obdobných peněžitých plněních a nákladech na dodání zboží nebo služby určených způsobem podle písmena b),
+e) celkovou cenu a náklady na dodání podle § 1811 odst. 2 písm. c) a e); v případě smlouvy uzavírané na dobu neurčitou nebo smlouvy, jejímž předmětem je opakované plnění, sdělí tento údaj také za jedno zúčtovací období, kterým je vždy jeden měsíc, pokud je tato cena neměnná,
 
-f) pokud lze využít práva na odstoupení od smlouvy, podmínky, lhůtu a postupy pro uplatnění tohoto práva, jakož i formulář pro odstoupení od smlouvy, jehož náležitosti stanoví prováděcí právní předpis,
+f) údaj o přizpůsobení ceny osobě spotřebitele na základě automatizovaného rozhodování, byla-li cena takto přizpůsobena,
 
-g) údaj, že v případě odstoupení od smlouvy ponese spotřebitel náklady spojené s navrácením zboží, a jde-li o smlouvu uzavřenou prostřednictvím prostředku komunikace na dálku, náklady za navrácení zboží, jestliže toto zboží nemůže být vráceno pro svou povahu obvyklou poštovní cestou,
+g) náklady na prostředky komunikace na dálku, pokud se liší od základní sazby,
 
-h) údaj o povinnosti uhradit poměrnou část ceny v případě odstoupení od smlouvy, jejímž předmětem je poskytování služeb a jejichž plnění již začalo,
+h) způsob platby, způsob a čas dodání nebo plnění a případně pravidla vyřizování stížností,
 
-i) jde-li o smlouvu podle § 1837 písm. l), údaj, že spotřebitel nemůže odstoupit od smlouvy, popřípadě za jakých podmínek mu právo na odstoupení od smlouvy zanikne, a
+i) podmínky, lhůtu a postup pro uplatnění práva na odstoupení od smlouvy, jakož i vzorový formulář pro odstoupení od smlouvy, pokud lze tohoto práva využít; náležitosti vzorového formuláře stanoví prováděcí právní předpis,
 
-j) údaj o existenci, způsobu a podmínkách mimosoudního vyřizování stížností spotřebitelů včetně údaje, zda se lze obrátit se stížností na orgán dohledu nebo státního dozoru.
+j) údaj, že v případě odstoupení od smlouvy ponese spotřebitel náklady spojené s vrácením zboží, a jde-li o smlouvu uzavřenou prostřednictvím prostředku komunikace na dálku, výši nákladů spojených s vrácením zboží, nemůže-li být pro svou povahu vráceno obvyklou poštovní cestou,
 
-(2) Údaje podle odstavce 1 písm. f), g) a h) může podnikatel spotřebiteli sdělit také prostřednictvím vzorového poučení o možnosti odstoupení od smlouvy, jehož náležitosti stanoví prováděcí právní předpis.
+k) údaj, že při odstoupení od smlouvy po předložení žádosti o započetí plnění již v průběhu lhůty pro odstoupení podle § 1824a odst. 3 nebo podle § 1828 odst. 5 musí spotřebitel podnikateli poskytnout úhradu podle § 1834,
 
-(3) Pokud podnikatel poskytl spotřebiteli vyplněné vzorové poučení o možnosti odstoupení od smlouvy, má se za to, že sdělil spotřebiteli údaje uvedené v odstavci 1 písm. f), g) a h).
+l) údaj, že spotřebitel nemá právo odstoupit od smlouvy, je-li tomu tak, nebo údaj o tom, za jakých podmínek mu právo na odstoupení od smlouvy zanikne,
+
+m) údaj o existenci práv z vadného plnění, případně také o záruce za jakost, poprodejním servisu a jejich podmínkách,
+
+n) údaj o kodexu chování, pokud se jej podnikatel zavázal dodržovat v souvislosti s některou obchodní praktikou nebo odvětvím jeho podnikání a o tom, jak lze obdržet jeho kopii,
+
+o) údaj o době trvání závazku a podmínky ukončení závazku, má-li být smlouva uzavřena na dobu neurčitou nebo má-li být závazek automaticky prodlužován,
+
+p) nejkratší dobu, po kterou budou trvat spotřebitelovy povinnosti ze smlouvy, má-li být smlouvou určena,
+
+q) údaj o povinnosti zaplatit zálohu nebo obdobnou platbu, je-li vyžadována, a o jejích podmínkách,
+
+r) údaje o funkčnosti, kompatibilitě a interoperabilitě podle § 1811 odst. 2 písm. h) a i), a
+
+s) údaj o existenci, způsobu a podmínkách mimosoudního vyřizování sporů spotřebitelů včetně údaje, zda se lze obrátit se stížností na orgán dohledu nebo státního dozoru.
+
+(2) Podnikatel splní povinnost sdělit údaje podle odstavce 1 písm. i) až k) také tehdy, poskytne-li spotřebiteli vyplněné vzorové poučení o možnosti odstoupení od smlouvy, jehož náležitosti stanoví prováděcí právní předpis.
+
+(3) Má-li být smlouva uzavřena ve veřejné dražbě podle jiného zákona, které může být spotřebitel fyzicky přítomen, mohou být údaje o podnikateli podle odstavce 1 písm. b) až d) nahrazeny údaji o dražebníkovi.
 
 ###### § 1821
 
-Pokud podnikatel spotřebiteli nesdělil údaje o dalších daních, poplatcích a jiných obdobných peněžitých plněních, které spotřebitel ponese podle § 1811 odst. 2 písm. c) nebo o nákladech podle § 1811 odst. 2 písm. e) nebo podle § 1820 odst. 1 písm. g), není spotřebitel povinen tyto daně, poplatky, jiná obdobná peněžitá plnění nebo náklady podnikateli hradit.
+Pokud podnikatel spotřebiteli nesdělil údaje o dalších daních, poplatcích a jiných obdobných peněžitých plněních nebo nákladech, které spotřebitel ponese podle § 1820 odst. 1 písm. e) nebo j), není spotřebitel povinen tyto daně, poplatky, jiná obdobná peněžitá plnění nebo náklady podnikateli hradit.
 
 ###### § 1822 – Obsah smlouvy
 
-(1) Smlouva musí obsahovat i údaje sdělené spotřebiteli před jejím uzavřením. Tyto údaje lze změnit, pokud si to strany výslovně ujednají. Uzavřená smlouva musí být v souladu s údaji, které byly spotřebiteli sděleny před uzavřením smlouvy. Tyto údaje lze změnit, pokud si to strany výslovně ujednají, jinak platí jako obsah smlouvy údaj pro spotřebitele příznivější.
+Údaje o obsahu závazku, které podnikatel sdělil spotřebiteli před uzavřením smlouvy, se stávají obsahem smlouvy, ledaže si strany výslovně ujednaly určitou náležitost jinak.
 
-(2) Podnikatel vydá spotřebiteli bezprostředně po uzavření smlouvy alespoň jedno její vyhotovení.
-
-###### § 1823 – Závazky ze smluv o poskytování služeb
-
-Je-li předmětem smlouvy poskytování služeb, začne podnikatel s plněním své povinnosti ve lhůtě pro odstoupení od smlouvy pouze na základě výslovné žádosti spotřebitele učiněné v textové podobě.
-
-**Zvláštní ustanovení o závazcích ze smluv uzavíraných distančním způsobem**
+**Smlouvy uzavírané distančním způsobem**
 
 ###### § 1824
 
-(1) Sjednává-li se smlouva prostřednictvím prostředku komunikace na dálku, sdělí podnikatel spotřebiteli údaje uvedené v § 1811 odst. 2 a § 1820 odst. 1.
+(1) Sjednává-li se smlouva prostřednictvím prostředku komunikace na dálku, sdělí podnikatel spotřebiteli údaje podle § 1820 odst. 1 nebo mu je zpřístupní vhodným způsobem vzhledem k použitému prostředku komunikace na dálku. Údaje poskytované v textové podobě musí být čitelné.
 
-(2) Pokud prostředek komunikace na dálku neumožňuje poskytnout spotřebiteli všechny údaje, obdrží spotřebitel alespoň údaje podle § 1811 odst. 2 písm. a), b), c) a g) a údaje podle § 1820 odst. 1 písm. b), c) a h). Ostatní údaje sdělí podnikatel spotřebiteli v textové podobě nejpozději do doby plnění.
+(2) Pokud prostředek komunikace na dálku neumožňuje poskytnout spotřebiteli všechny údaje, obdrží spotřebitel před uzavřením smlouvy alespoň údaje podle § 1820 odst. 1 písm. a), b), e), i) a o) s výjimkou vzorového formuláře pro odstoupení. Ostatní údaje, včetně vzorového formuláře pro odstoupení sdělí podnikatel spotřebiteli vhodným způsobem podle odstavce 1.
 
-###### § 1825
+###### § 1824a
 
-Sjednává-li se smlouva prostřednictvím telefonu, sdělí podnikatel spotřebiteli na začátku hovoru základní údaje o sobě a účel hovoru.
+(1) Podnikatel vydá spotřebiteli potvrzení o uzavřené smlouvě v textové podobě v přiměřené době po jejím uzavření, nejpozději však v okamžiku dodání zboží nebo před tím, než začne poskytovat službu. Potvrzení musí obsahovat údaje podle § 1820 odst. 1, pokud je podnikatel spotřebiteli neposkytl v textové podobě již před uzavřením smlouvy.
+
+(2) Je-li předmětem závazku poskytnutí digitálního obsahu, který není dodán na hmotném nosiči, obsahuje potvrzení také údaj, že spotřebitel výslovně souhlasí se započetím plnění před uplynutím lhůty pro odstoupení od smlouvy a že bere na vědomí, že udělením souhlasu zaniká jeho právo odstoupit od smlouvy podle § 1837 písm. l).
+
+(3) Je-li předmětem závazku poskytování služby nebo dodávky vody, plynu nebo elektřiny, které nejsou prodávány v omezeném objemu nebo v určitém množství, nebo tepla z dálkového vytápění za úplatu, začne podnikatel s plněním ve lhůtě pro odstoupení od smlouvy pouze na výslovnou žádost spotřebitele; na to ho podnikatel upozorní a poučí ho, že poskytnutím plnění zaniká jeho právo odstoupit od smlouvy podle § 1837 písm. a).
+
+###### § 1825 – Zvláštní ustanovení o uzavírání smluv po telefonu
+
+(1) Kontaktuje-li podnikatel spotřebitele ústně prostřednictvím telefonu nebo obdobného zařízení, sdělí podnikatel spotřebiteli na začátku každého hovoru obchodní účel hovoru a údaje o své totožnosti, a pokud telefonuje v zastoupení jiné osoby, rovněž údaje o její totožnosti.
+
+(2) Nabídku učiněnou během hovoru podle odstavce 1 podnikatel potvrdí spotřebiteli bez zbytečného odkladu v textové podobě. Spotřebitel je nabídkou vázán až poté, co projeví svůj souhlas elektronicky nebo podpisem potvrzení nabídky na listině.
+
+**Zvláštní ustanovení o uzavírání smluv elektronickými prostředky**
 
 ###### § 1826
 
@@ -658,15 +704,19 @@ a) zda uzavřená smlouva bude u něho uložena a zda k ní umožní spotřebite
 
 b) o jazycích, ve kterých lze smlouvu uzavřít,
 
-c) o jednotlivých technických krocích vedoucích k uzavření smlouvy,
+c) o jednotlivých technických krocích vedoucích k uzavření smlouvy a
 
-d) o možnostech zjištění a opravování chyb vzniklých při zadávání dat před podáním objednávky a
+d) o možnostech zjištění a opravování chyb vzniklých při zadávání dat před podáním objednávky.
 
-e) o kodexech chování, které jsou pro podnikatele závazné nebo které dobrovolně dodržuje a o jejich přístupnosti s využitím elektronických prostředků.
+(2) Před podáním objednávky musí být při použití elektronických prostředků spotřebiteli umožněno zkontrolovat a měnit vstupní údaje, které do objednávky vložil.
 
-(2) Ustanovení odstavce 1 se nepoužije, pokud se smlouva uzavírá jen s využitím elektronické pošty nebo obdobným způsobem umožňujícím samostatné spojení a uložení dat.
+(3) Odstavce 1 a 2 se nepoužijí, pokud se smlouva uzavírá výlučně výměnou elektronické pošty nebo obdobnou individuální komunikací.
 
-(3) Před podáním objednávky musí být při použití elektronických prostředků spotřebiteli umožněno zkontrolovat a měnit vstupní údaje, které do objednávky vložil.
+###### § 1826a
+
+(1) Uzavírá-li se za použití elektronických prostředků úplatná smlouva, podnikatel upozorní spotřebitele bezprostředně před tím, než učiní objednávku, jasným a výrazným způsobem na údaje podle § 1820 odst. 1 písm. a), e), o) a p).
+
+(2) Podnikatel zajistí, aby spotřebitel vzal při objednávce výslovně na vědomí, že se zavazuje k zaplacení. Je-li objednávka činěna použitím tlačítka nebo obdobného ovládacího prvku, musejí být označeny snadno čitelným nápisem „Objednávka zavazující k platbě“ nebo jinou odpovídající jednoznačnou formulací. Nesplní-li podnikatel tuto povinnost, je smlouva neplatná, ledaže se jí spotřebitel dovolá.
 
 ###### § 1827
 
@@ -674,39 +724,59 @@ e) o kodexech chování, které jsou pro podnikatele závazné nebo které dobro
 
 (2) Uzavírá-li se smlouva za použití elektronických prostředků, poskytne podnikatel spotřebiteli v textové podobě kromě znění smlouvy i znění všeobecných obchodních podmínek.
 
-###### § 1828 – Zvláštní ustanovení o závazcích ze smluv uzavíraných mimo obchodní prostory
+###### § 1828 – Smlouvy uzavírané mimo obchodní prostory
 
-(1) Sjednává-li se smlouva mimo prostor obvyklý pro podnikatelovo podnikání, sdělí podnikatel spotřebiteli písemně údaje uvedené v § 1811 odst. 2 a § 1820 odst. 1; v jiné textové podobě jen tehdy, pokud s tím spotřebitel souhlasil.
+(1) Sjednává-li se smlouva mimo prostor obvyklý pro podnikatelovo podnikání za současné fyzické přítomnosti podnikatele a spotřebitele, poskytne podnikatel spotřebiteli čitelně údaje podle § 1820 odst. 1 na listině; v jiné textové podobě jen tehdy, pokud s tím spotřebitel souhlasí.
 
-(2) Za smlouvu uzavřenou mimo prostor obvyklý pro podnikatelovo podnikání se považuje také smlouva uzavřená
+(2) Za smlouvu uzavřenou mimo obchodní prostory podnikatele se považuje také smlouva uzavřená
 
-a) v prostoru obvyklém pro podnikatelovo podnikání, pokud k jejímu uzavření došlo bezprostředně poté, co podnikatel oslovil spotřebitele mimo tyto prostory, a
+a) v prostoru obvyklém pro podnikatelovo podnikání nebo s použitím prostředku komunikace na dálku, pokud k jejímu uzavření došlo bezprostředně poté, co podnikatel oslovil spotřebitele mimo obchodní prostory,
 
-b) během zájezdu organizovaného podnikatelem za účelem propagace a prodeje zboží či poskytování služeb.
+b) během výletu organizovaného podnikatelem za účelem nebo s účinkem propagace a prodeje zboží či poskytování služeb, nebo
+
+c) na základě nabídky učiněné spotřebitelem mimo obchodní prostory podnikatele za současné fyzické přítomnosti podnikatele a spotřebitele.
+
+(3) Podnikatel vydá spotřebiteli vyhotovení smlouvy nebo potvrzení o uzavřené smlouvě na listině; v jiné textové podobě jen tehdy, pokud s tím spotřebitel souhlasí.
+
+(4) Je-li předmětem závazku poskytnutí digitálního obsahu, který není dodán na hmotném nosiči, podnikatel vydá spotřebiteli též potvrzení, že spotřebitel výslovně souhlasí se započetím plnění před uplynutím lhůty pro odstoupení od smlouvy a že bere na vědomí, že udělením souhlasu zaniká jeho právo odstoupit od smlouvy podle § 1837 písm. l).
+
+(5) Je-li předmětem závazku poskytování služby nebo dodávky vody, plynu nebo elektřiny, které nejsou prodávány v omezeném objemu nebo v určitém množství, nebo tepla z dálkového vytápění za úplatu, začne podnikatel s plněním ve lhůtě pro odstoupení od smlouvy pouze na výslovnou žádost spotřebitele v textové podobě; na to ho podnikatel upozorní a poučí ho, že poskytnutím plnění zaniká jeho právo odstoupit od smlouvy podle § 1837 písm. a).
 
 **Odstoupení od smlouvy**
 
 ###### § 1829
 
-(1) Spotřebitel má právo odstoupit od smlouvy ve lhůtě čtrnácti dnů. Lhůta podle věty první běží ode dne uzavření smlouvy a jde-li o
+(1) Spotřebitel může odstoupit od smlouvy uzavřené distančním způsobem nebo od smlouvy uzavřené mimo obchodní prostory ve lhůtě čtrnácti dnů. Není-li dále stanoveno jinak, končí lhůta uplynutím čtrnácti dnů ode dne uzavření smlouvy.
 
-a) kupní smlouvu, ode dne převzetí zboží,
+(2) Je-li předmětem závazku koupě zboží, končí lhůta uplynutím čtrnácti dnů ode dne, kdy spotřebitel nebo jím určená třetí osoba odlišná od dopravce převezeme zboží, nebo
 
-b) smlouvu, jejímž předmětem je několik druhů zboží nebo dodání několika částí, ode dne převzetí poslední dodávky zboží, nebo
+a) poslední kus zboží, objedná-li spotřebitel v rámci jedné objednávky více kusů zboží, které jsou dodávány samostatně,
 
-c) smlouvu, jejímž předmětem je pravidelná opakovaná dodávka zboží, ode dne převzetí první dodávky zboží.
+b) poslední položku nebo část dodávky zboží sestávajícího z několika položek nebo částí, nebo
 
-(2) Nebyl-li spotřebitel poučen o právu odstoupit od smlouvy v souladu s § 1820 odst. 1 písm. f), může spotřebitel od smlouvy odstoupit do jednoho roku a čtrnácti dnů ode dne počátku běhu lhůty pro odstoupení podle odstavce 1. Jestliže však byl spotřebitel poučen o právu odstoupit od smlouvy v této lhůtě, běží čtrnáctidenní lhůta pro odstoupení ode dne, kdy spotřebitel poučení obdržel.
+c) první dodávku zboží, je-li ve smlouvě ujednána pravidelná dodávka zboží po ujednanou dobu.
+
+(3) Je-li předmětem závazku dodávka vody, plynu nebo elektřiny, které nejsou prodávány v omezeném objemu nebo v určitém množství, tepla z dálkového vytápění nebo poskytnutí digitálního obsahu, který není dodán na hmotném nosiči, končí lhůta uplynutím čtrnácti dnů ode dne uzavření smlouvy.
+
+(4) Nebyl-li spotřebitel poučen o právu odstoupit od smlouvy podle § 1820 odst. 1 písm. i), může od smlouvy odstoupit do jednoho roku ode dne uplynutí lhůty podle odstavce 1, 2 nebo 3. V případě, že podnikatel poučil spotřebitele o právu odstoupit od smlouvy do jednoho roku ode dne uvedeného v odstavci 1, 2 nebo 3, skončí lhůta pro odstoupení uplynutím čtrnácti dnů ode dne, kdy spotřebitel obdržel poučení.
+
+###### § 1829a
+
+Pro odstoupení od smlouvy uzavřené mimo obchodní prostory během výletu organizovaného podnikatelem za účelem nebo s účinkem propagace a prodeje zboží nebo poskytování služeb, nebo při nevyžádané návštěvě podnikatele ve spotřebitelově domácnosti platí namísto lhůty čtrnácti dnů podle § 1829 lhůta třiceti dnů.
 
 ###### § 1830
 
-Pokud podnikatel umožňuje spotřebiteli odstoupit prostřednictvím vyplnění a odeslání vzorového formuláře pro odstoupení od smlouvy na internetových stránkách, potvrdí spotřebiteli bez zbytečného odkladu v textové podobě jeho přijetí.
+(1) Spotřebitel může odstoupit od smlouvy jakýmkoli jednoznačným prohlášením učiněným vůči podnikateli.
+
+(2) Pokud podnikatel umožňuje spotřebiteli odstoupit prostřednictvím vyplnění a odeslání vzorového formuláře pro odstoupení od smlouvy na internetových stránkách, potvrdí spotřebiteli bez zbytečného odkladu v textové podobě jeho přijetí.
 
 ###### § 1831
 
-(1) Odstoupí-li spotřebitel od smlouvy, zašle nebo předá podnikateli bez zbytečného odkladu, nejpozději do čtrnácti dnů od odstoupení od smlouvy, zboží, které od něho obdržel. Byla-li spotřebiteli již poskytnuta služba, není z toho podnikateli ničeho povinen s výjimkou ustanovení § 1834.
+(1) Odstoupí-li spotřebitel od smlouvy, zašle nebo předá podnikateli bez zbytečného odkladu, nejpozději do čtrnácti dnů od odstoupení od smlouvy, zboží, které od něho obdržel, ledaže mu podnikatel nabídl, že si zboží sám vyzvedne. Lhůta je zachována, pokud spotřebitel odešle zboží před jejím uplynutím.
 
-(2) Podnikatel může po spotřebiteli požadovat pouze úhradu nákladů stanovených tímto zákonem.
+(2) Podnikatel může po spotřebiteli požadovat pouze úhradu podle § 1832 odst. 2, § 1833 nebo 1834.
+
+(3) Je-li předmětem smlouvy poskytnutí digitálního obsahu nebo služby digitálního obsahu, použije se ustanovení § 2389o obdobně.
 
 ###### § 1832
 
@@ -714,17 +784,19 @@ Pokud podnikatel umožňuje spotřebiteli odstoupit prostřednictvím vyplnění
 
 (2) Jestliže spotřebitel zvolil jiný, než nejlevnější způsob dodání zboží, který podnikatel nabízí, vrátí podnikatel spotřebiteli náklady na dodání zboží ve výši odpovídající nejlevnějšímu nabízenému způsobu dodání zboží.
 
-(3) Podnikatel uhradí spotřebiteli náklady spojené s vrácením zboží, jestliže neupozornil spotřebitele o povinnosti nést tyto náklady v souladu s ustanovením § 1820 odst. 1 písm. g).
+(3) Podnikatel uhradí spotřebiteli náklady spojené s vrácením zboží, jestliže neupozornil spotřebitele na povinnost nést tyto náklady v souladu s ustanovením § 1820 odst. 1 písm. j).
 
-(4) Odstoupí-li spotřebitel od kupní smlouvy, podnikatel není povinen vrátit přijaté peněžní prostředky spotřebiteli dříve, než mu spotřebitel zboží předá nebo prokáže, že zboží podnikateli odeslal.
+(4) Odstoupí-li spotřebitel od kupní smlouvy, podnikatel není povinen vrátit přijaté peněžní prostředky spotřebiteli dříve, než obdrží zboží, nebo než mu spotřebitel prokáže, že zboží odeslal zpět, podle toho, co nastane dříve.
+
+(5) Je-li předmětem smlouvy poskytnutí digitálního obsahu nebo služby digitálního obsahu, použije se ustanovení § 2389n obdobně.
 
 ###### § 1833
 
-Spotřebitel odpovídá podnikateli pouze za snížení hodnoty zboží, které vzniklo v důsledku nakládání s tímto zbožím jinak, než je nutné s ním nakládat s ohledem na jeho povahu a vlastnosti. To neplatí, pokud podnikatel nesdělil spotřebiteli informace podle ustanovení § 1820 odst. 1 písm. f).
+Spotřebitel odpovídá podnikateli pouze za snížení hodnoty zboží, které vzniklo v důsledku nakládání s tímto zbožím jinak, než je nutné k tomu, aby se seznámil s povahou, vlastnostmi a funkčností zboží. To neplatí, pokud podnikatel nesdělil spotřebiteli údaje podle § 1820 odst. 1 písm. i).
 
 ###### § 1834
 
-Odstoupí-li spotřebitel od smlouvy, jejímž předmětem je poskytování služeb a podnikatel s plněním na základě výslovné žádosti spotřebitele začal před uplynutím lhůty pro odstoupení od smlouvy, uhradí podnikateli poměrnou část sjednané ceny za plnění poskytnuté do okamžiku odstoupení od smlouvy. Je-li sjednaná cena nepřiměřeně vysoká, uhradí spotřebitel podnikateli poměrnou část ceny odpovídající tržní hodnotě poskytovaného plnění.
+Odstoupí-li spotřebitel od smlouvy, jejímž předmětem je poskytování služeb nebo dodávka vody, plynu nebo elektřiny, které nejsou prodávány v omezeném objemu nebo v určitém množství nebo tepla z dálkového vytápění, a podnikatel s plněním na základě výslovné žádosti spotřebitele začal před uplynutím lhůty pro odstoupení od smlouvy, uhradí podnikateli poměrnou část sjednané ceny za plnění poskytnuté do okamžiku odstoupení od smlouvy. Je-li sjednaná cena nepřiměřeně vysoká, uhradí spotřebitel podnikateli obvyklou cenu toho, co bylo poskytnuto.
 
 ###### § 1835
 
@@ -734,43 +806,49 @@ Podnikatel převezme zboží od spotřebitele v jeho domácnosti na své náklad
 
 Odstoupí-li spotřebitel od smlouvy, nenese žádné náklady, jestliže jde o smlouvu
 
-a) jejímž předmětem je poskytování služeb a podnikatel neposkytl spotřebiteli údaje podle § 1820 odst. 1 písm. d) a f), nebo pokud podnikatel začal s plněním před uplynutím lhůty pro odstoupení od smlouvy, ačkoliv spotřebitel o to výslovně nežádal, nebo
+a) jejímž předmětem je poskytování služeb nebo dodávky vody, plynu nebo elektřiny, které nejsou prodávány v omezeném objemu nebo v určitém množství nebo tepla z dálkového vytápění, a podnikatel neposkytl spotřebiteli údaje podle § 1820 odst. 1 písm. i) a k), nebo pokud podnikatel začal s plněním před uplynutím lhůty pro odstoupení od smlouvy, ačkoliv spotřebitel o to výslovně nežádal podle § 1824a odst. 3 nebo § 1828 odst. 5, nebo
 
-b) o dodání digitálního obsahu, pokud nebyl dodán na hmotném nosiči a podnikatel jej dodal před uplynutím lhůty pro odstoupení od smlouvy, ačkoliv spotřebitel o to výslovně nežádal, nebo nevzal výslovně na vědomí, že mu právo na odstoupení od smlouvy zanikne, nebo podnikatel nepředal spotřebiteli vyhotovení smlouvy.
+b) o dodání digitálního obsahu, pokud nebyl dodán na hmotném nosiči a podnikatel jej dodal před uplynutím lhůty pro odstoupení od smlouvy, ačkoliv spotřebitel o to výslovně nežádal, nebo nevzal výslovně na vědomí, že mu právo na odstoupení od smlouvy zanikne, nebo podnikatel neposkytl spotřebiteli potvrzení podle § 1824a odst. 1 a 2 nebo § 1828 odst. 3 a 4.
+
+###### § 1836a
+
+(1) Odstoupil-li spotřebitel od smlouvy, zanikají závazky ze všech vedlejších smluv k témuž okamžiku jako závazek ze smlouvy hlavní bez nákladů pro spotřebitele s výjimkou úhrad podle § 1832 odst. 2, § 1833 a 1834.
+
+(2) Vedlejší smlouvou podle odstavce 1 je smlouva, jejímž předmětem je plnění související s plněním poskytovaným na základě smlouvy hlavní, a toto plnění je poskytováno podnikatelem nebo třetí osobou na základě ujednání mezi nimi.
 
 ###### § 1837
 
 Spotřebitel nemůže odstoupit od smlouvy
 
-a) o poskytování služeb, jestliže byly splněny s jeho předchozím výslovným souhlasem před uplynutím lhůty pro odstoupení od smlouvy a podnikatel před uzavřením smlouvy sdělil spotřebiteli, že v takovém případě nemá právo na odstoupení od smlouvy,
+a) o poskytování služeb, jestliže byly v plném rozsahu poskytnuty; v případě plnění za úplatu, pouze pokud započalo s předchozím výslovným souhlasem spotřebitele před uplynutím lhůty pro odstoupení od smlouvy a podnikatel před uzavřením smlouvy poučil spotřebitele, že poskytnutím plnění zaniká právo odstoupit od smlouvy,
 
 b) o dodávce zboží nebo služby, jejichž cena závisí na výchylkách finančního trhu nezávisle na vůli podnikatele a k němuž může dojít během lhůty pro odstoupení od smlouvy,
 
-c) o dodání alkoholických nápojů, jež mohou být dodány až po uplynutí třiceti dnů a jejichž cena závisí na výchylkách finančního trhu nezávislých na vůli podnikatele,
+c) o dodání alkoholických nápojů, jejichž cena byla ujednána v době uzavření smlouvy s tím, že dodání je možné uskutečnit až po uplynutí třiceti dnů a jejichž skutečná hodnota závisí na výchylkách trhu nezávislých na vůli podnikatele,
 
-d) o dodávce zboží, které bylo upraveno podle přání spotřebitele nebo pro jeho osobu,
+d) o dodávce zboží vyrobeného podle požadavků spotřebitele nebo přizpůsobeného jeho osobním potřebám,
 
-e) o dodávce zboží, které podléhá rychlé zkáze, jakož i zboží, které bylo po dodání nenávratně smíseno s jiným zbožím,
+e) o dodávce zboží, které podléhá rychlé zkáze, nebo zboží s krátkou dobou spotřeby, jakož i zboží, které bylo po dodání vzhledem ke své povaze nenávratně smíseno s jiným zbožím,
 
-f) o opravě nebo údržbě provedené v místě určeném spotřebitelem na jeho žádost; to však neplatí v případě následného provedení jiných než vyžádaných oprav či dodání jiných než vyžádaných náhradních dílů,
+f) o neodkladné opravě nebo údržbě, která má být provedena v místě určeném spotřebitelem na jeho výslovnou žádost; to však neplatí pro provedení jiných než vyžádaných oprav či dodání jiného zboží než náhradních dílů nutných k provedení opravy nebo údržby,
 
-g) o dodávce zboží v uzavřeném obalu, které spotřebitel z obalu vyňal a z hygienických důvodů jej není možné vrátit,
+g) o dodávce zboží v zapečetěném obalu, které z důvodu ochrany zdraví nebo z hygienických důvodů není vhodné vrátit poté, co jej spotřebitel porušil,
 
-h) o dodávce zvukové nebo obrazové nahrávky nebo počítačového programu, pokud porušil jejich původní obal,
+h) o dodávce zvukové nebo obrazové nahrávky nebo počítačového programu v zapečetěném obalu, pokud jej spotřebitel porušil,
 
-i) o dodávce novin, periodik nebo časopisů,
+i) o dodávce novin, periodik nebo časopisů s výjimkou smluv o předplatném na jejich dodávání,
 
-j) o ubytování, dopravě, stravování nebo využití volného času, pokud podnikatel tato plnění poskytuje v určeném termínu,
+j) o ubytování, přepravě zboží, nájmu dopravního prostředku, stravování nebo využití volného času, pokud má být podle smlouvy plněno k určitému datu nebo v určitém období,
 
-k) uzavírané na základě veřejné dražby podle zákona upravujícího veřejné dražby, nebo
+k) uzavírané na základě veřejné dražby podle jiného zákona, které může být spotřebitel fyzicky přítomen, nebo
 
-l) o dodání digitálního obsahu, pokud nebyl dodán na hmotném nosiči a byl dodán s předchozím výslovným souhlasem spotřebitele před uplynutím lhůty pro odstoupení od smlouvy a podnikatel před uzavřením smlouvy sdělil spotřebiteli, že v takovém případě nemá právo na odstoupení od smlouvy.
-
-###### § 1838 – Neobjednané plnění
-
-Dodal-li podnikatel spotřebiteli něco bez objednávky a ujal-li se spotřebitel držby, hledí se na spotřebitele jako na poctivého držitele. Spotřebitel nemusí na své náklady podnikateli nic vracet, ani ho o tom vyrozumět.
+l) o dodání digitálního obsahu, který není dodán na hmotném nosiči, poté, co bylo započato s plněním; v případě plnění za úplatu, pokud započalo s předchozím výslovným souhlasem spotřebitele před uplynutím lhůty pro odstoupení od smlouvy, spotřebitel byl poučen, že tím právo odstoupit od smlouvy zaniká, a podnikatel mu poskytl potvrzení podle § 1824a odst. 1 a 2 nebo § 1828 odst. 3 a 4.
 
 **Společná ustanovení**
+
+###### § 1838
+
+Na poskytování digitálního obsahu, který je dodán na hmotném nosiči, se použijí ustanovení tohoto pododdílu o zboží.
 
 ###### § 1839
 
@@ -778,7 +856,7 @@ V případě pochybností musí podnikatel prokázat, že sdělil spotřebiteli 
 
 ###### § 1840
 
-(1) Ustanovení tohoto pododdílu se nepoužijí na smlouvu
+Ustanovení tohoto pododdílu se nepoužijí na smlouvu
 
 a) jejímž předmětem je poskytování sociálních služeb, sociálního bydlení, péče o děti a podpora osob, které se trvale nebo dočasně nacházejí v nouzové situaci,
 
@@ -786,27 +864,31 @@ b) jejímž předmětem je poskytování zdravotní péče,
 
 c) jejímž předmětem je sázka, hra nebo los,
 
-d) jejímž předmětem je vznik, převod či zánik práva k nemovité věci a nájem bytu,
+d) jejímž předmětem je vznik, převod či zánik práva k nemovité věci a nájem bytu a domu,
 
 e) jejímž předmětem je výstavba nové budovy a podstatná přestavba budovy,
 
 f) o finanční službě,
 
-g) o dodávce potravin, nápojů nebo jiného zboží běžné spotřeby dodávaného do spotřebitelovy domácnosti nebo do jiného místa, které spotřebitel určil,
+g) o dodávce potravin, nápojů nebo jiného zboží běžné spotřeby, které podnikatel fyzicky dodává do spotřebitelovy domácnosti, do místa jeho bydliště nebo na jeho pracoviště formou častých a pravidelných dodávek,
 
-h) o přepravě osoby,
+h) o přepravě osoby s výjimkou § 1817 a 1826a,
 
-i) uzavřenou při použití prodejních automatů nebo automatizovaných obchodních prostor, nebo
+i) uzavřenou při použití prodejních automatů nebo automatizovaných obchodních prostor,
 
-j) uzavřenou s poskytovatelem veřejně dostupné služby elektronických komunikací prostřednictvím telefonního automatu za účelem jeho používání nebo uzavřenou za účelem jediného spojení spotřebitele telefonem, faxem nebo internetem.
+j) uzavřenou s poskytovatelem veřejně dostupné služby elektronických komunikací prostřednictvím telefonního automatu za účelem jeho používání nebo uzavřenou za účelem jediného spojení spotřebitele telefonem, faxem nebo internetem,
 
-(2) Ustanovení tohoto pododdílu se nepoužijí ani na smlouvu o zájezdu. Má-li však být tato smlouva uzavřena s použitím elektronických prostředků, použijí se ustanovení § 1824 a 1827.
+k) o dočasném užívání ubytovacího zařízení a jiných rekreačních službách podle § 1852,
+
+l) o zájezdu s výjimkou § 1825 a 1826a, nebo
+
+m) o koupi zboží na základě výkonu rozhodnutí nebo jiného soudního opatření.
 
 ##### Pododdíl 2 – Finanční služby
 
 ###### § 1841
 
-Smlouvou o finanční službě se pro účely úpravy spotřebitelských smluv v tomto zákoně rozumí každá spotřebitelská smlouva týkající se bankovní, úvěrové, platební nebo pojistné služby, smlouva týkající se penzijního připojištění, směny měn, vydávání elektronických peněz a smlouva týkající se poskytování investiční služby nebo obchodu na trhu s investičními nástroji.
+Smlouvou o finanční službě se rozumí každá spotřebitelská smlouva týkající se bankovní, úvěrové, platební nebo pojistné služby, smlouva týkající se penzijního připojištění, směny měn, vydávání elektronických peněz a smlouva týkající se poskytování investiční služby nebo obchodu na trhu s investičními nástroji.
 
 ###### § 1842
 
@@ -818,7 +900,7 @@ Smlouvou o finanční službě se pro účely úpravy spotřebitelských smluv v
 
 (1) Podnikatel v dostatečném předstihu před uzavřením smlouvy nebo před tím, než spotřebitel učiní závaznou nabídku, sdělí spotřebiteli v textové podobě alespoň
 
-a) údaje uvedené v § 1811 odst. 2 písm. a), b), d) a § 1820 odst. 1 písm. a) a c),
+a) údaje uvedené v § 1811 odst. 2 písm. a), b), d) a § 1820 odst. 1 písm. g) a p),
 
 b) hlavní předmět svého podnikání,
 
@@ -865,6 +947,10 @@ o) dobu, po kterou zůstávají poskytnuté údaje včetně údaje o ceně v pla
 (2) Jestliže s tím v případě podle odstavce 1 spotřebitel vysloví souhlas, je možné mu místo údajů uvedených v § 1843 odst. 1 sdělit pouze totožnost osoby, která je v kontaktu se spotřebitelem, a její vztah k podnikateli, hlavní vlastnosti finanční služby a údaje uvedené v § 1843 odst. 1 písm. d), e) a g).
 
 (3) Podnikatel dále v případě podle odstavce 1 informuje spotřebitele o tom, že další údaje jsou k dispozici na vyžádání, a o povaze těchto údajů. Povinnost podnikatele poskytnout údaje následně za podmínek a v rozsahu stanoveném v § 1845 není tímto ustanovením dotčena.
+
+###### § 1844b – Nevyžádaná obchodní sdělení
+
+Kontaktuje-li podnikatel spotřebitele, může při komunikaci se spotřebitelem použít automatický telekomunikační systém nebo faxový přístroj jen s předchozím souhlasem spotřebitele; jiný prostředek komunikace na dálku umožňující individuální obchodní sdělení může použít jen v případě, že spotřebitel jeho použití neodmítl. Tímto postupem spotřebiteli nesmí vzniknout náklady.
 
 ###### § 1845
 
@@ -988,7 +1074,9 @@ Odstoupí-li spotřebitel od smlouvy, nemusí podnikateli nic vracet na své ná
 
 ###### § 1865
 
-Odstoupí-li spotřebitel od smlouvy uvedené v § 1852 odst. 1 písm. a), vztahují se účinky odstoupení od této smlouvy i na smlouvu, kterou spotřebitel nabyl účastenství ve výměnném systému uvedeném v § 1852 odst. 1 písm. b), jakož i na každou další vedlejší smlouvu nebo ujednání, na jejichž základě spotřebitel nabyl právo na službu spojenou s hlavní smlouvou, ať již má tuto službu poskytnout druhá strana hlavní smlouvy nebo i jiná osoba na základě ujednání s touto stranou. Zakazuje se spojit účinky tohoto odstoupení s povinností spotřebitele k úhradě jakýchkoli nákladů nebo k jinému plnění.
+(1) Odstoupil-li spotřebitel od smlouvy podle § 1852 odst. 1 písm. a), zanikají závazky ze všech vedlejších smluv k témuž okamžiku jako závazek ze smlouvy hlavní bez jakýchkoli nákladů pro spotřebitele. Vedlejší smlouvou je smlouva, jejímž předmětem je poskytnutí služby související se smlouvou podle § 1852 odst. 1 písm. a), a tato služba je poskytována podnikatelem nebo třetí osobou na základě ujednání mezi nimi.
+
+(2) Odstoupil-li spotřebitel od smlouvy podle § 1852 odst. 1 písm. a), b) nebo c) a hradí-li se cena alespoň zčásti pomocí úvěru nebo zápůjčky poskytnutých podnikatelem nebo třetí osobou na základě ujednání mezi nimi, zaniká závazek ze smlouvy o úvěru nebo zápůjčce k témuž okamžiku jako závazek ze smlouvy podle § 1852 odst. 1 písm. a), b) nebo c) bez nákladů pro spotřebitele.
 
 **Zvláštní ustanovení**
 
@@ -1300,12 +1388,6 @@ Je-li vada nápadná a zřejmá již při uzavírání smlouvy nebo lze-li vadu 
 
 Přenechá-li se věc jak stojí a leží (úhrnkem), jdou její vady k tíži nabyvatele. To neplatí, nemá-li věc vlastnost, o níž zcizitel prohlásil, že ji má, nebo již si nabyvatel vymínil.
 
-###### § 1919
-
-(1) Převezme-li zcizitel záruku za jakost, zaručuje se, že předmět plnění bude po určitou dobu po splnění způsobilý pro použití k ujednanému účelu a že si podrží ujednané vlastnosti; nejsou-li ujednány, vztahuje se záruka na účel a vlastnosti obvyklé.
-
-(2) Není-li záruka ujednána ve smlouvě, může ji zcizitel převzít prohlášením v záručním listu, popřípadě vyznačením záruční doby nebo doby použitelnosti či trvanlivosti věci na obalu. Je-li ve smlouvě ujednána záruční doba odlišná od záruční doby uvedené na obalu, platí, co bylo ujednáno. Uvede-li se v záručním listě záruční doba delší, než je doba ujednaná nebo vyznačená na obalu, platí tato delší záruční doba.
-
 ###### § 1920
 
 (1) Předmět plnění má právní vadu, pokud k němu uplatňuje právo třetí osoba, ledaže o takovém omezení nabyvatel věděl nebo musel vědět. V takovém případě to nabyvatel oznámí bez zbytečného odkladu zciziteli.
@@ -1316,15 +1398,13 @@ Přenechá-li se věc jak stojí a leží (úhrnkem), jdou její vady k tíži n
 
 (1) Nabyvatel může právo z vadného plnění uplatnit u soudu, vytkl-li vadu zciziteli bez zbytečného odkladu poté, kdy měl možnost věc prohlédnout a vadu zjistit, a to buď označením vady nebo oznámením, jak se projevuje. Vadu lze vytknout do šesti měsíců od převzetí předmětu plnění.
 
-(2) Vadu krytou zárukou musí nabyvatel vytknout zciziteli bez zbytečného odkladu poté, kdy měl možnost předmět plnění prohlédnout a vadu zjistit, nejpozději však v reklamační lhůtě určené délkou záruční doby. Tím není dotčen odstavec 1.
-
-(3) Nevytkl-li nabyvatel vadu včas a namítne-li zcizitel opožděné vytknutí, soud nabyvateli právo nepřizná. To neplatí, pokud je vada důsledkem skutečnosti, o které zcizitel při předání věděl nebo musel vědět.
+(2) Nevytkl-li nabyvatel vadu včas a namítne-li zcizitel opožděné vytknutí, soud nabyvateli právo nepřizná. To neplatí, pokud je vada důsledkem skutečnosti, o které zcizitel při předání věděl nebo musel vědět.
 
 ###### § 1922
 
-(1) Jakmile nabyvatel zjistí vadu, oznámí to bez zbytečného odkladu zciziteli a předmět plnění zciziteli předá, nebo jej podle jeho pokynů uschová nebo s ním jinak vhodně naloží tak, aby vada mohla být přezkoumána. Jedná-li se o předmět podléhající rychlé zkáze, může jej nabyvatel po upozornění zcizitele bez prodlení prodat.
+(1) Jakmile nabyvatel zjistí vadu, vytkne ji bez zbytečného odkladu zciziteli a předmět plnění zciziteli předá, nebo jej podle jeho pokynů uschová nebo s ním jinak vhodně naloží tak, aby vada mohla být přezkoumána. Jedná-li se o předmět podléhající rychlé zkáze, může jej nabyvatel po upozornění zcizitele bez prodlení prodat.
 
-(2) Vytkl-li nabyvatel zciziteli vadu oprávněně, neběží lhůta pro uplatnění práv z vadného plnění ani záruční doba po dobu, po kterou nabyvatel nemůže vadný předmět užívat.
+(2) Vytkl-li nabyvatel zciziteli vadu oprávněně, neběží lhůta pro vytknutí vady po dobu, po kterou nabyvatel nemůže vadný předmět užívat.
 
 ###### § 1923
 
@@ -1332,7 +1412,7 @@ Je-li vada odstranitelná, může se nabyvatel domáhat buď opravy nebo doplně
 
 ###### § 1924
 
-Kdo má právo podle § 1923, náleží mu i náhrada nákladů účelně vynaložených při uplatnění tohoto práva. Neuplatní-li však právo na náhradu do jednoho měsíce po uplynutí lhůty, ve které je třeba vytknout vadu, soud právo nepřizná, pokud zcizitel namítne, že právo na náhradu nebylo uplatněno včas.
+Kdo má právo z vadného plnění, náleží mu i náhrada nákladů účelně vynaložených při uplatnění tohoto práva. Neuplatní-li však právo na náhradu do jednoho měsíce po uplynutí lhůty, ve které je třeba vytknout vadu, soud právo nepřizná, pokud zcizitel namítne, že právo na náhradu nebylo uplatněno včas.
 
 ###### § 1925
 
@@ -1554,21 +1634,31 @@ Neujednají-li si strany, zda je čas plnění určen v prospěch jich obou, neb
 
 ###### § 1963
 
-(1) Je-li obsahem vzájemného závazku podnikatelů povinnost dodat zboží nebo službu za úplatu, je cena splatná, aniž je zapotřebí výzvy k placení, do třiceti dnů ode dne, kdy byla dlužníku doručena faktura nebo jiná výzva podobné povahy, anebo ode dne obdržení zboží nebo služby, podle toho, který z těchto dnů nastal později. Bylo-li však ujednáno převzetí zboží nebo služby, popřípadě ověření, zda bylo řádně splněno, je cena splatná do třiceti dnů ode dne převzetí, popřípadě ověření. To platí i pro závazek podnikatele a veřejnoprávní korporace, popřípadě právnické osoby touto korporací založené, i když nejsou podnikateli.
+(1) Je-li obsahem vzájemného závazku podnikatelů povinnost dodat zboží nebo poskytnout službu za úplatu, je cena splatná do třiceti dnů
 
-(2) Smluvní strany si mohou ujednat dobu splatnosti delší šedesáti dnů jen tehdy, pokud to není vůči věřiteli hrubě nespravedlivé. Je-li však obsahem závazku podnikatele povinnost dodat zboží nebo službu veřejnoprávní korporaci, smluvní strany si mohou ujednat delší dobu splatnosti jen tehdy, pokud je to odůvodněno povahou závazku, a doba splatnosti nesmí přesáhnout šedesát dní.
+a) ode dne, kdy byla dlužníku doručena faktura nebo jiná výzva podobné povahy,
+
+b) ode dne doručení zboží nebo poskytnutí služby, není-li možné určit den doručení faktury nebo jiné výzvy podobné povahy, nebo byla-li dlužníku doručena faktura nebo jiná výzva podobné povahy dříve, než mu bylo plněno, nebo
+
+c) ode dne převzetí nebo ověření, zda bylo řádně splněno, má-li být podle zákona nebo smlouvy provedeno, byla-li dlužníku doručena faktura nebo jiná výzva podobné povahy před takovým převzetím nebo ověřením.
+
+(2) Doba splatnosti může překročit šedesát dnů jen tehdy, je-li to výslovně ujednáno a není-li to pro věřitele zvláště nevýhodné.
+
+(3) Odstavec 1 se použije také na závazek mezi podnikatelem a veřejným zadavatelem podle zákona o zadávání veřejných zakázek, je-li obsahem závazku povinnost dodat zboží nebo poskytnout službu veřejnému zadavateli. Smluvní strany se od určení času plnění podle odstavce 1 mohou odchýlit v neprospěch věřitele pouze výslovným ujednáním, pokud to odůvodňuje povaha závazku a doba splatnosti nepřekročí šedesát dnů.
 
 ###### § 1964
 
-(1) Smluvní strana má právo dovolat se neúčinnosti ujednání o času plnění odchylujícího se od ustanovení § 1963 nebo ujednání odchylujícího se od zákonné výše úroku z prodlení, pokud jsou taková ujednání vůči věřiteli hrubě nespravedlivá.
+(1) Ujednání o času plnění, úroku z prodlení nebo o náhradě nákladů spojených s uplatněním pohledávky, které se odchyluje od zákona tak, že je se zřetelem k okolnostem případu pro věřitele zvláště nevýhodné, je neplatné. Přitom se zohlední zejména povaha předmětu plnění, zda je pro takovou odchylku spravedlivý důvod a zda takové ujednání hrubě neodporuje obchodním zvyklostem a zásadě poctivého obchodního styku.
 
-(2) Dovolat se neúčinnosti za podmínek stanovených v odstavci 1 má i právnická osoba založená k ochraně zájmů malých a středních podnikatelů, jestliže jsou tato ujednání obsažena v obchodních podmínkách.
+(2) Ujednání, které právo věřitele na úroky z prodlení ve vztazích podle § 1963 vylučuje, se považuje za zvláště nevýhodné. Má se za to, že ujednání, které vylučuje právo věřitele na náhradu nákladů spojených s uplatněním pohledávky, je zvláště nevýhodné.
 
-(3) Prohlásí-li soud ujednání za neúčinné, použijí se namísto něho ustanovení zákona, ledaže soud rozhodne v zájmu spravedlivého řešení jinak.
+(3) Dovolat se neplatnosti za podmínek stanovených v odstavci 1 má i právnická osoba založená k ochraně zájmů malých a středních podnikatelů, jestliže jsou tato ujednání obsažena v obchodních podmínkách.
+
+(4) Prohlásí-li soud ujednání za neplatné, použijí se namísto něho ustanovení zákona, ledaže soud rozhodne v zájmu spravedlivého řešení jinak.
 
 ###### § 1965
 
-Je-li mezi podnikateli ujednáno převzetí zboží nebo služby, popřípadě ověření, zda bylo řádně splněno, nepřekročí doba takového převzetí nebo ověření třicet dnů. Doba převzetí nebo ověření může překročit třicet dnů jen tehdy, není-li to vůči věřiteli hrubě nespravedlivé.
+Doba převzetí nebo ověření, zda bylo řádně splněno, může ve vztazích podle § 1963 překročit třicet dnů ode dne poskytnutí plnění, je-li to výslovně ujednáno a není-li to pro věřitele zvláště nevýhodné.
 
 ###### § 1966
 
@@ -1598,9 +1688,7 @@ Věřitel má právo na náhradu škody vzniklé nesplněním peněžitého dluh
 
 ###### § 1972
 
-(1) Věřitel má právo dovolat se neúčinnosti ujednání o úroku z prodlení, které se odchyluje od zákona tak, že se zřetelem ke všem okolnostem a podmínkám případu zhoršuje jeho postavení, aniž je pro takovou odchylku spravedlivý důvod. Prohlásí-li soud ujednání za neúčinné, použijí se namísto něho ustanovení zákona, ledaže soud rozhodne v zájmu spravedlivého řešení jinak.
-
-(2) Právo dovolat se neúčinnosti obchodních podmínek v rozsahu odporujícím odstavci 1 má i právnická osoba založená k ochraně zájmů malých a středních podnikatelů.
+Ve vztazích podle § 1963 má věřitel vedle úroků z prodlení právo na náhradu nákladů spojených s uplatněním pohledávky formou pevné částky, jejíž výši stanoví nařízení vlády. Tím není dotčeno právo věřitele na náhradu nákladů spojených s uplatněním pohledávky, které tuto pevnou částku přesahují.
 
 ###### § 1973
 
@@ -2224,7 +2312,7 @@ Prodávající upozorní kupujícího při ujednávání kupní smlouvy na vady 
 
 ###### § 2085
 
-(1) Jako koupě movité věci se posoudí každá koupě, jejímž předmětem není nemovitá věc, jakož i koupě součásti nemovité věci, má-li kupující podle smlouvy nabýt součást po oddělení jako věc movitou. Za kupní smlouvu se vždy považuje smlouva o dodání spotřebního zboží, které je nutné sestavit nebo vytvořit.
+(1) Jako koupě movité věci se posoudí každá koupě, jejímž předmětem není nemovitá věc, jakož i koupě součásti nemovité věci, má-li kupující podle smlouvy nabýt součást po oddělení jako věc movitou.
 
 (2) Mají-li strany vůli uzavřít kupní smlouvu bez určení kupní ceny, platí za ujednanou kupní cena, za niž se týž nebo srovnatelný předmět v době uzavření smlouvy a za obdobných smluvních podmínek obvykle prodává.
 
@@ -2252,9 +2340,7 @@ Prodávající splní povinnost odevzdat věc kupujícímu, umožní-li mu nakl�
 
 ###### § 2090
 
-(1) Má-li prodávající věc odeslat, odevzdá věc kupujícímu předáním prvnímu dopravci k přepravě pro kupujícího a umožní kupujícímu uplatnit práva z přepravní smlouvy vůči dopravci.
-
-(2) Je-li kupujícím spotřebitel, použije se odstavec 1 pouze tehdy, pokud dopravce určil kupující, aniž mu byl prodávajícím nabídnut. V opačném případě je věc kupujícímu odevzdána, až mu ji dopravce předá.
+Má-li prodávající věc odeslat, odevzdá věc kupujícímu předáním prvnímu dopravci k přepravě pro kupujícího a umožní kupujícímu uplatnit práva z přepravní smlouvy vůči dopravci.
 
 ###### § 2091
 
@@ -2392,23 +2478,29 @@ Neoznámil-li kupující vadu věci včas, pozbývá právo odstoupit od smlouvy
 
 ###### § 2113
 
-Zárukou za jakost se prodávající zavazuje, že věc bude po určitou dobu způsobilá k použití pro obvyklý účel nebo že si zachová obvyklé vlastnosti. Tyto účinky má i uvedení záruční doby nebo doby použitelnosti věci na obalu nebo v reklamě. Záruka může být poskytnuta i na jednotlivou součást věci.
+(1) Záruka za jakost vzniká prohlášením poskytovatele záruky, že kupujícího uspokojí nad rámec jeho zákonných práv z vadného plnění, zejména tím, že mu vrátí kupní cenu, vymění věc nebo ji opraví anebo v této souvislosti poskytne službu, nebude-li mít věc vlastnosti uvedené v prohlášení o záruce.
+
+(2) Záruka za jakost vznikne i prohlášením učiněným v reklamě dostupné nejpozději v okamžiku uzavření kupní smlouvy. Je-li obsah záruky obsažený v jiném prohlášení o záruce pro kupujícího méně příznivý než obsah záruky učiněné v reklamě, má přednost obsah uvedený v reklamě, ledaže byl před uzavřením smlouvy dodatečně upraven stejným nebo srovnatelným způsobem, jakým byla reklama učiněna.
+
+(3) Ustanovení o záruce za jakost se přiměřeně použijí i na záruku převzatou v souvislosti s jinou než kupní smlouvou.
 
 ###### § 2114
 
-Určují-li smlouva a prohlášení o záruce různé záruční doby, platí doba z nich nejdelší. Ujednají-li však strany jinou záruční dobu, než jaká je vyznačena na obalu jako doba použitelnosti, má přednost ujednání stran.
+(1) Zaručí-li se poskytovatel záruky, že si věc po určitou dobu při obvyklém použití uchová své funkce a výkonnost, platí, že má kupující ze záruky alespoň právo na dodání nové věci bez vad nebo na opravu věci. Tyto účinky má i uvedení záruční doby nebo doby použitelnosti věci na obalu věci.
+
+(2) Určují-li prohlášení o záruce různé záruční doby, platí doba z nich nejdelší; tím není dotčen § 2113 odst. 2.
 
 ###### § 2115
 
-Záruční doba běží od odevzdání věci kupujícímu; byla-li věc podle smlouvy odeslána, běží od dojití věci do místa určení. Má-li koupenou věc uvést do provozu někdo jiný než prodávající, běží záruční doba až ode dne uvedení věci do provozu, pokud kupující objednal uvedení do provozu nejpozději do tří týdnů od převzetí věci a řádně a včas poskytl k provedení služby potřebnou součinnost.
+Záruční doba běží od odevzdání věci kupujícímu; byla-li věc podle smlouvy odeslána, běží od dojití věci do místa určení. Má-li koupenou věc uvést do provozu někdo jiný než poskytovatel záruky, běží záruční doba až ode dne uvedení věci do provozu, pokud kupující objednal uvedení do provozu nejpozději do tří týdnů od převzetí věci a řádně a včas poskytl k provedení služby potřebnou součinnost.
 
 ###### § 2116
 
-Kupující nemá právo ze záruky, způsobila-li vadu po přechodu nebezpečí škody na věci na kupujícího vnější událost. To neplatí, způsobil-li vadu prodávající.
+Kupující nemá právo ze záruky, způsobila-li vadu po přechodu nebezpečí škody na věci na kupujícího vnější událost.
 
 ###### § 2117
 
-Pro oznámení vady, na kterou se vztahuje záruka, a pro uplatnění práva z vadného plnění platí obdobně ustanovení § 2172 a 2173.
+Vadu krytou zárukou musí kupující vytknout poskytovateli záruky ve lhůtě určené délkou záruční doby; § 1921 a 1922 se použijí obdobně.
 
 **Povinnosti kupujícího**
 
@@ -2482,7 +2574,9 @@ Hrozí-li věci rychlá zkáza a není-li na upozornění čas, není upozorněn
 
 (1) Kupující má právo na přiměřenou slevu z kupní ceny, nemá-li pozemek výměru určenou v kupní smlouvě. Nemá-li však pozemek výměru zapsanou ve veřejném seznamu, má kupující právo na přiměřenou slevu z kupní ceny, jen bylo-li to ujednáno.
 
-(2) Neoznámil-li kupující prodávajícímu skrytou vadu stavby spojené se zemí pevným základem do pěti let od nabytí, soud kupujícímu právo z vadného plnění nepřizná, namítne-li prodávající, že vada nebyla včas oznámena. Prodávající však nemá právo na námitku, je-li vada důsledkem skutečnosti, o které prodávající v době odevzdání věci věděl nebo musel vědět.
+(2) Nevytkl-li kupující prodávajícímu skrytou vadu stavby spojené se zemí pevným základem do pěti let od nabytí, soud kupujícímu právo z vadného plnění nepřizná, namítne-li prodávající, že vada nebyla vytknuta včas. Prodávající však nemá právo na námitku, je-li vada důsledkem skutečnosti, o které prodávající v době odevzdání věci věděl nebo musel vědět.
+
+(3) Je-li kupujícím spotřebitel a projeví-li se vada v průběhu dvou let od přechodu nebezpečí škody na věci na kupujícího, má se za to, že nemovitá věc byla vadná již při přechodu nebezpečí škody, ledaže to povaha vady vylučuje. Tato doba neběží po dobu, po kterou kupující nemůže věc užívat, v případě, že vadu vytkl oprávněně.
 
 ###### § 2130
 
@@ -2632,19 +2726,29 @@ Práva a povinnosti stran z cenové doložky zaniknou, neuplatní-li oprávněn�
 
 Ujednají-li strany jiné výhrady nebo podmínky připouštějící změnu nebo zánik práv a povinností z kupní smlouvy, zaniká výhrada nebo podmínka nejpozději do jednoho roku od účinnosti kupní smlouvy, pokud ji neuplatnil v této lhůtě ten, kdo je z výhrady nebo podmínky oprávněn.
 
-##### Pododdíl 5 – Zvláštní ustanovení o prodeji zboží v obchodě
+##### Pododdíl 5 – Zvláštní ustanovení o prodeji zboží spotřebiteli
 
 ###### § 2158
 
-(1) Je-li prodávajícím podnikatel, platí pro prodej při jeho podnikatelské činnosti kromě obecných ustanovení o kupní smlouvě i ustanovení tohoto pododdílu, ledaže je kupujícím také podnikatel a při uzavření smlouvy je z okolností zřejmé, že se koupě týká také jeho podnikatelské činnosti.
+(1) Je-li kupujícím spotřebitel, platí pro prodej hmotné movité věci i ustanovení tohoto pododdílu. Ustanovení tohoto pododdílu se použijí také na smlouvu o dodání hmotné movité věci, kterou je nutné vyrobit nebo vytvořit.
 
-(2) Plnění, která se při prodeji věci obvykle neposkytují, je třeba zvláště ujednat.
+(2) Je-li předmětem koupě hmotná movitá věc, která je propojena s digitálním obsahem nebo službou digitálního obsahu takovým způsobem, že by bez nich nemohla plnit své funkce (dále jen „věc s digitálními vlastnostmi“), použijí se ustanovení tohoto pododdílu také na poskytování digitálního obsahu nebo služby digitálního obsahu, i když je poskytuje třetí osoba. To neplatí, je-li z obsahu smlouvy i z povahy věci zjevné, že jsou poskytovány samostatně.
+
+(3) Slouží-li hmotná movitá věc jen jako nosič digitálního obsahu, ustanovení tohoto pododdílu se s výjimkou § 2159 a 2159a nepoužijí.
 
 ###### § 2159
 
-(1) Dodá-li prodávající věc na místo určené kupujícím, převezme kupující věc při dodání; v ostatních případech převezme kupující věc při prodeji.
+(1) Není-li ujednán čas plnění, prodávající odevzdá věc kupujícímu bez zbytečného odkladu po uzavření smlouvy, nejpozději však do třiceti dnů.
 
-(2) Nepřevezme-li kupující věc v době uvedené v odstavci 1, náleží prodávajícímu úplata za uskladnění. Neujednají-li její výši strany, platí za ujednanou výše obvyklá.
+(2) Má-li prodávající kupujícímu věc odeslat, je kupujícímu odevzdána v okamžiku, kdy ji spotřebiteli nebo jím určené osobě předá dopravce. Určil-li však dopravce kupující, aniž mu byl prodávajícím nabídnut, je věc kupujícímu odevzdána v okamžiku, kdy ji prodávající předá tomuto dopravci; práva kupujícího vůči dopravci tím nejsou dotčena.
+
+(3) Nepřevezme-li kupující věc v čase uvedeném v odstavci 1, náleží prodávajícímu úplata za uskladnění. Neujednají-li strany její výši, platí za ujednanou výše obvyklá.
+
+###### § 2159a
+
+(1) Je-li prodávající v prodlení s odevzdáním věci, může kupující od smlouvy odstoupit, nesplní-li prodávající svoji povinnost ani v dodatečné přiměřené lhůtě, kterou mu kupující poskytl. Kupující může od smlouvy odstoupit bez dodatečné lhůty jen v případě, že prodávající odmítl plnit nebo je plnění v určeném čase nezbytné s ohledem na okolnosti při uzavření smlouvy anebo kupující sdělil prodávajícímu před uzavřením smlouvy, že je dodání v určitý čas nezbytné; § 1980 se nepoužije.
+
+(2) Prodávající vrátí bez zbytečného odkladu po odstoupení od smlouvy kupujícímu všechna peněžitá plnění, která kupující podle smlouvy uhradil.
 
 ###### § 2160
 
@@ -2654,19 +2758,49 @@ Ujednají-li strany jiné výhrady nebo podmínky připouštějící změnu nebo
 
 ###### § 2161 – Jakost při převzetí
 
-(1) Prodávající odpovídá kupujícímu, že věc při převzetí nemá vady. Zejména prodávající odpovídá kupujícímu, že v době, kdy kupující věc převzal,
+(1) Prodávající odpovídá kupujícímu, že věc při převzetí nemá vady. Zejména prodávající odpovídá kupujícímu, že věc
 
-a) má věc vlastnosti, které si strany ujednaly, a chybí-li ujednání, takové vlastnosti, které prodávající nebo výrobce popsal nebo které kupující očekával s ohledem na povahu zboží a na základě reklamy jimi prováděné,
+a) odpovídá ujednanému popisu, druhu a množství, jakož i jakosti, funkčnosti, kompatibilitě, interoperabilitě a jiným ujednaným vlastnostem,
 
-b) se věc hodí k účelu, který pro její použití prodávající uvádí nebo ke kterému se věc tohoto druhu obvykle používá,
+b) je vhodná k účelu, pro který ji kupující požaduje a s nímž prodávající souhlasil, a
 
-c) věc odpovídá jakostí nebo provedením smluvenému vzorku nebo předloze, byla-li jakost nebo provedení určeno podle smluveného vzorku nebo předlohy,
+c) je dodána s ujednaným příslušenstvím a pokyny k použití, včetně návodu k montáži nebo instalaci.
 
-d) je věc v odpovídajícím množství, míře nebo hmotnosti a
+(2) Prodávající odpovídá kupujícímu, že vedle ujednaných vlastností
 
-e) věc vyhovuje požadavkům právních předpisů.
+a) je věc vhodná k účelu, k němuž se věc tohoto druhu obvykle používá, i s ohledem na práva třetích osob, právní předpisy, technické normy nebo kodexy chování daného odvětví, není-li technických norem,
 
-(2) Projeví-li se vada v průběhu šesti měsíců od převzetí, má se za to, že věc byla vadná již při převzetí.
+b) věc množstvím, jakostí a dalšími vlastnostmi, včetně životnosti, funkčnosti, kompatibility a bezpečnosti, odpovídá obvyklým vlastnostem věcí téhož druhu, které může kupující rozumně očekávat, i s ohledem na veřejná prohlášení učiněná prodávajícím nebo jinou osobou v témže smluvním řetězci, zejména reklamou nebo označením,
+
+c) je věc dodána s příslušenstvím, včetně obalu, návodu k montáži a jiných pokynů k použití, které může kupující rozumně očekávat, a
+
+d) věc odpovídá jakostí nebo provedením vzorku nebo předloze, které prodávající kupujícímu poskytl před uzavřením smlouvy.
+
+(3) Prodávající není vázán veřejným prohlášením podle odstavce 2 písm. b), prokáže-li, že si ho nebyl vědom nebo že bylo v době uzavření smlouvy upraveno alespoň srovnatelným způsobem, jakým bylo učiněno, anebo že na rozhodnutí o koupi nemohlo mít vliv.
+
+(4) Odstavec 2 se nepoužije v případě, že prodávající kupujícího před uzavřením smlouvy zvlášť upozornil, že se některá vlastnost věci liší a kupující s tím při uzavírání smlouvy výslovně souhlasil.
+
+(5) Projeví-li se vada v průběhu jednoho roku od převzetí, má se za to, že věc byla vadná již při převzetí, ledaže to povaha věci nebo vady vylučuje. Tato doba neběží po dobu, po kterou kupující nemůže věc užívat, v případě, že vadu vytkl oprávněně.
+
+###### § 2161a
+
+Prodávající odpovídá kupujícímu také za vadu způsobenou nesprávnou montáží nebo instalací, která byla podle smlouvy provedena prodávajícím nebo na jeho odpovědnost. To platí i v případě, že byla montáž nebo instalace provedena kupujícím a vada nastala v důsledku nedostatku v návodu, který k ní poskytl prodávající nebo poskytovatel digitálního obsahu nebo služby digitálního obsahu, jde-li o věc s digitálními vlastnostmi.
+
+###### § 2161b
+
+(1) Je-li předmětem koupě věc s digitálními vlastnostmi, prodávající zabezpečí, že budou kupujícímu poskytovány ujednané aktualizace digitálního obsahu nebo služby digitálního obsahu.
+
+(2) Vedle ujednaných aktualizací prodávající zabezpečí, že budou kupujícímu poskytovány aktualizace, které jsou nezbytné, aby si věc po převzetí uchovala vlastnosti podle § 2161, a že bude na jejich dostupnost upozorněn
+
+a) po dobu dvou let, mají-li být podle smlouvy digitální obsah nebo služba digitálního obsahu poskytovány soustavně po určitou dobu, a je-li ujednáno poskytování po dobu delší dvou let, po celou tuto dobu,
+
+b) po dobu, po kterou to kupující může rozumně očekávat, mají-li být podle smlouvy digitální obsah nebo služba digitálního obsahu poskytnuty jednorázově; to se posoudí podle druhu a účelu věci, povahy digitálního obsahu nebo služby digitálního obsahu a s přihlédnutím k okolnostem při uzavření smlouvy a povaze závazku.
+
+(3) Odstavec 2 se nepoužije v případě, že prodávající kupujícího před uzavřením smlouvy zvlášť upozornil, že aktualizace poskytovány nebudou a kupující s tím při uzavírání smlouvy výslovně souhlasil.
+
+(4) Neprovedl-li kupující aktualizaci podle odstavce 2 v přiměřené době, nemá práva z vady, která vznikla pouze v důsledku neprovedené aktualizace. To neplatí v případě, že kupující nebyl upozorněn na aktualizaci nebo na důsledky jejího neprovedení anebo aktualizaci neprovedl či ji provedl nesprávně v důsledku nedostatku v návodu.
+
+(5) Mají-li být podle smlouvy digitální obsah nebo služba digitálního obsahu poskytovány soustavně po určitou dobu a projeví-li se nebo vyskytne-li se vada v době podle odstavce 2 písm. a), má se za to, že jsou digitální obsah nebo služba digitálního obsahu poskytovány vadně.
 
 ###### § 2162
 
@@ -2676,69 +2810,93 @@ Připouští-li to povaha koupě, má kupující právo, aby byla věc před ní
 
 U zuživatelné věci se vyznačí doba nejkratší trvanlivosti, popřípadě, u věci podléhající rychlé zkáze, doba, po kterou lze věc použít.
 
-###### § 2164
-
-Má-li věc vadu, která nebrání užívat věc k určenému účelu, lze ji prodat jen za nižší cenu, než je obvyklá cena bezvadné věci. Prodávající kupujícího upozorní, že věc má vadu a o jakou vadu se jedná, není-li to zřejmé již z povahy prodeje.
-
 **Práva z vadného plnění**
 
 ###### § 2165
 
-(1) Kupující je oprávněn uplatnit právo z vady, která se vyskytne u spotřebního zboží v době dvaceti čtyř měsíců od převzetí.
+(1) Kupující může vytknout vadu, která se na věci projeví v době dvou let od převzetí.
 
-(2) Je-li na prodávané věci, na jejím obalu, v návodu připojenému k věci nebo v reklamě v souladu s jinými právními předpisy uvedena doba, po kterou lze věc použít, použijí se ustanovení o záruce za jakost.
+(2) Je-li předmětem koupě věc s digitálními vlastnostmi a mají-li být podle smlouvy digitální obsah nebo služba digitálního obsahu poskytovány soustavně po určitou dobu, může kupující vytknout vadu, která se na nich vyskytne nebo projeví v době dvou let od převzetí. Má-li být plněno po dobu delší dvou let, má kupující právo z vady, která se vyskytne nebo projeví v této době.
 
-###### § 2166
+(3) Soud právo z vady přizná i v případě, že nebyla vytknuta bez zbytečného odkladu poté, co ji mohl kupující při dostatečné péči zjistit.
 
-(1) Požádá-li o to kupující, potvrdí mu prodávající v písemné formě, v jakém rozsahu a po jakou dobu trvají jeho povinnosti v případě vadného plnění. Prodávající má povinnosti z vadného plnění nejméně v takovém rozsahu, v jakém trvají povinnosti z vadného plnění výrobce. V potvrzení uvede i své jméno, sídlo a identifikující údaj, popřípadě i další údaje potřebné ke zjištění jeho totožnosti.
-
-(2) Je-li to potřebné, vysvětlí prodávající v potvrzení srozumitelným způsobem obsah, rozsah, podmínky a dobu trvání své odpovědnosti i způsob, jakým lze uplatnit práva z ní plynoucí. V potvrzení prodávající zároveň uvede, že další práva kupujícího, která se ke koupi věci vážou, nejsou dotčena. Nesplnění těchto povinností není na újmu platnosti potvrzení.
-
-(3) Nebrání-li tomu povaha věci, lze potvrzení podle odstavce 1 nahradit dokladem o zakoupení věci obsahujícím uvedené údaje.
+(4) Vytkl-li kupující prodávajícímu vadu oprávněně, doba podle odstavců 1 a 2 neběží po dobu, po kterou kupující nemůže věc užívat.
 
 ###### § 2167
 
-Ustanovení § 2165 se nepoužije
+(1) Právo z vadného plnění kupujícímu nenáleží, pokud vadu sám způsobil.
 
-a) u věci prodávané za nižší cenu na vadu, pro kterou byla nižší cena ujednána,
-
-b) na opotřebení věci způsobené jejím obvyklým užíváním,
-
-c) u použité věci na vadu odpovídající míře používání nebo opotřebení, kterou věc měla při převzetí kupujícím, nebo
-
-d) vyplývá-li to z povahy věci.
+(2) Vadou věci není opotřebení věci způsobené jejím obvyklým užíváním nebo u použité věci opotřebení odpovídající míře jejího předchozího používání.
 
 ###### § 2168
 
-Ujednají-li prodávající a kupující zkrácení doby pro uplatnění práv z vadného plnění, nepřihlíží se k takovému ujednání. To neplatí, pokud strany zkrátily tuto dobu na polovinu zákonné doby při koupi již použitého spotřebního zboží; ujednaly-li si zkrácení větší, platí za ujednanou polovina zákonné doby.
+Při koupi použité věci mohou strany zkrátit dobu podle § 2165 až na jeden rok.
 
 ###### § 2169
 
-(1) Nemá-li věc vlastnosti stanovené v § 2161, může kupující požadovat i dodání nové věci bez vad, pokud to není vzhledem k povaze vady nepřiměřené, ale pokud se vada týká pouze součásti věci, může kupující požadovat jen výměnu součásti; není-li to možné, může odstoupit od smlouvy. Je-li to však vzhledem k povaze vady neúměrné, zejména lze-li vadu odstranit bez zbytečného odkladu, má kupující právo na bezplatné odstranění vady.
+(1) Má-li věc vadu, může kupující požadovat její odstranění. Podle své volby může požadovat dodání nové věci bez vady nebo opravu věci, ledaže je zvolený způsob odstranění vady nemožný nebo ve srovnání s druhým nepřiměřeně nákladný; to se posoudí zejména s ohledem na význam vady, hodnotu, kterou by věc měla bez vady, a to, zda může být druhým způsobem vada odstraněna bez značných obtíží pro kupujícího.
 
-(2) Právo na dodání nové věci, nebo výměnu součásti má kupující i v případě odstranitelné vady, pokud nemůže věc řádně užívat pro opakovaný výskyt vady po opravě nebo pro větší počet vad. V takovém případě má kupující i právo od smlouvy odstoupit.
+(2) Prodávající může odmítnout vadu odstranit, je-li to nemožné nebo nepřiměřeně nákladné zejména s ohledem na význam vady a hodnotu, kterou by věc měla bez vady.
 
-(3) Neodstoupí-li kupující od smlouvy nebo neuplatní-li právo na dodání nové věci bez vad, na výměnu její součásti nebo na opravu věci, může požadovat přiměřenou slevu. Kupující má právo na přiměřenou slevu i v případě, že mu prodávající nemůže dodat novou věc bez vad, vyměnit její součást nebo věc opravit, jakož i v případě, že prodávající nezjedná nápravu v přiměřené době nebo že by zjednání nápravy spotřebiteli působilo značné obtíže.
+(3) Ustanovení § 1923, 2106 a 2107 o právech z vadného plnění se nepoužijí.
 
 ###### § 2170
 
-Právo z vadného plnění kupujícímu nenáleží, pokud kupující před převzetím věci věděl, že věc má vadu, anebo pokud kupující vadu sám způsobil.
+(1) Prodávající odstraní vadu v přiměřené době po jejím vytknutí tak, aby tím kupujícímu nezpůsobil značné obtíže, přičemž se zohlední povaha věci a účel, pro který kupující věc koupil.
+
+(2) K odstranění vady převezme prodávající věc na vlastní náklady. Vyžaduje-li to demontáž věci, jejíž montáž byla provedena v souladu s povahou a účelem věci předtím, než se vada projevila, prodávající provede demontáž vadné věci a montáž opravené nebo nové věci anebo uhradí náklady s tím spojené.
+
+(3) Nepřevezme-li kupující věc v přiměřené době poté, co jej prodávající vyrozuměl o možnosti věc po opravě převzít, použije se § 2159 odst. 3 obdobně.
 
 ###### § 2171
 
-Má-li věc vadu, z níž je prodávající zavázán, a jedná-li se o věc prodávanou za nižší cenu nebo o věc použitou, má kupující místo práva na výměnu věci právo na přiměřenou slevu.
+(1) Kupující může požadovat přiměřenou slevu nebo odstoupit od smlouvy, pokud
+
+a) prodávající vadu odmítl odstranit nebo ji neodstranil v souladu s § 2170 odst. 1 a 2,
+
+b) se vada projeví opakovaně,
+
+c) je vada podstatným porušením smlouvy, nebo
+
+d) je z prohlášení prodávajícího nebo z okolností zjevné, že vada nebude odstraněna v přiměřené době nebo bez značných obtíží pro kupujícího.
+
+(2) Přiměřená sleva se určí jako rozdíl mezi hodnotou věci bez vady a vadné věci, kterou kupující obdržel.
+
+(3) Kupující nemůže odstoupit od smlouvy, je-li vada věci nevýznamná; má se za to, že vada není nevýznamná. Ustanovení § 2110 a 2111 se nepoužijí.
+
+(4) Odstoupí-li kupující od smlouvy, prodávající vrátí kupujícímu kupní cenu bez zbytečného odkladu poté, co obdrží věc nebo co mu kupující prokáže, že věc odeslal.
 
 ###### § 2172
 
-Práva z vady se uplatňují u prodávajícího, u kterého věc byla koupena. Je-li však v potvrzení podle § 2166 uvedena jiná osoba určená k opravě, která je v místě prodávajícího nebo v místě pro kupujícího bližším, uplatní kupující právo na opravu u toho, kdo je určen k provedení opravy. Osoba takto určená k opravě provede opravu ve lhůtě dohodnuté mezi prodávajícím a kupujícím při koupi věci.
+Vadu lze vytknout prodávajícímu, u kterého věc byla koupena. Je-li však k opravě určena jiná osoba, která je v místě prodávajícího nebo v místě pro kupujícího bližším, kupující vytkne vadu tomu, kdo je určen k provedení opravy.
 
 ###### § 2173
 
-Uplatní-li kupující právo z vadného plnění, potvrdí mu druhá strana v písemné formě, kdy právo uplatnil, jakož i provedení opravy a dobu jejího trvání.
+Dokud prodávající nesplní své povinnosti z vadného plnění, nemusí kupující platit dosud neuhrazenou kupní cenu nebo její část.
 
 ###### § 2174
 
-Ujednají-li strany ještě předtím, než kupující může uplatnit právo z vady věci, že se jeho práva omezí nebo že zanikají, nepřihlíží se k tomu.
+Ujednají-li strany ještě předtím, než kupující vytkl vadu věci, že se jeho práva omezí nebo že zanikají, nepřihlíží se k tomu.
+
+###### § 2174a – Zvláštní ustanovení o záruce za jakost
+
+(1) Poskytovatel záruky vydá kupujícímu nejpozději při převzetí věci potvrzení o záruce za jakost (záruční list) v textové podobě. Záruční list musí být sepsán jasným a srozumitelným jazykem a musí obsahovat
+
+a) údaj, že má kupující ze zákona právo vůči prodávajícímu na bezplatnou nápravu a že toto právo není zárukou za jakost dotčeno, a
+
+b) označení věci, na niž se záruka vztahuje, obsah záruky, jméno a bydliště nebo sídlo poskytovatele záruky, postup k uplatnění práv ze záruky a podmínky záruky.
+
+(2) Nesplněním povinnosti podle odstavce 1 není platnost záruky dotčena.
+
+###### § 2174b – Právo postihu
+
+(1) Byla-li vada způsobena konáním nebo opomenutím jiné osoby v témže smluvním řetězci, náleží konečnému prodávajícímu náhrada od toho, kdo mu v rámci své podnikatelské činnosti věc prodal nebo kdo byl zavázán poskytovat digitální obsah či službu digitálního obsahu, včetně jejich aktualizace. Náhrada se poskytne ve výši nákladů, které konečný prodávající účelně vynaložil na zjednání nápravy.
+
+(2) Právo na náhradu nevznikne, věděl-li konečný prodávající o vadě věci v okamžiku jejího převzetí nebo nebyla-li věc určena k uvedení na trh pro spotřebitele.
+
+(3) K ujednání, které předem vylučuje nebo omezuje právo konečného prodávajícího na náhradu, se nepřihlíží.
+
+(4) Odstavce 1 až 3 se na další osoby v témže smluvním řetězci použijí obdobně.
 
 ##### Pododdíl 6 – Zvláštní ustanovení o koupi závodu
 
@@ -4038,7 +4196,211 @@ Pro zvukové záznamy, zvukově obrazové záznamy a rozhlasové nebo televizní
 
 Pro databáze, které jsou předmětem zvláštního práva pořizovatele databáze, se použijí § 2371 až 2376 a § 2383 přiměřeně; pořizovatel databáze však nemá práva stanovená v § 2374 a v § 2374a.
 
-#### Oddíl 6 – Zápůjčka
+#### Oddíl 6 – Poskytování digitálního obsahu
+
+##### Pododdíl 1 – Obecná ustanovení
+
+###### § 2389a
+
+(1) Smlouvou o poskytování digitálního obsahu se poskytovatel zavazuje zpřístupnit uživateli věc v digitální podobě (digitální obsah) k užívání pro vlastní potřebu a uživatel se zavazuje platit za to odměnu.
+
+(2) Vyžaduje-li užívání digitálního obsahu oprávnění k výkonu práva duševního vlastnictví, použijí se také příslušná ustanovení o licenci.
+
+###### § 2389b
+
+(1) Není-li ujednán čas plnění, poskytovatel zpřístupní uživateli digitální obsah bez zbytečného odkladu po uzavření smlouvy.
+
+(2) Poskytovatel splní tuto povinnost také zpřístupněním digitálního obsahu prostřednictvím fyzického nebo virtuálního zařízení, které si k tomu uživatel zvolil.
+
+(3) Je na poskytovateli, aby prokázal, že digitální obsah uživateli zpřístupnil.
+
+###### § 2389c
+
+(1) Poskytovatel odpovídá uživateli, že digitální obsah je po dobu trvání závazku bez vad.
+
+(2) Poskytovatel zpřístupní uživateli nejnovější verzi digitálního obsahu dostupnou v době uzavření smlouvy.
+
+###### § 2389d
+
+(1) Poskytovatel zabezpečí, že budou uživateli poskytovány ujednané aktualizace digitálního obsahu.
+
+(2) Vedle ujednaných aktualizací poskytovatel zabezpečí, že budou uživateli poskytovány aktualizace, které jsou nezbytné, aby byl digitální obsah bez vad po dobu trvání závazku a že bude na jejich dostupnost upozorněn.
+
+(3) Neprovedl-li uživatel aktualizaci podle odstavce 2 v přiměřené době, nemá práva z vady, která vznikla pouze v důsledku neprovedené aktualizace. To neplatí v případě, že uživatel nebyl upozorněn na aktualizaci nebo na důsledky jejího neprovedení anebo aktualizaci neprovedl či ji provedl nesprávně v důsledku nedostatku v návodu.
+
+###### § 2389e
+
+(1) Projeví-li se vada za trvání závazku, je na poskytovateli, aby prokázal, že digitální obsah je poskytován bez vad.
+
+(2) Prokáže-li poskytovatel, že vadu způsobilo nevyhovující technické nebo programové vybavení nebo síťové připojení pro přístup či užívání digitálního obsahu uživatele nezbytné pro řádné fungování digitálního obsahu (dále jen „digitální prostředí uživatele“), ačkoli byl uživatel na jeho potřebu před uzavřením smlouvy jasně a srozumitelně upozorněn, odstavec 1 se nepoužije.
+
+(3) K ověření, zda se vada vyskytla v důsledku nevyhovujícího digitálního prostředí uživatele, poskytne uživatel poskytovateli nezbytnou součinnost v míře, kterou lze rozumně požadovat. Povinnost součinnosti uživatele je omezena pouze na technicky dostupné prostředky, které jsou pro uživatele co nejméně rušivé. Odmítne-li uživatel součinnost poskytnout, přestože byl o této povinnosti a o důsledcích jejího porušení jasně a srozumitelně poučen před uzavřením smlouvy, odstavec 1 se nepoužije.
+
+###### § 2389f – Zvláštní ustanovení o jednorázovém plnění
+
+(1) Nemá-li být digitální obsah poskytován po určitou dobu, ale spočívá-li plnění pouze v jednorázovém úkonu nebo jejich sledu, včetně případů, v nichž uživatel nabývá právo užívat digitální obsah trvale, použijí se odstavce 2 až 4; v ostatním se ustanovení o poskytování digitálního obsahu použijí obdobně.
+
+(2) Poskytovatel odpovídá za vady digitálního obsahu, které měl při zpřístupnění; tím není dotčena povinnost zabezpečit aktualizace podle odstavce 4 a § 2389d.
+
+(3) Projeví-li se vada v průběhu jednoho roku od zpřístupnění, má se za to, že byl digitální obsah vadný již při zpřístupnění. Tato doba neběží po dobu, po kterou uživatel nemůže digitální obsah užívat, v případě, že vadu vytkl oprávněně.
+
+(4) Poskytovatel zabezpečí, že budou uživateli poskytovány aktualizace podle § 2389d odst. 2 po dobu, po kterou to uživatel může rozumně očekávat; to se posoudí podle druhu a účelu digitálního obsahu a s přihlédnutím k okolnostem při uzavření smlouvy a povaze závazku.
+
+##### Pododdíl 2 – Zvláštní ustanovení o poskytování digitálního obsahu spotřebiteli
+
+###### § 2389g
+
+(1) Je-li uživatelem spotřebitel, platí pro poskytování digitálního obsahu i ustanovení tohoto pododdílu.
+
+(2) Ustanovení o poskytování digitálního obsahu se použijí také v případě, že uživatel namísto odměny poskytovateli poskytuje nebo se zavazuje poskytnout své osobní údaje, ledaže je poskytovatel zpracovává pouze pro účely poskytnutí digitálního obsahu nebo pouze ke splnění svých zákonných povinností. V takovém případě uživatel nemůže požadovat přiměřenou slevu a § 2389m odst. 2 a 3 a § 2389p se nepoužijí.
+
+(3) Ustanovení o poskytování digitálního obsahu se použijí i na smlouvu o zhotovení digitálního obsahu.
+
+(4) Ustanovení tohoto pododdílu se nepoužijí, je-li digitální obsah poskytován spolu s věcí s digitálními vlastnostmi podle § 2158 odst. 2.
+
+###### § 2389h
+
+(1) Je-li poskytovatel v prodlení se zpřístupněním digitálního obsahu, může uživatel od smlouvy odstoupit, nesplní-li poskytovatel svoji povinnost bez zbytečného odkladu poté, co jej uživatel vyzval k plnění nebo v dodatečné lhůtě, na níž se strany výslovně dohodly.
+
+(2) Uživatel může od smlouvy odstoupit bez dodatečné lhůty jen v případě, že je z prohlášení poskytovatele nebo z okolností zjevné, že poskytovatel digitální obsah neposkytne anebo vyplývá-li z ujednání stran nebo z okolností při uzavření smlouvy, že je plnění v určeném čase nezbytné; § 1980 se nepoužije. Odstoupí-li uživatel od smlouvy, použijí se § 2389n až 2389p obdobně.
+
+(3) Je-li digitální obsah poskytován na hmotném nosiči, odstavce 1 a 2 a § 2389b se nepoužijí.
+
+###### § 2389i
+
+(1) Poskytovatel zejména odpovídá uživateli, že digitální obsah
+
+a) odpovídá ujednanému popisu a rozsahu, jakož i jakosti, funkčnosti, kompatibilitě, interoperabilitě a jiným ujednaným vlastnostem,
+
+b) je vhodný k účelu, pro který jej uživatel požaduje a s nímž poskytovatel souhlasil, a
+
+c) je poskytován s ujednaným příslušenstvím a pokyny k použití, včetně návodu k instalaci, a s uživatelskou podporou.
+
+(2) Poskytovatel odpovídá uživateli, že vedle ujednaných vlastností
+
+a) je digitální obsah vhodný k účelu, k němuž se digitální obsah tohoto druhu obvykle používá, i s ohledem na práva třetích osob, právní předpisy, technické normy nebo kodexy chování daného odvětví, není-li technických norem,
+
+b) digitální obsah rozsahem, jakostí a dalšími výkonnostními parametry, včetně funkčnosti, kompatibility, přístupnosti, kontinuity a bezpečnosti, odpovídá obvyklým vlastnostem digitálního obsahu téhož druhu, které může uživatel rozumně očekávat, i s ohledem na veřejná prohlášení učiněná poskytovatelem nebo jinou osobou v témže smluvním řetězci, zejména reklamou nebo označením,
+
+c) je digitální obsah poskytován s příslušenstvím a pokyny k použití, které může uživatel rozumně očekávat, a
+
+d) digitální obsah odpovídá zkušební verzi nebo náhledu, které poskytovatel zpřístupnil před uzavřením smlouvy.
+
+(3) Poskytovatel není vázán veřejným prohlášením podle odstavce 2 písm. b), prokáže-li, že si ho nebyl vědom nebo že bylo v době uzavření smlouvy upraveno alespoň srovnatelným způsobem, jakým bylo učiněno, anebo že na rozhodnutí o uzavření smlouvy nemohlo mít vliv.
+
+(4) Odstavec 2 se nepoužije v případě, že poskytovatel uživatele před uzavřením smlouvy zvlášť upozornil, že se některá vlastnost digitálního obsahu liší a uživatel s tím při uzavírání smlouvy výslovně souhlasil.
+
+###### § 2389j
+
+Poskytovatel odpovídá uživateli také za vadu způsobenou nesprávným propojením digitálního obsahu s digitálním prostředím uživatele, které bylo podle smlouvy provedeno poskytovatelem nebo na jeho odpovědnost. To platí i v případě, že propojení provedl uživatel a vada nastala v důsledku nedostatku v návodu poskytnutého poskytovatelem.
+
+###### § 2389k
+
+(1) Uživatel může vytknout vadu, která se u digitálního obsahu projeví nebo vyskytne za trvání závazku. Jde-li o jednorázové plnění, může vytknout vadu, která se na digitálním obsahu projeví v době dvou let od zpřístupnění.
+
+(2) Soud právo z vady přizná i v případě, že nebyla oznámena bez zbytečného odkladu poté, co ji mohl uživatel při dostatečné péči zjistit.
+
+###### § 2389l
+
+(1) Má-li digitální obsah vadu, může uživatel požadovat její odstranění, ledaže je to nemožné nebo nepřiměřeně nákladné; to se posoudí zejména s ohledem na význam vady a hodnotu, kterou by digitální obsah měl bez vady.
+
+(2) Poskytovatel odstraní vadu v přiměřené době po jejím vytknutí tak, aby nezpůsobil uživateli značné obtíže, přičemž se zohlední povaha digitálního obsahu a účel, pro který ho uživatel požadoval.
+
+###### § 2389m
+
+(1) Uživatel může požadovat přiměřenou slevu nebo odstoupit od smlouvy, pokud
+
+a) poskytovatel vadu neodstranil podle § 2389l nebo je z prohlášení poskytovatele nebo z okolností zjevné, že vada nebude odstraněna v přiměřené době nebo bez značných obtíží pro uživatele,
+
+b) se vada projeví i po odstranění, nebo
+
+c) je vada podstatným porušením smlouvy.
+
+(2) Přiměřená sleva se určí jako rozdíl mezi hodnotou digitálního obsahu bez vady a vadného digitálního obsahu, který byl uživateli poskytnut. Má-li být digitální obsah poskytován po určitou dobu, zohlední se doba, po kterou byl poskytován vadně; uživateli náleží sleva i v případě, že odstoupí od smlouvy.
+
+(3) Uživatel nemůže odstoupit od smlouvy, je-li vada digitálního obsahu jen nevýznamná; má se za to, že vada není nevýznamná.
+
+###### § 2389n
+
+(1) Odstoupí-li uživatel od smlouvy, poskytovatel se zdrží užívání obsahu odlišného od osobních údajů uživatele, který byl vytvořen uživatelem při užívání digitálního obsahu; to neplatí v případě, že
+
+a) je obsah bez tohoto digitálního obsahu nepoužitelný,
+
+b) se obsah vztahuje výlučně k činnosti uživatele při užívání digitálního obsahu,
+
+c) poskytovatel smísil obsah s jinými daty a může být oddělen jen při vynaložení nepřiměřeného úsilí, nebo
+
+d) byl vytvořen společně s jinými osobami, které mohou obsah nadále užívat.
+
+(2) S výjimkou případů podle odstavce 1 písm. a) až c) poskytovatel zpřístupní uživateli na jeho žádost obsah odlišný od jeho osobních údajů, který uživatel při užívání digitálního obsahu jeho prostřednictvím vytvořil nebo uchovával. Poskytovatel tak učiní bezplatně, v přiměřené době a v běžně používaném strojově čitelném formátu.
+
+(3) Odstoupí-li uživatel od smlouvy, poskytovatel může uživateli zabránit v dalším užívání digitálního obsahu, a to zejména tím, že mu digitální obsah nebo uživatelský účet znepřístupní.
+
+###### § 2389o
+
+(1) Odstoupí-li uživatel od smlouvy a byl-li mu v souvislosti s poskytováním digitálního obsahu odevzdán hmotný nosič, vydá jej poskytovateli na jeho žádost a náklady bez zbytečného odkladu. Poskytovatel může o vydání hmotného nosiče požádat do čtrnácti dnů od ukončení závazku.
+
+(2) Odstoupí-li uživatel od smlouvy, zdrží se užívání digitálního obsahu, včetně jeho poskytování třetí osobě.
+
+###### § 2389p
+
+Peněžité částky, které má poskytovatel z důvodu vadného plnění vydat uživateli, vrátí poskytovatel na vlastní náklady bez zbytečného odkladu, nejpozději však do čtrnácti dnů ode dne, kdy uživatel uplatnil u poskytovatele příslušné právo z vadného plnění. Použije přitom stejný způsob, jakým uživatel uhradil odměnu, ledaže uživatel výslovně svolí jinak a nevzniknou mu tím žádné náklady.
+
+###### § 2389q – Změna digitálního obsahu
+
+(1) Má-li být digitální obsah poskytován po určitou dobu a nejedná-li se o změnu nezbytnou pro zachování digitálního obsahu bez vad, poskytovatel může digitální obsah změnit,
+
+a) je-li to ujednáno ve smlouvě spolu se spravedlivým důvodem pro takovou změnu,
+
+b) nevzniknou-li uživateli změnou dodatečné náklady a
+
+c) oznámí-li uživateli změnu jasným a srozumitelným způsobem.
+
+(2) Zhoršuje-li změna podle odstavce 1 přístup uživatele k digitálnímu obsahu nebo jeho užívání nikoli jen nevýznamně, poskytovatel dále upozorní uživatele v přiměřené době před provedením změny v textové podobě na povahu změny, čas jejího provedení a na právo vypovědět závazek podle odstavce 3 nebo na možnost zachovat digitální obsah beze změny podle odstavce 4.
+
+(3) Uživatel může závazek bez postihu vypovědět, zhoršuje-li změna jeho přístup k digitálnímu obsahu nebo jeho užívání nikoli jen nevýznamně, a to do třiceti dnů ode dne, kdy byl o změně vyrozuměn nebo od okamžiku, kdy byl digitální obsah změněn, podle toho, co nastane později. Vypoví-li uživatel závazek, použijí se § 2389n až 2389p obdobně.
+
+(4) Odstavec 3 se nepoužije, umožní-li poskytovatel uživateli odmítnout změnu a ponechat si digitální obsah bez dodatečných nákladů v původní podobě, aniž by to bylo na úkor jeho poskytování bez vad.
+
+(5) Odstavce 1 až 4 se nepoužijí na digitální obsah, který je poskytován společně se službou přístupu k internetu podle nařízení Evropského parlamentu a Rady (EU) 2015/2120 nebo s interpersonální komunikační službou založenou na číslech.
+
+###### § 2389r
+
+Ustanovení § 2174b se použije obdobně v případě vady digitálního obsahu nebo prodlení s jeho zpřístupněním.
+
+###### § 2389s
+
+(1) Nepřihlíží se k ujednání, že se práva uživatele omezují nebo že zanikají, učiněnému předtím, než vytkl vadu digitálního obsahu nebo prodlení s jeho zpřístupněním anebo než byl vyrozuměn o jeho změně podle § 2389q.
+
+(2) Ustanovení § 2389d odst. 2 se nepoužije v případě, že poskytovatel před uzavřením smlouvy zvlášť upozornil uživatele, že aktualizace poskytovány nebudou a uživatel s tím při uzavírání smlouvy výslovně souhlasil.
+
+##### Pododdíl 3 – Společná ustanovení
+
+###### § 2389t
+
+Ustanovení o poskytování digitálního obsahu se použijí obdobně i na případy, kdy se poskytovatel zavazuje uživateli poskytovat službu, která uživateli umožňuje vytvářet, zpracovávat či uchovávat data v digitální podobě nebo k nim přistupovat, sdílet data v digitální podobě nahraná či vytvořená tímto nebo jiným uživatelem této služby anebo jakoukoli jinou interakci s těmito daty (služba digitálního obsahu).
+
+###### § 2389u
+
+(1) Ustanovení o poskytování digitálního obsahu se nepoužijí na smlouvu, jejímž předmětem je
+
+a) poskytování služby elektronických komunikací podle zákona upravujícího elektronické komunikace, s výjimkou interpersonální komunikační služby nezávislé na číslech,
+
+b) poskytování zdravotní péče,
+
+c) hra, sázka nebo los,
+
+d) finanční služba,
+
+e) poskytování počítačového programu s otevřeným zdrojovým kódem na základě svobodné licence, za kterou uživatel neplatí cenu a pokud osobní údaje poskytnuté uživatelem zpracovává poskytovatel výlučně za účelem zlepšení bezpečnosti, kompatibility nebo interoperability tohoto počítačového programu,
+
+f) poskytování digitálního obsahu, při němž je digitální obsah učiněn dostupným široké veřejnosti jinak než přenosem signálu jakožto součást představení nebo jiné akce, nebo
+
+g) poskytování informací, které jsou předmětem ochrany práva autorského, podle zákona upravujícího svobodný přístup k informacím.
+
+(2) Obsahuje-li smlouva, na jejímž základě je digitální obsah poskytován, také prvky smlouvy podle odstavce 1, použijí se ustanovení tohoto oddílu pouze na tu část závazku, která se týká poskytování digitálního obsahu.
+
+#### Oddíl 7 – Zápůjčka
 
 ###### § 2390 – Základní ustanovení
 
@@ -4066,7 +4428,7 @@ Přenechá-li zapůjčitel vydlužiteli zastupitelnou věc tak, aby ji užil pod
 
 Bylo-li ujednáno vrácení zápůjčky ve splátkách, může zapůjčitel od smlouvy odstoupit a požadovat splnění dluhu i s úroky při prodlení vydlužitele s vrácením více než dvou splátek nebo jedné splátky po dobu delší než tři měsíce.
 
-#### Oddíl 7 – Úvěr
+#### Oddíl 8 – Úvěr
 
 ###### § 2395 – Základní ustanovení
 
@@ -4766,7 +5128,9 @@ Obstarává-li se zájezd na základě několika smluv, použijí se ustanovení
 
 (1) Pořadatel nebo zprostředkovatel prodeje zájezdu sdělí zákazníkovi jasným, srozumitelným a zřetelným způsobem před tím, než učiní závaznou objednávku, nebo před uzavřením smlouvy údaje uvedené v zákoně upravujícím některé podmínky podnikání a výkon některých činností v oblasti cestovního ruchu.
 
-(2) Pokud pořadatel nebo zprostředkovatel prodeje zájezdu nesdělil zákazníkovi celkovou cenu zájezdu včetně daní, poplatků a jiných obdobných peněžitých plnění a veškerých případných dalších nákladů, není zákazník povinen tyto daně, poplatky, jiná obdobná peněžitá plnění a další náklady uhradit. To platí i v případě, že nelze tyto daně, poplatky, jiná obdobná peněžitá plnění a další náklady přiměřeným způsobem vyčíslit před uzavřením smlouvy, a v případě, že pořadatel nebo zprostředkovatel prodeje zájezdu nesdělil zákazníkovi druh dalších nákladů, jež mu mohou ještě vzniknout.
+(2) Údaje o obsahu závazku podle § 2527 a § 2528 odst. 1 písm. b) až d) a f), které pořadatel nebo zprostředkovatel zájezdu sdělil zákazníkovi podle odstavce 1, se stávají obsahem smlouvy; mohou být změněny jen výslovnou dohodou smluvních stran. Pořadatel nebo zprostředkovatel zájezdu sdělí zákazníkovi veškeré změny těchto údajů jasným, srozumitelným a zřetelným způsobem před uzavřením smlouvy.
+
+(3) Pokud pořadatel nebo zprostředkovatel prodeje zájezdu nesdělil zákazníkovi celkovou cenu zájezdu včetně daní, poplatků a jiných obdobných peněžitých plnění a veškerých případných dalších nákladů, není zákazník povinen tyto daně, poplatky, jiná obdobná peněžitá plnění a další náklady uhradit. To platí i v případě, že nelze tyto daně, poplatky, jiná obdobná peněžitá plnění a další náklady přiměřeným způsobem vyčíslit před uzavřením smlouvy, a v případě, že pořadatel nebo zprostředkovatel prodeje zájezdu nesdělil zákazníkovi druh dalších nákladů, jež mu mohou ještě vzniknout.
 
 **Potvrzení o zájezdu**
 
@@ -4780,7 +5144,7 @@ Obstarává-li se zájezd na základě několika smluv, použijí se ustanovení
 
 (4) Obsahují-li smlouva i potvrzení o zájezdu údaje, které se liší, může se zákazník dovolat toho, co je pro něho výhodnější.
 
-(5) U smluv uzavřených mimo obchodní prostory podle § 1828 musí být smlouva nebo potvrzení o zájezdu poskytnuto zákazníkovi na listině; na jiném trvalém nosiči jen, pokud s tím zákazník souhlasí.
+(5) U smluv uzavřených mimo obchodní prostory podle § 1828 musí být smlouva nebo potvrzení o zájezdu poskytnuto zákazníkovi na listině; v jiné textové podobě jen, pokud s tím zákazník souhlasí.
 
 ###### § 2526
 
@@ -4874,21 +5238,19 @@ b) daně, jakákoli dodatečná obdobná peněžitá plnění nebo úplaty z ces
 
 c) směnný kurs české koruny použitý pro stanovení ceny zájezdu.
 
-(3) Odešle-li pořadatel oznámení o zvýšení ceny zákazníkovi později než dvacátý první den před zahájením zájezdu, nemá zvýšení ceny právní účinky.
-
 ###### § 2530a
 
 (1) Pořadatel doručí oznámení o zvýšení ceny podle § 2530 odst. 2 v textové podobě zákazníkovi nejpozději dvacátý den před zahájením zájezdu. Oznámení musí být jasné a srozumitelné a musí obsahovat zdůvodnění zvýšení ceny a výpočet tohoto zvýšení. Doručí-li pořadatel oznámení o zvýšení ceny zákazníkovi později než dvacátý den před zahájením zájezdu, nemá zvýšení ceny právní účinky.
 
 (2) V případě snížení ceny zájezdu podle § 2530 odst. 1 má pořadatel právo na odečtení skutečných administrativních nákladů od částky, jež má být zákazníkovi vrácena. Na žádost zákazníka je pořadatel povinen tyto skutečné administrativní náklady doložit.
 
-###### § 2531 – Změna závazku ze smlouvy
+###### § 2531 – Jiné změny závazku ze smlouvy
 
 (1) Pořadatel může změnit závazek ze smlouvy,
 
 a) vyhradil-li si toto právo ve smlouvě,
 
-b) jde-li o nepodstatnou změnu a
+b) jde-li o nevýznamnou změnu a
 
 c) oznámí-li zákazníkovi v textové podobě jasným a srozumitelným způsobem údaje o změně.
 
@@ -4904,9 +5266,7 @@ c) důsledky pro zákazníka, neodstoupí-li včas od smlouvy, a
 
 d) údaje o případném náhradním zájezdu a jeho ceně.
 
-(4) Náležitosti zájezdu uvedené v § 2527 a § 2528 písm. b) až d) a f) mohou být měněny pouze s výslovným souhlasem zákazníka.
-
-(5) Jestliže se v důsledku změny závazku ze smlouvy v souladu s odstavcem 2 sníží jakost nebo náklady zájezdu, má zákazník právo na přiměřenou slevu.
+(4) Jestliže se v důsledku změny závazku ze smlouvy v souladu s odstavcem 2 sníží jakost nebo náklady zájezdu, má zákazník právo na přiměřenou slevu.
 
 ###### § 2532 – Postoupení smlouvy
 
@@ -4932,7 +5292,7 @@ b) doloží postupiteli náklady uvedené pod písmenem a).
 
 ###### § 2534
 
-Odstoupil-li zákazník od smlouvy podle § 2531 odst. 2, vrátí pořadatel bez zbytečného odkladu, nejpozději do 14 dnů od odstoupení od smlouvy, veškeré platby uhrazené zákazníkem nebo v jeho prospěch. Ustanovení § 2542 až 2544a, § 2913 odst. 2 a § 2918 o náhradě škody se použijí přiměřeně.
+Odstoupil-li zákazník od smlouvy podle § 2531 odst. 2, vrátí pořadatel bez zbytečného odkladu, nejpozději do 14 dnů po ukončení závazku ze smlouvy, veškeré platby uhrazené zákazníkem nebo v jeho prospěch. Ustanovení § 2542 až 2544a, § 2913 odst. 2 a § 2918 o náhradě škody se použijí přiměřeně.
 
 ###### § 2535
 
@@ -5062,11 +5422,7 @@ Zájezdem podle tohoto dílu není soubor služeb cestovního ruchu poskytnutý 
 
 ###### § 2549
 
-Ujednání ve smlouvě, která se odchylují od ustanovení tohoto dílu v neprospěch zákazníka, jsou neplatná.
-
-###### § 2549a
-
-K ujednáním omezujícím nebo vylučujícím zvláštní práva stanovená k ochraně zákazníka se nepřihlíží. To platí i v případě, že se zákazník vzdá zvláštního práva, které mu zákon poskytuje.
+K ujednáním odchylujícím se od ustanovení tohoto dílu v neprospěch zákazníka se nepřihlíží. To platí i v případě, že se zákazník vzdá práva.
 
 ### Díl 7 – Závazky ze smluv o přepravě
 
@@ -5472,9 +5828,7 @@ Soud nepřizná objednateli právo z vadného plnění, neoznámil-li objednatel
 
 ###### § 2619
 
-(1) Dal-li zhotovitel za jakost díla záruku, použijí se obdobně ustanovení o kupní smlouvě.
-
-(2) Záruční doba týkající se díla počíná běžet předáním díla.
+Dal-li zhotovitel za jakost díla záruku, záruční doba počíná běžet předáním díla.
 
 #### Oddíl 2 – Určení ceny podle rozpočtu
 
@@ -5532,9 +5886,11 @@ Objednatel nemá právo odmítnout převzetí stavby pro ojedinělé drobné vad
 
 ###### § 2629
 
-(1) Soud nepřizná právo ze skryté vady, které objednatel neoznámil bez zbytečného odkladu poté, co ji mohl při dostatečné péči zjistit, nejpozději však do pěti let od převzetí stavby, namítne-li druhá strana, že právo nebylo uplatněno včas. Totéž platí o skryté vadě projektové dokumentace a o jiných obdobných plněních.
+(1) Soud nepřizná právo ze skryté vady, kterou objednatel nevytkl bez zbytečného odkladu poté, co ji mohl při dostatečné péči zjistit, nejpozději však do pěti let od převzetí stavby, namítne-li druhá strana, že vada nebyla vytknuta včas. Totéž platí o skryté vadě projektové dokumentace a o jiných obdobných plněních.
 
-(2) Prováděcí právní předpis může v odůvodněných případech stanovit zkrácení doby uvedené v odstavci 1 pro některé části stavby až na dva roky. Ujednají-li strany zkrácení této doby, nepřihlíží se k tomu, je-li objednatel slabší stranou.
+(2) Prováděcí právní předpis může v odůvodněných případech stanovit zkrácení lhůty uvedené v odstavci 1 pro některé části stavby až na dva roky. Ujednají-li strany zkrácení této lhůty, nepřihlíží se k tomu, je-li objednatel slabší stranou.
+
+(3) Je-li objednatelem spotřebitel a projeví-li se vada v průběhu dvou let od převzetí, má se za to, že stavba byla vadná již při převzetí, ledaže to povaha vady vylučuje. Tato doba neběží po dobu, po kterou objednatel nemůže stavbu užívat, v případě, že vadu vytkl oprávněně.
 
 ###### § 2630
 
