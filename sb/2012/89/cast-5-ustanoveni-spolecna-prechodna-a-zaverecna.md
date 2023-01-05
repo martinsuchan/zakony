@@ -6,7 +6,7 @@
 
 ###### § 3015
 
-Tento zákon zapracovává příslušné právní předpisy Evropské unie<sup>1)</sup>.
+Tento zákon zapracovává příslušné předpisy Evropské unie<sup>1)</sup>.
 
 ###### § 3016
 
