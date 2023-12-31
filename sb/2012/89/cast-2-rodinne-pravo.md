@@ -48,7 +48,11 @@ c) příjmení jednoho z nich bude jejich příjmením společným, a ten, jeho�
 
 (1) Ponechají-li si snoubenci svá dosavadní příjmení, prohlásí při sňatečném obřadu také, které z jejich příjmení bude příjmením jejich společných dětí.
 
-(2) Ponechali-li si manželé svá dosavadní příjmení, mohou i později učinit prohlášení orgánu veřejné moci, že se dohodli na společném příjmení jednoho z nich.
+(2) Ponechali-li si manželé svá dosavadní příjmení, mohou i později učinit prohlášení orgánu veřejné moci, že se dohodli na společném příjmení jednoho z nich nebo na příjmení podle § 660 písm. c).
+
+(3) Mají-li manželé příjmení podle § 660 písm. c), mohou i později učinit prohlášení orgánu veřejné moci, že jeden z nich od připojovaného příjmení upouští.
+
+(4) Mají-li manželé společné příjmení, mohou i později učinit prohlášení orgánu veřejné moci, že jeden z nich bude ke společnému příjmení na druhém místě připojovat příjmení, které měl před uzavřením manželství.
 
 ###### § 662
 
@@ -790,9 +794,9 @@ Matkou dítěte je žena, která je porodila.
 
 ###### § 777
 
-(1) Narodí-li se dítě v době mezi zahájením řízení o rozvodu manželství a třístým dnem po rozvodu manželství, a manžel, popřípadě bývalý manžel matky prohlásí, že není otcem dítěte, zatímco jiný muž prohlásí, že je otcem dítěte, má se za to, že otcem je tento muž, připojí-li se matka k oběma prohlášením.
+(1) Narodí-li se dítě v době mezi zahájením řízení o rozvodu manželství a třístým dnem po rozvodu manželství, a manžel, popřípadě bývalý manžel matky prohlásí, že není otcem dítěte, zatímco jiný muž prohlásí, že je otcem dítěte, má se za to, že otcem je tento muž, připojí-li se matka k oběma prohlášením. Takto lze určit otcovství i k dítěti ještě nenarozenému, je-li již počato.
 
-(2) Prohlášení manžela matky dítěte, popřípadě jejího bývalého manžela, muže, který tvrdí, že je otcem dítěte, a matky dítěte se činí v řízení před soudem, zahájeném na návrh některého z nich; návrh lze podat nejpozději do uplynutí jednoho roku od narození dítěte.
+(2) Prohlášení manžela matky dítěte, popřípadě jejího bývalého manžela, muže, který tvrdí, že je otcem dítěte, a matky dítěte se činí v řízení před soudem, zahájeném na návrh některého z nich, před matričním úřadem nebo před zastupitelským úřadem České republiky; návrh lze podat nebo prohlášení učinit nejpozději do uplynutí jednoho roku od narození dítěte.
 
 (3) K určení otcovství k dítěti podle odstavců 1 a 2 nemůže dojít dříve, dokud nenabude právní moci rozhodnutí o rozvodu manželství.
 
@@ -800,7 +804,7 @@ Matkou dítěte je žena, která je porodila.
 
 ###### § 778
 
-Narodí-li se dítě, které je počato umělým oplodněním, ženě neprovdané, má se za to, že otcem dítěte je muž, který dal k umělému oplodnění souhlas.
+Narodí-li se dítě, které je počato umělým oplodněním, ženě neprovdané, má se za to, že otcem dítěte je muž, který dal k umělému oplodnění souhlas; to platí i tehdy, narodí-li se dítě v době od zániku manželství nebo jeho prohlášení za neplatné do uplynutí třístého dne poté.
 
 ###### § 779
 
@@ -1118,7 +1122,7 @@ Podá-li osoba, která tvrdí, že je blízkým příbuzným osvojovaného dít�
 
 (1) Osvojením zaniká příbuzenský poměr mezi osvojencem a původní rodinou, jakož i práva a povinnosti z tohoto poměru vyplývající. Zanikají také práva a povinnosti opatrovníka, popřípadě poručníka, který byl jmenován, aby za rodiče tato práva a povinnosti vykonával.
 
-(2) Je-li osvojitel manželem jednoho z rodičů osvojence, nedotýká se osvojení příbuzenského poměru mezi osvojencem a tímto rodičem i jeho příbuznými, ani práv a povinností vyplývajících z tohoto poměru.
+(2) Je-li osvojitel manželem jednoho z rodičů osvojence nebo pozůstalým manželem po rodiči nebo osvojiteli, nedotýká se osvojení příbuzenského poměru mezi osvojencem a tímto rodičem i jeho příbuznými, ani práv a povinností vyplývajících z tohoto poměru.
 
 ###### § 834
 
@@ -1126,9 +1130,9 @@ Bylo-li osvojeno dítě, které je rodičem, vztahují se účinky osvojení i n
 
 ###### § 835
 
-(1) Osvojenec má příjmení osvojitele; společný osvojenec manželů má příjmení, které bylo určeno pro jejich děti při uzavření manželství.
+(1) Osvojenec mladší 12 let má příjmení osvojitele; společný osvojenec manželů má příjmení podle § 860.
 
-(2) Nesouhlasí-li osvojenec, který má právo vyslovit se ke svému příjmení, se změnou svého příjmení, rozhodne soud, že osvojenec bude ke svému příjmení připojovat příjmení osvojitele. Má-li osvojenec připojované příjmení, lze osvojitelovo příjmení připojit jen k prvnímu příjmení osvojence; má-li osvojitel připojované příjmení, lze k osvojencovu příjmení připojit jen první příjmení osvojitele.
+(2) Dovršil-li osvojenec 12 let, může osvojitel s jeho souhlasem před matričním úřadem prohlásit, že osvojenec bude mít příjmení osvojitele, popřípadě příjmení podle § 860, jde-li o společného osvojence, nebo prohlásit, že osvojenec bude osvojitelovo příjmení připojovat ke svému příjmení. Má-li osvojenec připojované příjmení, lze osvojitelovo příjmení připojit jen k prvnímu příjmení osvojence; má-li osvojitel připojované příjmení, lze k osvojencovu příjmení připojit jen první příjmení osvojitele.
 
 ###### § 836
 
@@ -1166,7 +1170,7 @@ Jakmile osvojenec nabude svéprávnosti, vznikne mu právo seznámit se s obsahe
 
 ###### § 842
 
-Osvojenec bude mít po zrušení osvojení příjmení, které měl před osvojením, ledaže prohlásí, že si stávající příjmení ponechá.
+Osvojenec bude mít po zrušení osvojení příjmení, které měl před osvojením, ledaže osvojenec, který dovršil 12 let, prohlásí před matričním úřadem, že si stávající příjmení ponechá.
 
 ###### § 843 – Opětovné osvojení osvojence
 
@@ -1234,9 +1238,9 @@ d) osvojitel hodlá osvojit dítě svého manžela.
 
 (1) Osvojení zletilého nemá vliv na jeho příjmení.
 
-(2) Souhlasí-li s tím osvojitel, může osvojenec připojit osvojitelovo příjmení k svému příjmení; trvá-li manželství osvojitele a mají-li manželé společné příjmení, vyžaduje se souhlas i druhého manžela.
+(2) Souhlasí-li s tím osvojitel, může osvojenec před matričním úřadem prohlásit, že bude mít jeho příjmení, popřípadě příjmení podle § 860, jde-li o společného osvojence, nebo prohlásit, že bude osvojitelovo příjmení připojovat k svému příjmení; trvá-li manželství osvojitele a mají-li manželé společné příjmení, vyžaduje se souhlas i druhého manžela.
 
-(3) Trvá-li manželství osvojence a mají-li manželé společné příjmení, může osvojenec připojit osvojitelovo příjmení k svému příjmení jen se souhlasem svého manžela.
+(3) Trvá-li manželství osvojence a mají-li manželé společné příjmení, může osvojenec připojit osvojitelovo příjmení k svému příjmení nebo změnit příjmení na osvojitelovo, popřípadě na příjmení podle § 860, jde-li o společného osvojence, jen se souhlasem svého manžela.
 
 ###### § 852
 
@@ -1286,13 +1290,17 @@ Vyživovací povinnost a právo na výživné nejsou součástí rodičovské od
 
 ###### § 860
 
-(1) Dítě má příjmení určené při uzavření manželství svých rodičů pro společné děti manželů.
+(1) Dítě má společné příjmení rodičů nebo příjmení jednoho z nich určené pro společné děti manželů.
 
 (2) Nemá-li dítě příjmení podle odstavce 1, zvolí rodiče pro dítě příjmení jednoho z nich; jinak jeho příjmení určí soud. Totéž platí o osobním jménu dítěte.
 
+(3) Došlo-li ke změně společného příjmení manželů nebo příjmení jednoho z nich určeného pro jejich společné děti, vztahuje se tato změna i na příjmení jejich dříve narozeného dítěte. Dovršilo-li však toto dítě 12 let, je tato změna jeho příjmení možná prohlášením rodičů před matričním úřadem se souhlasem dítěte.
+
 ###### § 861
 
-Je-li znám jen jeden z rodičů, má dítě jeho příjmení. Tento rodič také určí osobní jméno dítěte; jinak je určí soud.
+(1) Je-li znám jen jeden z rodičů, má dítě jeho příjmení. Tento rodič také určí osobní jméno dítěte; jinak je určí soud.
+
+(2) Došlo-li k popření rodičovství, bude mít dítě příjmení jediného rodiče. Dovršilo-li však toto dítě 12 let, je tato změna jeho příjmení možná prohlášením dítěte nebo rodiče před matričním úřadem se souhlasem dítěte.
 
 ###### § 862
 
@@ -1302,9 +1310,9 @@ Je-li znám jen jeden z rodičů, má dítě jeho příjmení. Tento rodič tak�
 
 ###### § 863
 
-(1) Ke změně příjmení dítěte podle § 862 je třeba vyjádření dítěte za stejných podmínek jako v jiných záležitostech týkajících se dítěte; je-li dítě starší patnácti let, je třeba, aby se změnou svého příjmení souhlasilo.
+(1) Ke změně osobního jména nebo příjmení dítěte je třeba vyjádření dítěte za stejných podmínek jako v jiných záležitostech, které se ho týkají. Dovršilo-li dítě 12 let, je třeba, aby se změnou souhlasilo.
 
-(2) Ustanovení § 862 nelze použít, dosáhlo-li dítě zletilosti.
+(2) Změna osobního jména nebo příjmení prohlášením rodiče není možná, dosáhlo-li dítě zletilosti.
 
 ###### § 864
 
