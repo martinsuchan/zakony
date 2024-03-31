@@ -6628,7 +6628,7 @@ Pro závazky z odvážných smluv se nepoužijí ustanovení o změně okolnost�
 
 ###### § 2760
 
-Pojistitel sdělí před uzavřením smlouvy zájemci o pojištění údaje, jejichž rozsah a způsob předání stanoví jiný zákon upravující pojišťovnictví. To platí i o skutečnostech, k jejichž změně dojde za trvání pojištění.
+Pojistitel sdělí před uzavřením smlouvy zájemci o pojištění údaje, jejichž rozsah a způsob předání stanoví jiný zákon. To platí i o skutečnostech, k jejichž změně dojde za trvání pojištění.
 
 **Pojistný zájem**
 
@@ -6646,7 +6646,7 @@ Pojistný zájem je oprávněná potřeba ochrany před následky pojistné udá
 
 ###### § 2763
 
-Při pojištění majetku může být pojištěn i budoucí pojistný zájem. Byla-li smlouva uzavřena se zřetelem k budoucímu podnikání nebo jinému budoucímu zájmu, který nevznikne, není pojistník povinen platit pojistné; pojistitel má však právo na přiměřenou odměnu, pokud to bylo ujednáno.
+Pojištěn může být i budoucí pojistný zájem. Byla-li smlouva uzavřena se zřetelem k budoucímu podnikání nebo jinému budoucímu zájmu, který nevznikne, není pojistník povinen platit pojistné; pojistitel má však právo na přiměřenou odměnu, pokud to bylo ujednáno.
 
 ###### § 2764
 
@@ -6662,9 +6662,9 @@ Zanikne-li pojistný zájem za trvání pojištění, zanikne i pojištění; po
 
 Osoba, na jejíž život, zdraví, majetek nebo odpovědnost nebo jinou hodnotu pojistného zájmu se pojištění vztahuje, je pojištěným.
 
-###### § 2767 – Pojištění cizího pojistného nebezpečí
+###### § 2767 – Pojištění cizí hodnoty pojistného zájmu
 
-(1) Uzavře-li pojistník ve vlastní prospěch smlouvu vztahující se na pojistné nebezpečí jako možnou příčinu vzniku pojistné události u třetí osoby, může uplatnit právo na pojistné plnění, pokud prokáže, že třetí osobu s obsahem smlouvy seznámil a že ta, vědoma si, že právo na pojistné plnění nenabude, souhlasí, aby pojistník pojistné plnění přijal. Má-li být pojištěným potomek pojistníka, který není plně svéprávný, nevyžaduje se zvláštní souhlas, pokud je pojistník sám zákonným zástupcem pojištěného a nejedná se o pojištění majetku.
+(1) Uzavře-li pojistník ve vlastní prospěch smlouvu vztahující se k hodnotě pojistného zájmu třetí osoby, může uplatnit právo na pojistné plnění, pokud prokáže, že třetí osobu s obsahem smlouvy seznámil a že ta, vědoma si, že právo na pojistné plnění nenabude, souhlasí, aby pojistník pojistné plnění přijal. Má-li být pojištěným potomek pojistníka, který není plně svéprávný, nevyžaduje se zvláštní souhlas, pokud je pojistník sám zákonným zástupcem pojištěného a nejedná se o pojištění majetku.
 
 (2) Vyžaduje-li se souhlas pojištěného, popřípadě jeho zákonného zástupce, a neprokáže-li pojistník souhlas v ujednané době, jinak do tří měsíců ode dne uzavření smlouvy, zaniká pojištění uplynutím této doby. Nastane-li v této době pojistná událost, aniž byl souhlas udělen, nabývá právo na pojistné plnění pojištěný; je-li pojistnou událostí smrt pojištěného, nabývají toto právo osoby uvedené v § 2831.
 
@@ -6676,7 +6676,7 @@ Osoba, na jejíž život, zdraví, majetek nebo odpovědnost nebo jinou hodnotu 
 
 (1) Je-li smlouva uzavřena ve prospěch třetí osoby, může s ní tato osoba projevit souhlas i dodatečně při uplatnění práva na pojistné plnění. Třetí osoba má na pojistné plnění právo, dal-li pojištěný, popřípadě jeho zákonný zástupce třetí osobě souhlas k přijetí pojistného plnění poté, co byl seznámen s obsahem smlouvy.
 
-(2) Je-li ve prospěch třetí osoby pojištěno cizí pojistné nebezpečí, použije se § 2767 obdobně.
+(2) Je-li ve prospěch třetí osoby pojištěna cizí hodnota pojistného zájmu, použije se § 2767 obdobně.
 
 ###### § 2769 – Rovné zacházení
 
@@ -6780,7 +6780,7 @@ Pojistitel má právo odstoupit od smlouvy nebo vypovědět povinné pojištěn�
 
 (1) Pojistitel má právo na pojistné za dobu trvání pojištění.
 
-(2) Zanikne-li pojištění v důsledku pojistné události, náleží pojistiteli pojistné do konce pojistného období, v němž pojistná událost nastala; v takovém případě náleží pojistiteli jednorázové pojištění celé.
+(2) Zanikne-li pojištění v důsledku pojistné události, náleží pojistiteli pojistné do konce pojistného období, v němž pojistná událost nastala; v takovém případě náleží pojistiteli jednorázové pojistné celé.
 
 ###### § 2783
 
@@ -6802,7 +6802,7 @@ Pojistitel je povinen přijmout splatné pojistné a jiné splatné pohledávky 
 
 ###### § 2786
 
-(1) Upraví-li pojistitel výši pojistného, sdělí ji pojistníkovi nejpozději dva měsíce přede dnem splatnosti pojistného za pojistné období, ve kterém se má výše pojistného změnit.
+(1) Upraví-li pojistitel výši pojistného, sdělí ji pojistníkovi nejpozději dva měsíce přede dnem splatnosti pojistného za pojistné období, ve kterém se má výše pojistného změnit, a současně ho upozorní na možnost změnu odmítnout a závazek z tohoto důvodu ukončit.
 
 (2) Nesouhlasí-li pojistník se změnou, může nesouhlas projevit do jednoho měsíce ode dne, kdy se o ní dozvěděl; v tom případě pojištění zanikne uplynutím pojistného období, na které bylo pojistné zaplaceno. Neupozornil-li však pojistitel na tento následek pojistníka ve sdělení podle odstavce 1, trvá pojištění nadále a výše pojistného se při nesouhlasu pojistníka nezmění.
 
@@ -6828,9 +6828,9 @@ Pojistitel má právo odečíst od pojistného plnění splatné pohledávky poj
 
 (1) Změní-li se okolnosti, které byly uvedeny ve smlouvě nebo na které se pojistitel tázal (§ 2788), tak podstatně, že zvyšují pravděpodobnost vzniku pojistné události z výslovně ujednaného pojistného nebezpečí, zvýší se pojistné riziko.
 
-(2) Pojistník nesmí bez pojistitelova souhlasu učinit nic, co zvyšuje pojistné nebezpečí, ani to třetí osobě dovolit; zjistí-li až dodatečně, že bez pojistitelova souhlasu dopustil, že se pojistné nebezpečí zvýšilo, pojistiteli to bez zbytečného odkladu oznámí. Zvýší-li se pojistné nebezpečí nezávisle na pojistníkově vůli, oznámí to pojistník pojistiteli bez zbytečného odkladu poté, co se o tom dozvěděl.
+(2) Pojistník nesmí bez pojistitelova souhlasu učinit nic, co zvyšuje pojistné riziko, ani to třetí osobě dovolit; zjistí-li až dodatečně, že bez pojistitelova souhlasu dopustil, že se pojistné riziko zvýšilo, pojistiteli to bez zbytečného odkladu oznámí. Zvýší-li se pojistné riziko nezávisle na pojistníkově vůli, oznámí to pojistník pojistiteli bez zbytečného odkladu poté, co se o tom dozvěděl.
 
-(3) Je-li pojištěno cizí pojistné riziko, má povinnosti stanovené v odstavci 2 pojištěný.
+(3) Je-li pojištěna cizí hodnota pojistného zájmu, má povinnosti stanovené v odstavci 2 pojištěný.
 
 ###### § 2791
 
@@ -6868,7 +6868,7 @@ Sníží-li se podstatně pojistné riziko v pojistné době, vzniká pojistitel
 
 ###### § 2797
 
-(1) Pojistitel zahájí bez zbytečného odkladu po oznámení podle § 2796 šetření nutné ke zjištění existence a rozsahu jeho povinnosti plnit. Šetření je skončeno sdělením jeho výsledků osobě, která uplatnila právo na pojistné plnění; na žádost této osoby jí pojistitel v písemné formě zdůvodní výši pojistného plnění, popřípadě důvod jeho zamítnutí.
+(1) Pojistitel zahájí bez zbytečného odkladu po oznámení podle § 2796 šetření nutné ke zjištění existence a rozsahu jeho povinnosti plnit. Šetření je skončeno sdělením jeho výsledků osobě, která uplatnila právo na pojistné plnění; pojistitel této osobě v textové podobě zdůvodní výši pojistného plnění, popřípadě důvod jeho zamítnutí.
 
 (2) Obsahuje-li oznámení vědomě nepravdivé nebo hrubě zkreslené podstatné údaje týkající se rozsahu oznámené události, anebo zamlčí-li se v něm vědomě údaje týkající se této události, má pojistitel právo na náhradu nákladů účelně vynaložených na šetření skutečností, o nichž mu byly tyto údaje sděleny nebo zamlčeny. Má se za to, že pojistitel vynaložil náklady v prokázané výši účelně.
 
@@ -6878,7 +6878,7 @@ Sníží-li se podstatně pojistné riziko v pojistné době, vzniká pojistitel
 
 (1) Není-li splatnost pojistného plnění ujednána, je splatné do patnácti dnů ode dne skončení šetření.
 
-(2) Nelze-li ukončit šetření nutná k zjištění pojistné události, rozsahu pojistného plnění nebo k zjištění osoby oprávněné přijmout pojistné plnění do tří měsíců ode dne oznámení, pojistitel oznamovateli sdělí, proč nelze šetření ukončit; požádá-li o to oznamovatel, sdělí mu pojistitel důvody v písemné formě. Pojistitel poskytne osobě, která uplatňuje právo na pojistné plnění, na její žádost na pojistné plnění přiměřenou zálohu; to neplatí, je-li rozumný důvod poskytnutí zálohy odepřít.
+(2) Nelze-li ukončit šetření nutná k zjištění pojistné události, rozsahu pojistného plnění nebo k zjištění osoby oprávněné přijmout pojistné plnění do tří měsíců ode dne oznámení, pojistitel oznamovateli v textové podobě sdělí, proč nelze šetření ukončit. Pojistitel poskytne osobě, která uplatňuje právo na pojistné plnění, na její žádost na pojistné plnění přiměřenou zálohu; to neplatí, je-li rozumný důvod poskytnutí zálohy odepřít.
 
 (3) Porušil-li pojistitel povinnost podle odstavce 2 z příčin na své straně, je v prodlení; k opačnému ujednání se nepřihlíží.
 
@@ -6890,7 +6890,7 @@ Způsobila-li úmyslně pojistnou událost buď osoba, která uplatňuje právo 
 
 (1) Bylo-li v důsledku porušení povinnosti pojistníka nebo pojištěného při jednání o uzavření smlouvy nebo o její změně ujednáno nižší pojistné, má pojistitel právo pojistné plnění snížit o takovou část, jaký je poměr pojistného, které obdržel, k pojistnému, které měl obdržet.
 
-(2) Mělo-li porušení povinnosti pojistníka, pojištěného nebo jiné osoby, která má na pojistné plnění právo, podstatný vliv na vznik pojistné události, její průběh, na zvětšení rozsahu jejích následků nebo na zjištění či určení výše pojistného plnění, má pojistitel právo snížit pojistné plnění úměrně k tomu, jaký vliv mělo toto porušení na rozsah pojistitelovy povinnosti plnit.
+(2) Mělo-li porušení povinnosti pojistníka, pojištěného nebo oprávněné osoby, podstatný vliv na vznik pojistné události, její průběh, na zvětšení rozsahu jejích následků nebo na zjištění či určení výše pojistného plnění, má pojistitel právo snížit pojistné plnění úměrně k tomu, jaký vliv mělo toto porušení na rozsah pojistitelovy povinnosti plnit.
 
 ###### § 2801 – Přerušení pojištění
 
@@ -6940,9 +6940,9 @@ Je-li pojištění ujednáno s běžným pojistným, zaniká pojištění na zá
 
 ###### § 2808
 
-(1) Porušil-li pojistník nebo pojištěný úmyslně nebo z nedbalosti povinnost stanovenou v § 2788, má pojistitel právo od smlouvy odstoupit, prokáže-li, že by po pravdivém a úplném zodpovězení dotazů smlouvu neuzavřel. Pojistník má právo od smlouvy odstoupit, porušil-li pojistitel povinnost stanovenou v § 2789. Právo odstoupit od smlouvy zaniká, nevyužije-li je strana do dvou měsíců ode dne, kdy zjistila nebo musela zjistit porušení povinnosti stanovené v § 2788.
+(1) Porušil-li pojistník nebo pojištěný úmyslně nebo z nedbalosti povinnost stanovenou v § 2788, má pojistitel právo od smlouvy odstoupit, prokáže-li, že by po pravdivém a úplném zodpovězení dotazů smlouvu neuzavřel. Pojistník má právo od smlouvy odstoupit, porušil-li pojistitel povinnost stanovenou v § 2789. Právo odstoupit od smlouvy zaniká, nevyužije-li je strana do dvou měsíců ode dne, kdy zjistila nebo musela zjistit porušení povinnosti stanovené v § 2788 nebo v § 2789.
 
-(2) Odstoupí-li pojistník od smlouvy, nahradí mu pojistitel do jednoho měsíce ode dne, kdy se odstoupení stane účinným, zaplacené pojistné snížené o to, co již případně z pojištění plnil; odstoupil-li od smlouvy pojistitel, má právo započíst si i náklady spojené se vznikem a správou pojištění. Odstoupí-li pojistitel od smlouvy a získal-li již pojistník, pojištěný nebo jiná osoba pojistné plnění, nahradí v téže lhůtě pojistiteli to, co ze zaplaceného pojistného plnění přesahuje zaplacené pojistné.
+(2) Odstoupí-li pojistník od smlouvy, nahradí mu pojistitel do jednoho měsíce ode dne, kdy se odstoupení stane účinným, zaplacené pojistné snížené o to, co již případně z pojištění plnil; odstoupil-li od smlouvy pojistitel, má právo započíst si i náklady spojené se vznikem a správou pojištění. Odstoupí-li pojistitel od smlouvy a získal-li již pojistník, pojištěný nebo jiná oprávněná osoba pojistné plnění, nahradí v téže lhůtě pojistiteli to, co ze zaplaceného pojistného plnění přesahuje zaplacené pojistné.
 
 (3) Byla-li smlouva uzavřena formou obchodu na dálku, má pojistník právo bez udání důvodu odstoupit od smlouvy ve lhůtě čtrnácti dnů ode dne jejího uzavření nebo ode dne, kdy mu byly sděleny pojistné podmínky, pokud k tomuto sdělení dojde na jeho žádost po uzavření smlouvy. Jedná-li se o pojištění spadající do odvětví životních pojištění podle jiného zákona, je pojistník oprávněn odstoupit od smlouvy ve lhůtě třiceti dnů ode dne, kdy obdržel sdělení o uzavření obchodu na dálku, nebo ode dne, kdy mu byly sděleny pojistné podmínky, pokud k tomuto sdělení dojde na jeho žádost po uzavření smlouvy; to platí i v případě, kdy byla smlouva uzavřena jinak než formou obchodu na dálku.
 
@@ -6972,7 +6972,7 @@ Při škodovém pojištění poskytne pojistitel pojistné plnění, které v uj
 
 ###### § 2812 – Změna vlastnictví pojištěného majetku
 
-Nebylo-li výslovně ujednáno, že pojištění změnou vlastnictví nebo spoluvlastnictví pojištěného majetku nezaniká, zanikne pojištění dnem oznámení této změny pojistiteli.
+Nebylo-li výslovně ujednáno, že pojištění změnou vlastnictví nebo spoluvlastnictví pojištěného majetku nezaniká, zanikne pojištění dnem oznámení této změny pojistiteli. Ustanovení § 2765 se v takovém případě nepoužije.
 
 **Hranice pojistného plnění**
 
@@ -7006,7 +7006,7 @@ c) vícenásobné pojištění, přesahuje-li souhrn pojistných částek pojist
 
 (1) Je-li ujednáno soupojištění, vedoucí pojistitel určený ve smlouvě stanoví pojistné podmínky a výši pojistného, spravuje soupojištění, přejímá oznámení o pojistné události a vede šetření nezbytná ke zjištění rozsahu povinnosti pojistitelů poskytnout pojistné plnění; v tomto rozsahu jedná jménem ostatních pojistitelů. Není-li ujednán způsob příjmů pojistného, přijímá vedoucí pojistitel i pojistné.
 
-(2) V rámci soupojištění lze smlouvu uzavřít i mezi pojistníkem a více pojistiteli, kteří si ujednali společný postup při pojištění určitých pojistných nebezpečí, a to jménem a na účet všech pojistitelů, a určili vedoucího pojistitele, popřípadě pověřili plněním jeho povinností společný orgán vytvořený k tomuto účelu, anebo pojišťovacího zprostředkovatele kvalifikovaného podle jiného zákona pro vyšší stupeň odborné způsobilosti.
+(2) V rámci soupojištění lze smlouvu uzavřít i mezi pojistníkem a více pojistiteli, kteří si ujednali společný postup při pojištění určitých pojistných nebezpečí, a to jménem a na účet všech pojistitelů, a určili vedoucího pojistitele, popřípadě pověřili plněním jeho povinností společný orgán vytvořený k tomuto účelu, anebo pojišťovacího zprostředkovatele.
 
 (3) Právo na pojistné plnění se uplatňuje vůči vedoucímu pojistiteli. Pojistitelé se mezi sebou vzájemně vypořádají podle svých podílů; nebyly-li podíly ujednány, platí, že jsou stejné.
 
@@ -7021,6 +7021,8 @@ c) vícenásobné pojištění, přesahuje-li souhrn pojistných částek pojist
 (2) Pojistitel, jemuž byla jako prvnímu oznámena pojistná událost, poskytne pojistné plnění do výše pojistné částky nebo limitu pojistného plnění ujednaného ve smlouvě, kterou je vázán, a oznámí to bez zbytečného odkladu ostatním pojistitelům, o nichž se dozvěděl. Tím není dotčeno právo oprávněné osoby požadovat pojistné plnění až do výše vyrovnání úbytku majetku na ostatních pojistitelích, pokud pojistná částka nebo limit pojistného plnění ujednaný ve smlouvě s prvním pojistitelem nepostačuje k vyrovnání celého úbytku majetku vzniklého v důsledku pojistné události.
 
 (3) Pojistitelé se vypořádají v poměru, v jakém jsou k sobě pojistné částky nebo limity pojistného plnění ujednané ve smlouvách, kterými jsou vázáni, s přihlédnutím k pojistnému plnění poskytnutému podle odstavce 2 věty druhé.
+
+(4) Nastala-li pojistná událost, nepřihlíží se pro potřeby vypořádání pojistitelů podle odstavce 3 k případnému následnému zániku nebo následné změně některého z vícenásobných pojištění.
 
 ###### § 2819 – Zachraňovací náklady
 
@@ -7210,7 +7212,7 @@ Není-li při pojištění majetku ujednána pojistná hodnota, představuje poj
 
 ###### § 2851
 
-(1) Byl-li majetek pojistnou událostí poškozen nebo zničen, zdrží se osoba, která má právo na pojistné plnění, oprav poškozeného majetku nebo odstraňování zbytků zničeného majetku, dokud s tím pojistitel neprojeví souhlas. Byla-li ujednána doba, do jejíhož uplynutí se má pojistitel vyjádřit, zaniká tato povinnost nejpozději uplynutím této doby; nebyla-li ujednána, zaniká tato povinnost, nevyjádří-li se pojistitel v době přiměřené okolnostem případu.
+(1) Byl-li majetek pojistnou událostí poškozen nebo zničen, zdrží se oprávněná osoba oprav poškozeného majetku nebo odstraňování zbytků zničeného majetku, dokud s tím pojistitel neprojeví souhlas. Byla-li ujednána doba, do jejíhož uplynutí se má pojistitel vyjádřit, zaniká tato povinnost nejpozději uplynutím této doby; nebyla-li ujednána, zaniká tato povinnost, nevyjádří-li se pojistitel v době přiměřené okolnostem případu.
 
 (2) Odstavec 1 se nepoužije, je-li potřebné začít s opravou majetku nebo s odstraňováním jeho zbytků dříve z důvodu bezpečnosti, ochrany zdraví nebo životního prostředí nebo z jiného závažného důvodu.
 
@@ -7232,7 +7234,7 @@ b) věc byla poškozena do té míry, že jako taková zanikla, nebo ji lze opra
 
 ###### § 2854 – Podpojištění
 
-Je-li pojistná částka v době pojistné události nižší než pojistná hodnota pojištěného majetku, sníží pojistitel pojistné plnění ve stejném poměru, v jakém je výše pojistné částky ke skutečné výši pojistné hodnoty pojištěného majetku; to neplatí, ujednají-li strany, že pojistné plnění sníženo nebude.
+Je-li pojistná částka v době pojistné události nižší než pojistná hodnota pojištěného majetku, použije se pro určení výše pojistného plnění částka odpovídající výši škody snížená v poměru, v jakém je v době vzniku pojistné události pojistná částka k pojistné hodnotě pojištěného majetku; to neplatí, ujednají-li strany, že pojistné plnění sníženo nebude.
 
 ###### § 2855 – Zvláštní ustanovení
 
@@ -7316,7 +7318,7 @@ Pojistitel má právo zjišťovat při šetření škodné události údaje o zd
 
 ###### § 2867
 
-Souvisí-li pojištění s vlastnickým právem a nebylo-li výslovně ujednáno, že pojištění změnou vlastnictví nebo spoluvlastnictví nezaniká, zanikne pojištění dnem oznámení této změny pojistiteli.
+Souvisí-li pojištění s vlastnickým právem a nebylo-li výslovně ujednáno, že pojištění změnou vlastnictví nebo spoluvlastnictví nezaniká, zanikne pojištění dnem oznámení této změny pojistiteli. Ustanovení § 2765 se v takovém případě nepoužije.
 
 ##### Pododdíl 11 – Pojištění úvěru nebo záruky
 
