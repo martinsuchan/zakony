@@ -26,7 +26,9 @@ Povinnost zveřejnit údaje je splněna jejich zveřejněním v Obchodním věst
 
 ###### § 3020
 
-Ustanovení částí první, třetí a čtvrté o manželství a o právech a povinnostech manželů platí obdobně pro registrované partnerství a práva a povinnosti partnerů.
+(1) Ustanovení částí první, třetí a čtvrté o manželství a o právech a povinnostech manželů platí obdobně pro registrované partnerství a práva a povinnosti partnerů.
+
+(2) Ustanovení § 776 a 777 se nepoužijí na určování rodičovství lidí v partnerství.
 
 ###### § 3021
 

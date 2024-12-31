@@ -8,7 +8,9 @@
 
 ###### § 655
 
-Manželství je trvalý svazek muže a ženy vzniklý způsobem, který stanoví tento zákon. Hlavním účelem manželství je založení rodiny, řádná výchova dětí a vzájemná podpora a pomoc.
+(1) Manželství je trvalý svazek muže a ženy vzniklý způsobem, který stanoví tento zákon. Hlavním účelem manželství je založení rodiny, řádná výchova dětí a vzájemná podpora a pomoc.
+
+(2) Partnerství je trvalý svazek dvou lidí stejného pohlaví, který se uzavírá stejným způsobem jako manželství. Nestanoví-li zákon nebo jiný právní předpis jinak, vztahují se na partnerství a práva a povinnosti partnerů ustanovení o manželství, právech a povinnostech manželů, vdovách a vdovcích obdobně.
 
 ### Díl 2 – Vznik manželství
 
@@ -804,7 +806,7 @@ Matkou dítěte je žena, která je porodila.
 
 ###### § 778
 
-Narodí-li se dítě, které je počato umělým oplodněním, ženě neprovdané, má se za to, že otcem dítěte je muž, který dal k umělému oplodnění souhlas; to platí i tehdy, narodí-li se dítě v době od zániku manželství nebo jeho prohlášení za neplatné do uplynutí třístého dne poté.
+Narodí-li se dítě, které je počato umělým oplodněním, ženě neprovdané nebo ženě v partnerství, má se za to, že otcem dítěte je muž, který dal k umělému oplodnění souhlas; to platí i tehdy, narodí-li se dítě v době od zániku manželství nebo jeho prohlášení za neplatné do uplynutí třístého dne poté.
 
 ###### § 779
 
@@ -920,7 +922,7 @@ Z činností souvisejících se zprostředkováním osvojení nesmí nikdo získ
 
 ###### § 800
 
-(1) Osvojiteli se mohou stát manželé nebo jeden z manželů. Výjimečně může osvojit i jiná osoba; v tom případě soud též rozhodne o tom, že se z matriky vypouští zápis o druhém rodiči.
+(1) Osvojiteli se mohou stát manželé nebo jeden z manželů, nebo se osvojitelem může stát také partner, je-li rodičem dítěte druhý z partnerů. Výjimečně může osvojit i jiná osoba; v tom případě soud též rozhodne o tom, že se z matriky vypouští zápis o druhém rodiči.
 
 (2) Osvojují-li manželé, podávají návrh na osvojení společně jako společní osvojitelé.
 
