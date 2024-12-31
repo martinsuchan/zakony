@@ -2,8 +2,8 @@
 
 ze dne 3. února 2012
 
-> **Znění účinné od 1. 4. 2024** · poslední změna: 31/2024 Sb.  
-> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/2012/89/2024-04-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
+> **Znění účinné od 1. 1. 2025** · poslední změna: 123/2024 Sb.  
+> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/2012/89/2025-01-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
 
 Parlament se usnesl na tomto zákoně České republiky:
 
