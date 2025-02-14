@@ -888,7 +888,7 @@ m) o koupi zboží na základě výkonu rozhodnutí nebo jiného soudního opat�
 
 ###### § 1841
 
-Smlouvou o finanční službě se rozumí každá spotřebitelská smlouva týkající se bankovní, úvěrové, platební nebo pojistné služby, smlouva týkající se penzijního připojištění, směny měn, vydávání elektronických peněz a smlouva týkající se poskytování investiční služby nebo obchodu na trhu s investičními nástroji.
+Smlouvou o finanční službě se rozumí každá spotřebitelská smlouva týkající se bankovní, úvěrové, platební nebo pojistné služby, smlouva týkající se penzijního připojištění, směny měn, vydávání elektronických peněz, smlouva týkající se poskytování investiční služby nebo obchodu na trhu s investičními nástroji, smlouva týkající se nabývání kryptoaktiv v rozsahu působnosti přímo použitelného předpisu Evropské unie upravujícího trhy kryptoaktiv nebo smlouva týkající se poskytování služeb souvisejících s těmito kryptoaktivy.
 
 ###### § 1842
 
