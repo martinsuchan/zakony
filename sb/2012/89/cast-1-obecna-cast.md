@@ -212,11 +212,15 @@ Má se za to, že každý nezletilý, který nenabyl plné svéprávnosti, je zp
 
 ###### § 34
 
-Závislá práce nezletilých mladších než patnáct let nebo nezletilých, kteří neukončili povinnou školní docházku, je zakázána. Tito nezletilí mohou vykonávat jen uměleckou, kulturní, reklamní nebo sportovní činnost za podmínek stanovených jiným právním předpisem.
+(1) Závislá práce nezletilých mladších než patnáct let nebo nezletilých, kteří neukončili povinnou školní docházku, je zakázána. Tito nezletilí mohou vykonávat jen uměleckou, kulturní, reklamní nebo sportovní činnost za podmínek stanovených jiným právním předpisem.
+
+(2) Odchylně od odstavce 1 může nezletilý, který dovršil čtrnáct let, vykonávat závislou práci v období hlavních prázdnin za podmínek stanovených jiným právním předpisem.
 
 ###### § 35
 
-Nezletilý, který dovršil patnáct let, se může zavázat k výkonu závislé práce podle jiného právního předpisu. Jako den nástupu do práce nesmí být sjednán den, který by předcházel dni, kdy nezletilý ukončí povinnou školní docházku.
+(1) Nezletilý, který dovršil patnáct let, se může zavázat k výkonu závislé práce podle jiného právního předpisu. Jako den nástupu do práce nesmí být sjednán den, který by předcházel dni, kdy nezletilý ukončí povinnou školní docházku.
+
+(2) K výkonu závislé práce v období hlavních prázdnin se nezletilý podle § 34 odst. 2 může zavázat jen s písemným souhlasem zákonného zástupce.
 
 ###### § 36
 
