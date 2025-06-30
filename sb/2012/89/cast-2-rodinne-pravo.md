@@ -558,7 +558,9 @@ d) přihlédne se k potřebám nezaopatřených dětí,
 
 e) přihlédne se k tomu, jak se každý z manželů staral o rodinu, zejména jak pečoval o děti a o rodinnou domácnost,
 
-f) přihlédne se k tomu, jak se každý z manželů zasloužil o nabytí a udržení majetkových hodnot náležejících do společného jmění.
+f) přihlédne se k tomu, jak se každý z manželů zasloužil o nabytí a udržení majetkových hodnot náležejících do společného jmění,
+
+g) přihlédne se k tomu, že se jeden z manželů dopustil vůči druhému domácího násilí nebo činu povahy úmyslného trestného činu, zejména k jeho povaze, závažnosti, době trvání a okolnostem spáchání.
 
 (2) Hodnota toho, co ze společného majetku bylo vynaloženo na výhradní majetek manžela, stejně jako hodnota toho, co z výhradního majetku manžela bylo vynaloženo na společný majetek, se při vypořádání společného jmění započítává zvýšená nebo snížená podle toho, jak se ode dne vynaložení majetku do dne, kdy společné jmění bylo zúženo, zrušeno nebo zaniklo, zvýšila nebo snížila hodnota té součásti majetku, na niž byl náklad vynaložen.
 
@@ -614,7 +616,7 @@ Souhlas manžela podle § 747 a 748 vyžaduje písemnou formu.
 
 ###### § 751
 
-(1) Stane-li se další společné bydlení manželů v domě nebo bytě, v němž se nachází rodinná domácnost manželů, pro jednoho z nich nesnesitelné z důvodu tělesného nebo duševního násilí vůči manželovi nebo jinému, kdo v rodinné domácnosti manželů žije, může soud na návrh dotčeného manžela omezit, popřípadě i vyloučit na určenou dobu právo druhého manžela v domě nebo bytě bydlet.
+(1) Stane-li se další společné bydlení manželů v domě nebo bytě, v němž se nachází rodinná domácnost manželů, pro jednoho z nich nesnesitelné z důvodu domácího násilí vůči manželovi nebo jinému, kdo v rodinné domácnosti manželů žije, může soud na návrh dotčeného manžela omezit, popřípadě i vyloučit na určenou dobu právo druhého manžela v domě nebo bytě bydlet.
 
 (2) Stejně jako v odstavci 1 lze postupovat v případě, že se jedná o manžele rozvedené, jakož i v případě, kdy manželé nebo rozvedení manželé bydlí společně jinde než v rodinné domácnosti.
 
