@@ -180,7 +180,7 @@ Závisí-li právní následek na skutečnosti, že určitý člověk přežil j
 
 ###### § 29 – Změna pohlaví
 
-(1) Změna pohlaví člověka nastává chirurgickým zákrokem při současném znemožnění reprodukční funkce a přeměně pohlavních orgánů. Má se za to, že dnem změny pohlaví je den uvedený v potvrzení vydaném poskytovatelem zdravotních služeb.
+(1) Má se za to, že dnem změny pohlaví je den uvedený v potvrzení vydaném poskytovatelem zdravotních služeb.
 
 (2) Změna pohlaví nemá vliv na osobní stav člověka, ani na jeho osobní a majetkové poměry; manželství nebo registrované partnerství však zaniká. O povinnostech a právech muže a ženy, jejichž manželství zaniklo, ke společnému dítěti a o jejich majetkových povinnostech a právech v době po zániku manželství platí obdobně ustanovení o povinnostech a právech rozvedených manželů ke společnému dítěti a o jejich majetkových povinnostech a právech v době po rozvodu; soud rozhodne, a to i bez návrhu, jak bude každý z rodičů napříště o společné dítě pečovat.
 
