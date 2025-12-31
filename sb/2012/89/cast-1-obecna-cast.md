@@ -1004,7 +1004,7 @@ d) dnem právní moci rozhodnutí orgánu veřejné moci, nestanoví-li se v roz
 
 ###### § 172
 
-(1) Soud na návrh toho, kdo na tom osvědčí právní zájem, nebo i bez návrhu, zruší právnickou osobu a nařídí její likvidaci, jestliže
+(1) Soud na návrh toho, kdo na tom osvědčí právní zájem, na návrh státního zastupitelství, které na tom shledá závažný právní zájem, nebo i bez návrhu, zruší právnickou osobu a nařídí její likvidaci, jestliže
 
 a) vyvíjí nezákonnou činnost v takové míře, že to závažným způsobem narušuje veřejný pořádek,
 
@@ -1228,7 +1228,7 @@ Zjistí-li se ještě před výmazem právnické osoby z veřejného rejstříku
 
 ###### § 209
 
-(1) Zjistí-li se neznámý majetek právnické osoby po jejím výmazu z veřejného rejstříku nebo objeví-li se jiný zájem hodný právní ochrany, soud na návrh toho, kdo osvědčí právní zájem, zruší výmaz právnické osoby, rozhodne o její likvidaci a jmenuje likvidátora. Kdo vede veřejný rejstřík, do něho podle tohoto rozhodnutí zapíše obnovení právnické osoby, skutečnost, že je v likvidaci a údaje o likvidátorovi. Od obnovení se na právnickou osobu hledí, jako by nikdy nezanikla.
+(1) Zjistí-li se neznámý majetek právnické osoby po jejím výmazu z veřejného rejstříku nebo objeví-li se jiný zájem hodný právní ochrany, soud na návrh toho, kdo osvědčí právní zájem, nebo na návrh státního zastupitelství, které na tom shledá závažný právní zájem, zruší výmaz právnické osoby, rozhodne o její likvidaci a jmenuje likvidátora. Kdo vede veřejný rejstřík, do něho podle tohoto rozhodnutí zapíše obnovení právnické osoby, skutečnost, že je v likvidaci a údaje o likvidátorovi. Od obnovení se na právnickou osobu hledí, jako by nikdy nezanikla.
 
 (2) Byla-li právnická osoba obnovena vzhledem k zjištění neznámého majetku, obnoví se neuspokojené pohledávky jejích věřitelů.
 

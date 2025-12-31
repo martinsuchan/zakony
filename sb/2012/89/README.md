@@ -2,8 +2,8 @@
 
 ze dne 3. února 2012
 
-> **Znění účinné od 1. 7. 2025** · poslední změna: 144/2024 Sb., 78/2025 Sb.  
-> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/2012/89/2025-07-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
+> **Znění účinné od 1. 1. 2026** · poslední změna: 176/2025 Sb., 268/2025 Sb., 270/2025 Sb., 290/2025 Sb., 333/2025 Sb.  
+> Zdroj: [e-Sbírka](https://e-sbirka.gov.cz/sb/2012/89/2026-01-01) · [přehled všech novel a jejich změn](https://github.com/martinsuchan/zakony/blob/main/NOVELY.md)
 
 Parlament se usnesl na tomto zákoně České republiky:
 

@@ -152,7 +152,7 @@ Soud může určit, že manželství není, i bez návrhu.
 
 ###### § 679
 
-(1) Neprodleně poté, kdy soud určí, že manželství není, rozhodne soud o otcovství ke společnému dítěti i o povinnostech a právech rodičů k němu.
+(1) Neprodleně poté, kdy soud určí, že manželství není, rozhodne soud o otcovství ke společnému dítěti.
 
 (2) Majetkové povinnosti a práva muže a ženy se posoudí jednotlivě podle své povahy. Nelze-li jinak, použijí se ustanovení o bezdůvodném obohacení. V těchto záležitostech je třeba brát ohled na muže nebo ženu jednající v dobré víře, jakož i na práva a právní zájmy společných dětí a třetích osob.
 
@@ -644,7 +644,7 @@ Manželství zaniká jen z důvodů stanovených zákonem.
 
 (2) Přesto, že je soužití manželů rozvráceno, nemůže být manželství rozvedeno, byl-li by rozvod v rozporu
 
-a) se zájmem nezletilého dítěte manželů, které nenabylo plné svéprávnosti, který je dán zvláštními důvody, přičemž zájem dítěte na trvání manželství soud zjistí i dotazem u opatrovníka jmenovaného soudem pro řízení o úpravu poměrů k dítěti na dobu po rozvodu, nebo
+a) se zájmem nezletilého dítěte manželů, které nenabylo plné svéprávnosti, který je dán zvláštními důvody, přičemž zájem dítěte na trvání manželství soud zjistí, je-li to potřebné, i dotazem u opatrovníka jmenovaného soudem pro řízení o úpravu poměrů k dítěti pro dobu po rozvodu, nebo
 
 b) se zájmem manžela, který se na rozvratu porušením manželských povinností převážně nepodílel a kterému by byla rozvodem způsobena zvlášť závažná újma s tím, že mimořádné okolnosti svědčí ve prospěch zachování manželství, ledaže manželé spolu již nežijí alespoň po dobu tří let.
 
@@ -652,13 +652,13 @@ b) se zájmem manžela, který se na rozvratu porušením manželských povinnos
 
 ###### § 756
 
-Soud, který rozhoduje o rozvodu manželství, zjišťuje existenci rozvratu manželství, a přitom zjišťuje jeho příčiny, pokud dále není stanoveno jinak.
+Soud, který rozhoduje o rozvodu manželství, zjišťuje existenci rozvratu manželství. Příčiny rozvratu zjišťuje, jen je-li manželem, který návrh na rozvod nepodal, tvrzeno, že je dán důvod pro zamítnutí návrhu podle § 755 odst. 2 písm. b).
 
-###### § 757
+###### § 757 – Smluvený rozvod manželství
 
-(1) Připojí-li se manžel k návrhu na rozvod manželství, který podá druhý z manželů, soud manželství rozvede, aniž zjišťuje příčiny rozvratu manželství, dojde-li k závěru, že shodné tvrzení manželů, pokud se jedná o rozvrat manželství a o záměr dosáhnout rozvodu, je pravdivé a pokud
+(1) Připojí-li se manžel k návrhu na rozvod manželství, který podá druhý z manželů, nebo podají-li manželé návrh společný a je-li zjištěno shodné tvrzení manželů o rozvratu manželství a o záměru dosáhnout rozvodu, platí, že jsou podmínky podle § 755 odst. 1 splněny, pokud
 
-a) ke dni zahájení řízení o rozvod trvalo manželství nejméně jeden rok a manželé spolu déle než šest měsíců nežijí,
+a) ke dni zahájení řízení o rozvod trvalo manželství nejméně jeden rok,
 
 b) manželé, kteří jsou rodiči nezletilého dítěte, které nenabylo plné svéprávnosti, se dohodli na úpravě poměrů tohoto dítěte pro dobu po rozvodu a soud jejich dohodu schválil,
 
@@ -744,9 +744,9 @@ Právo rozvedeného manžela na výživné zanikne, uzavře-li oprávněný rozv
 
 ###### § 768
 
-(1) Zaniklo-li manželství rozvodem, a manželé měli k domu nebo bytu, v němž se nacházela jejich rodinná domácnost, stejné, nebo společné právo, a nedohodnou-li se, kdo bude v domě nebo bytě dále bydlet, zruší soud na návrh jednoho z nich podle okolností případu dosavadní právo toho z rozvedených manželů, na kterém lze spravedlivě žádat, aby dům nebo byt opustil, a popřípadě zároveň rozhodne o způsobu náhrady za ztrátu práva; přitom přihlédne zejména k tomu, kterému z rozvedených manželů byla svěřena péče o nezletilé dítě, které nenabylo plné svéprávnosti a o které manželé pečovali, jakož i ke stanovisku pronajímatele, půjčitele nebo jiné osoby v obdobném postavení.
+(1) Zaniklo-li manželství rozvodem, a manželé měli k domu nebo bytu, v němž se nacházela jejich rodinná domácnost, stejné, nebo společné právo, a nedohodnou-li se, kdo bude v domě nebo bytě dále bydlet, zruší soud na návrh jednoho z nich podle okolností případu dosavadní právo toho z rozvedených manželů, na kterém lze spravedlivě žádat, aby dům nebo byt opustil, a popřípadě zároveň rozhodne o způsobu náhrady za ztrátu práva; přitom přihlédne zejména k rozhodnutí o péči rozvedených manželů o nezletilé dítě, které nenabylo plné svéprávnosti a o které manželé pečovali, jakož i ke stanovisku pronajímatele, půjčitele nebo jiné osoby v obdobném postavení.
 
-(2) Rozvedený manžel, který má dům nebo byt opustit, má právo tam bydlet, dokud mu druhý manžel nezajistí náhradní bydlení, ledaže mu v řízení podle odstavce 1 náhrada nebyla přiznána; v tomto případě má právo v domě nebo bytě bydlet nejdéle jeden rok. Byla-li mu však svěřena péče o nezletilé dítě, které nenabylo plné svéprávnosti a o které manželé pečovali za trvání manželství, nebo o dítě nezaopatřené, které s ním žije, může soud na návrh tohoto manžela založit v jeho prospěch právo bydlení; ustanovení § 767 odst. 2 platí obdobně.
+(2) Rozvedený manžel, který má dům nebo byt opustit, má právo tam bydlet, dokud mu druhý manžel nezajistí náhradní bydlení, ledaže mu v řízení podle odstavce 1 náhrada nebyla přiznána; v tomto případě má právo v domě nebo bytě bydlet nejdéle jeden rok. Pečuje-li však o nezletilé dítě, které nenabylo plné svéprávnosti a o které manželé pečovali za trvání manželství, nebo o dítě nezaopatřené, které s ním žije, může soud na návrh tohoto manžela založit v jeho prospěch právo bydlení; ustanovení § 767 odst. 2 platí obdobně.
 
 ###### § 769
 
@@ -1284,7 +1284,25 @@ Povinnosti a práva rodičů spojená s osobností dítěte a povinnosti a práv
 
 ###### § 858
 
-Rodičovská odpovědnost zahrnuje povinnosti a práva rodičů, která spočívají v péči o dítě, zahrnující zejména péči o jeho zdraví, jeho tělesný, citový, rozumový a mravní vývoj, v ochraně dítěte, v udržování osobního styku s dítětem, v zajišťování jeho výchovy a vzdělání, v určení místa jeho bydliště, v jeho zastupování a spravování jeho jmění; vzniká narozením dítěte a zaniká, jakmile dítě nabude plné svéprávnosti. Trvání a rozsah rodičovské odpovědnosti může změnit jen soud.
+(1) Rodičovská odpovědnost zahrnuje povinnosti a práva rodičů, která spočívají v
+
+a) péči o dítě, zahrnující zejména péči o jeho zdraví a péči o jeho tělesný, citový, rozumový a mravní vývoj bez tělesného trestání, duševního strádání a jiných ponižujících opatření,
+
+b) ochraně dítěte,
+
+c) udržování styku s dítětem, zahrnujícího osobní styk, nepřímý styk uskutečňovaný prostředky komunikace na dálku, vzájemné poskytování všech podstatných informací o dítěti mezi rodiči a poskytování všech podstatných informací o rodičích dítěti,
+
+d) zajišťování výchovy a vzdělání dítěte,
+
+e) určení místa bydliště dítěte,
+
+f) zastupování dítěte a
+
+g) spravování jmění dítěte.
+
+(2) Rodičovská odpovědnost vzniká narozením dítěte a zaniká, jakmile dítě nabude plné svéprávnosti.
+
+(3) Trvání a rozsah rodičovské odpovědnosti může změnit jen soud.
 
 ###### § 859
 
@@ -1344,13 +1362,15 @@ Pro rozhodnutí soudu, které se týká rozsahu rodičovské odpovědnosti nebo 
 
 (1) Výkon rodičovské odpovědnosti nezletilého rodiče, který dříve přiznáním svéprávnosti nebo uzavřením manželství nenabyl plné svéprávnosti, je až do doby, kdy nabude plnou svéprávnost, pozastaven; to neplatí o výkonu povinnosti a práva péče o dítě, ledaže soud vzhledem k osobě rodiče rozhodne, že výkon také této povinnosti a tohoto práva se pozastavuje až do doby, kdy rodič nabude plnou svéprávnost.
 
-(2) Výkon rodičovské odpovědnosti rodiče, jehož svéprávnost byla v této oblasti omezena, je po dobu omezení jeho svéprávnosti pozastaven, ledaže soud rozhodne, že se rodiči vzhledem k jeho osobě zachovává výkon povinnosti a práva péče o dítě a osobního styku s dítětem.
+(2) Výkon rodičovské odpovědnosti rodiče, jehož svéprávnost byla v této oblasti omezena, je po dobu omezení jeho svéprávnosti pozastaven, ledaže soud rozhodne, že se rodiči vzhledem k jeho osobě zachovává výkon povinnosti a práva péče o dítě, nebo styku s dítětem.
 
 ###### § 869
 
 (1) Brání-li rodiči ve výkonu jeho rodičovské odpovědnosti závažná okolnost a lze-li se domnívat, že je toho v souladu se zájmy dítěte třeba, může soud rozhodnout, že se výkon rodičovské odpovědnosti tohoto rodiče pozastavuje.
 
-(2) Pozastavení výkonu rodičovské odpovědnosti nemá vliv na plnění vyživovací povinnosti k dítěti.
+(2) Je-li to v zájmu dítěte, soud rozhodne o pozastavení výkonu rodičovské odpovědnosti rodiče, hrozí-li v důsledku jejího výkonu narušení citového nebo psychického vývoje dítěte a nelze-li odvrácení této hrozby dosáhnout jinak.
+
+(3) Pozastavení výkonu rodičovské odpovědnosti nemá vliv na plnění vyživovací povinnosti k dítěti.
 
 ###### § 870
 
@@ -1364,7 +1384,11 @@ Nevykonává-li rodič svoji rodičovskou odpovědnost řádně a vyžaduje-li t
 
 ###### § 872
 
-Před rozhodnutím soudu o omezení rodičovské odpovědnosti soud vždy posoudí, zda je vzhledem k zájmu dítěte nezbytné omezit právo rodiče osobně se stýkat s dítětem. Dojde-li ke zbavení rodiče rodičovské odpovědnosti, zůstává rodiči právo osobně se stýkat s dítětem jen v případě, že soud rozhodne o zachování tohoto práva rodiči s přihlédnutím k zájmu dítěte.
+(1) Před rozhodnutím soudu o omezení rodičovské odpovědnosti soud vždy posoudí, zda je vzhledem k zájmu dítěte nezbytné omezit právo rodiče stýkat se s dítětem. Dojde-li ke zbavení rodiče rodičovské odpovědnosti, zůstává rodiči právo stýkat se s dítětem jen v případě, že soud rozhodne o zachování tohoto práva rodiči s přihlédnutím k zájmu dítěte.
+
+(2) Při rozhodování soudu podle § 868 až 871 může soud určit podmínky styku, zejména místo, kde k němu má dojít, jakož i určit osoby, které se smějí, popřípadě nesmějí styku účastnit.
+
+(3) Pro výkon styku s dítětem se použijí ustanovení § 888 odst. 2 a § 889 odst. 1 obdobně.
 
 ###### § 873
 
@@ -1408,9 +1432,9 @@ Zbavení rodiče jeho rodičovské odpovědnosti ani její omezení nemá vliv n
 
 (1) Při právním jednání vůči dítěti, které není způsobilé ve věci samostatně právně jednat, postačí jednání i jen vůči jednomu z rodičů jako zástupci dítěte.
 
-(2) Je-li právně významné, zda dítě, které není způsobilé ve věci samostatně právně jednat, je či není v dobré víře, je třeba, aby byla posouzena dobrá víra obou rodičů; má-li však dítě v péči jen jeden z rodičů, posoudí se jen jeho dobrá víra.
+(2) Je-li právně významné, zda dítě, které není způsobilé ve věci samostatně právně jednat, je či není v dobré víře, je třeba, aby byla posouzena dobrá víra obou rodičů.
 
-(3) Je-li právně významné, zda dítě, které není způsobilé ve věci samostatně právně jednat, o věci, popřípadě skutečnosti vědělo nebo nevědělo, je třeba, aby byla posouzena vědomost obou rodičů; má-li však dítě v péči jen jeden z rodičů, posoudí se jen jeho vědomost.
+(3) Je-li právně významné, zda dítě, které není způsobilé ve věci samostatně právně jednat, o věci, popřípadě skutečnosti vědělo nebo nevědělo, je třeba, aby byla posouzena vědomost obou rodičů.
 
 **Péče o dítě a jeho ochrana**
 
@@ -1438,11 +1462,11 @@ Rodiče a dítě si jsou povinni pomocí, podporou a ohledem na svou důstojnost
 
 (1) Rodiče mají rozhodující úlohu ve výchově dítěte. Rodiče mají být všestranně příkladem svým dětem, zejména pokud se jedná o způsob života a chování v rodině.
 
-(2) Výchovné prostředky lze použít pouze v podobě a míře, která je přiměřená okolnostem, neohrožuje zdraví dítěte ani jeho rozvoj a nedotýká se lidské důstojnosti dítěte.
+(2) Výchovné prostředky lze použít pouze v podobě a míře, která je přiměřená okolnostem, neohrožuje zdraví dítěte ani jeho rozvoj a nedotýká se lidské důstojnosti dítěte. Platí, že lidské důstojnosti dítěte se dotýká tělesné trestání, působení duševního strádání nebo jiné ponižující opatření.
 
 ###### § 885
 
-Pečuje-li o dítě jen jeden z rodičů, podílí se na péči o dítě a jeho výchově i manžel nebo partner rodiče dítěte, žije-li s dítětem v rodinné domácnosti. To platí i pro toho, kdo s rodičem dítěte žije, aniž s ním uzavřel manželství nebo registrované partnerství, žije-li s dítětem v rodinné domácnosti.
+Na péči o dítě a jeho výchově se podílí i manžel nebo partner rodiče dítěte, žije-li s dítětem v rodinné domácnosti. To platí i pro toho, kdo s rodičem dítěte žije, aniž s ním uzavřel manželství nebo registrované partnerství, žije-li s dítětem v rodinné domácnosti.
 
 ###### § 886
 
@@ -1450,7 +1474,7 @@ Pečuje-li o dítě jen jeden z rodičů, podílí se na péči o dítě a jeho 
 
 (2) Dítě se podílí na péči o chod rodinné domácnosti vlastní prací, popřípadě peněžitými příspěvky, má-li vlastní příjem, anebo oběma způsoby. Pro určení rozsahu podílu dítěte na péči o chod rodinné domácnosti jsou rozhodné schopnosti a možnosti dítěte i odůvodněné potřeby členů rodiny.
 
-**Osobní styk rodiče s dítětem**
+**Výkon práva a povinnosti péče a styku rodiče s dítětem**
 
 ###### § 887
 
@@ -1458,11 +1482,15 @@ Výkon práva rodičů udržovat osobní styk s dítětem nemohou rodiče svěř
 
 ###### § 888
 
-Dítě, které je v péči jen jednoho rodiče, má právo stýkat se s druhým rodičem v rozsahu, který je v zájmu dítěte, stejně jako tento rodič má právo stýkat se s dítětem, ledaže soud takový styk omezí nebo zakáže; soud může také určit podmínky styku, zejména místo, kde k němu má dojít, jakož i určit osoby, které se smějí, popřípadě nesmějí styku účastnit. Rodič, který má dítě v péči, je povinen dítě na styk s druhým rodičem řádně připravit, styk dítěte s druhým rodičem řádně umožnit a při výkonu práva osobního styku s dítětem v potřebném rozsahu s druhým rodičem spolupracovat.
+(1) Dítě má právo na rovnocennou péči obou rodičů, stejně jako rodiče mají právo na rovnocennou péči o své dítě.
+
+(2) Nežijí-li rodiče dítěte spolu, je rodič povinen dítě na péči druhého rodiče řádně připravit, péči druhého rodiče o dítě řádně umožnit a při výkonu práva o dítě pečovat v potřebném rozsahu s druhým rodičem spolupracovat.
 
 ###### § 889
 
-Rodič, který má dítě v péči, a druhý rodič se musejí zdržet všeho, co narušuje vztah dítěte k oběma rodičům nebo co výchovu dítěte ztěžuje. Brání-li rodič, který má dítě v péči, bezdůvodně trvale či opakovaně druhému rodiči ve styku s dítětem, je takové chování důvodem pro nové rozhodnutí soudu o tom, který z rodičů má mít dítě ve své péči.
+(1) Nežijí-li rodiče dítěte spolu, musí se zdržet všeho, co narušuje vztah dítěte ke druhému rodiči nebo co výchovu dítěte ztěžuje.
+
+(2) Brání-li rodič bezdůvodně trvale či opakovaně druhému rodiči v péči o dítě, je takové chování důvodem pro nové rozhodnutí soudu o úpravě poměrů dítěte.
 
 ###### § 890
 
@@ -1470,9 +1498,7 @@ Rodiče jsou povinni si vzájemně sdělit vše podstatné, co se týká dítět
 
 ###### § 891
 
-(1) Rodič, který má dítě v péči, a druhý rodič se spolu dohodnou, jak se rodič, který dítě v péči nemá, bude s dítětem stýkat. Nedohodnou-li se rodiče, nebo vyžaduje-li to zájem na výchově dítěte a poměry v rodině, soud styk rodiče s dítětem upraví. V odůvodněných případech může soud určit místo styku rodiče s dítětem.
-
-(2) Je-li to nutné v zájmu dítěte, soud omezí právo rodiče osobně se stýkat s dítětem, anebo tento styk i zakáže.
+Nežijí-li rodiče dítěte spolu, má po dobu, kdy rodič o dítě pečuje, druhý rodič právo na nepřímý styk s dítětem a právo na informace o dítěti v přiměřeném rozsahu; ustanovení § 888 odst. 2 a § 889 odst. 1 se použijí obdobně.
 
 **Zastoupení dítěte**
 
@@ -1524,13 +1550,15 @@ a) nabývá, zcizuje nebo zatěžuje nemovitou věc nebo podíl na ní,
 
 b) zcizuje nebo zatěžuje majetek jako celek, ledaže jeho hodnota nepřevyšuje částku odpovídající dvacetinásobku životního minima jednotlivce podle jiného právního předpisu, nebo nabývá, zcizuje nebo zatěžuje majetek v hodnotě převyšující částku odpovídající stonásobku životního minima jednotlivce podle jiného právního předpisu,
 
-c) uzavírá dohodu dědiců o výši dědických podílů nebo rozdělení pozůstalosti, odmítá dědictví nebo prohlašuje, že nechce odkaz, nebo
+c) uzavírá dohodu dědiců o výši dědických podílů nebo rozdělení pozůstalosti, odmítá dědictví nebo prohlašuje, že nechce odkaz,
 
 d) uzavírá smlouvu
 
 1. zavazující k trvajícímu nebo opětovnému plnění nebo smlouvu týkající se jeho bydlení na dobu delší než tři roky nebo na dobu trvající i po nabytí zletilosti dítětem, nebo
 
-2. úvěrovou nebo obdobnou.
+2. úvěrovou nebo obdobnou, nebo
+
+e) postupuje pohledávku na výživné, ledaže jde o postoupení za úplatu alespoň ve výši jistiny pohledávky v době postoupení.
 
 (3) Je-li to v zájmu dítěte, může soud zúžit okruh právních jednání, která podléhají souhlasu soudu.
 
@@ -1584,17 +1612,19 @@ Předání a převzetí jmění nemá vliv na odpovědnost rodičů za správu j
 
 ###### § 906
 
-(1) Má-li být rozhodnuto o rozvodu manželství rodičů dítěte, soud nejprve určí, jak bude každý z rodičů napříště o dítě pečovat, a to s uvážením zájmu dítěte; s tímto zřetelem se od souhlasného stanoviska rodičů soud odchýlí jen tehdy, vyžaduje-li to zájem dítěte. Soud vezme v úvahu nejen vztah dítěte ke každému z rodičů, ale také jeho vztah k sourozencům, popřípadě i k prarodičům.
+(1) Má-li být rozhodnuto o rozvodu manželství rodičů dítěte, soud nejprve určí, jak bude každý z rodičů napříště o dítě pečovat, a to s uvážením zájmu dítěte; s tímto zřetelem se od souhlasného stanoviska rodičů soud odchýlí jen tehdy, vyžaduje-li to zájem dítěte.
 
 (2) Soud může rozhodnout i tak, že schválí dohodu rodičů, ledaže je zřejmé, že dohodnutý způsob výkonu rodičovské odpovědnosti není v souladu se zájmem dítěte.
 
 ###### § 907
 
-(1) Soud může svěřit dítě do péče jednoho z rodičů, nebo do střídavé péče, nebo do společné péče; soud může dítě svěřit i do péče jiné osoby než rodiče, je-li to potřebné v zájmu dítěte. Má-li být dítě svěřeno do společné péče, je třeba, aby s tím rodiče souhlasili.
+(1) Dohodnou-li se na tom rodiče, soud rozhodne, že dítě zůstává v péči obou rodičů, aniž by určoval rozsah péče o dítě každého z nich.
 
-(2) Při rozhodování o svěření do péče soud rozhoduje tak, aby rozhodnutí odpovídalo zájmu dítěte. Soud přitom bere ohled na osobnost dítěte, zejména na jeho vlohy a schopnosti ve vztahu k vývojovým možnostem a životním poměrům rodičů, jakož i na citovou orientaci a zázemí dítěte, na výchovné schopnosti každého z rodičů, na stávající a očekávanou stálost výchovného prostředí, v němž má dítě napříště žít, na citové vazby dítěte k jeho sourozencům, prarodičům, popřípadě dalším příbuzným i nepříbuzným osobám. Soud vezme vždy v úvahu, který z rodičů dosud o dítě řádně pečoval a řádně dbal o jeho citovou, rozumovou a mravní výchovu, jakož i to, u kterého z rodičů má dítě lepší předpoklady zdravého a úspěšného vývoje.
+(2) Nerozhodne-li soud podle odstavce 1, určí rozsah péče o dítě každého z rodičů, a to s uvážením zájmu dítěte.
 
-(3) Soud při rozhodování o svěření dítěte do péče dbá rovněž na právo dítěte na péči obou rodičů a udržování pravidelného osobního styku s nimi, na právo druhého rodiče, jemuž dítě nebude svěřeno, na pravidelnou informaci o dítěti, dále soud bere zřetel rovněž ke schopnosti rodiče dohodnout se na výchově dítěte s druhým rodičem.
+(3) Je-li to nutné v zájmu dítěte, může soud určit podmínky péče rodiče o dítě, zejména místo, kde smí či nesmí rodič o dítě pečovat, nebo osoby, které smějí, popřípadě nesmějí být při péči přítomny.
+
+(4) Je-li to nutné v zájmu dítěte, může soud upravit nepřímý styk rodiče s dítětem nebo právo rodiče na informace o dítěti po dobu, po kterou o dítě pečuje druhý rodič, popřípadě určit i podmínky tohoto styku.
 
 ###### § 908 – Výkon povinností a práv rodičů, kteří žijí odděleně
 
@@ -1602,7 +1632,7 @@ Nežijí-li spolu rodiče nezletilého dítěte, které není plně svéprávné
 
 ###### § 909 – Zvláštní ustanovení
 
-Změní-li se poměry, soud změní rozhodnutí týkající se výkonu povinností a práv vyplývajících z rodičovské odpovědnosti i bez návrhu.
+Změní-li se poměry a nedohodnou-li se rodiče o výkonu povinností a práv vyplývajících z rodičovské odpovědnosti, rozhodne o tom soud i bez návrhu.
 
 ##### Pododdíl 4 – Vyživovací povinnost
 
@@ -1628,7 +1658,9 @@ Nezletilé dítě, které není plně svéprávné, má právo na výživné, i 
 
 (1) Pro určení rozsahu výživného jsou rozhodné odůvodněné potřeby oprávněného a jeho majetkové poměry, jakož i schopnosti, možnosti a majetkové poměry povinného.
 
-(2) Při hodnocení schopností, možností a majetkových poměrů povinného je třeba také zkoumat, zda se povinný nevzdal bez důležitého důvodu výhodnějšího zaměstnání či výdělečné činnosti nebo majetkového prospěchu, popřípadě zda nepodstupuje nepřiměřená majetková rizika. Dále je třeba přihlédnout k tomu, že povinný o oprávněného osobně pečuje, a k míře, v jaké tak činí; přihlédne se popřípadě i k péči o rodinnou domácnost.
+(2) Při hodnocení odůvodněných potřeb oprávněného se přihlédne k jejich budoucí změně, lze-li ji rozumně určit.
+
+(3) Při hodnocení schopností a možností povinného je třeba také zkoumat, zda se povinný nevzdal bez důležitého důvodu výhodnějšího zaměstnání či výdělečné činnosti a zda jím dosahovaný příjem odpovídá příjmu, kterého by mohl dosahovat zejména vzhledem ke svému zdravotnímu stavu, vzdělání a kvalifikaci a také vzhledem k situaci na trhu práce v místě jeho pracoviště nebo bydliště. Při hodnocení majetkových poměrů povinného je třeba také zkoumat, zda se povinný nevzdal bez důležitého důvodu majetkového prospěchu, popřípadě zda nepodstupuje nepřiměřená majetková rizika. Dále je třeba přihlédnout k tomu, že povinný o oprávněného osobně pečuje, a k míře, v jaké tak činí; přihlédne se popřípadě i k péči o rodinnou domácnost.
 
 ###### § 914
 
@@ -1656,7 +1688,13 @@ V řízení o vyživovací povinnosti rodiče k dítěti může v případech ho
 
 ###### § 919
 
-Nežijí-li spolu rodiče nezletilého dítěte, které nenabylo plné svéprávnosti, a nedohodnou-li se o plnění vyživovací povinnosti k dítěti, nebo žijí-li rodiče takového dítěte spolu, ale jeden z nich vyživovací povinnost k dítěti neplní, postupuje soud podle § 915 až 918. To platí i v případě, že soud rozhoduje o péči o nezletilé dítě, které nenabylo plné svéprávnosti, pokud se rodiče nedohodnou o plnění vyživovací povinnosti k dítěti.
+(1) Nežijí-li spolu rodiče nezletilého dítěte, které nenabylo plné svéprávnosti, a nedohodnou-li se o plnění vyživovací povinnosti k dítěti, nebo žijí-li rodiče takového dítěte spolu, ale jeden z nich vyživovací povinnost k dítěti neplní, postupuje soud podle § 915 až 918. To platí i v případě, že soud rozhoduje o péči o nezletilé dítě, které nenabylo plné svéprávnosti, pokud se rodiče nedohodnou o plnění vyživovací povinnosti k dítěti.
+
+(2) Rozhoduje-li soud o poměrech dítěte pro dobu po rozvodu manželství a rozhodne-li, že dítě zůstává v péči obou rodičů podle § 907 odst. 1, soud o plnění vyživovací povinnosti k dítěti nerozhodne, s výjimkou rozhodnutí podle odstavce 4.
+
+(3) Rozhoduje-li soud o poměrech dítěte pro dobu po rozvodu manželství a rozhodne-li o péči o dítě podle § 907 odst. 2, soud vždy rozhodne také o vyživovací povinnosti k dítěti podle § 915 až 918.
+
+(4) Soud může rozhodnout i tak, že schválí dohodu rodičů, ledaže je zřejmé, že dohodnuté plnění vyživovací povinnosti není v souladu se zájmem dítěte.
 
 ###### § 920 – Výživné a zajištění úhrady některých nákladů neprovdané matce
 
@@ -1674,6 +1712,16 @@ Nežijí-li spolu rodiče nezletilého dítěte, které nenabylo plné svépráv
 
 (2) Po osobě výživou povinné, která je v prodlení s placením výživného, může osoba oprávněná požadovat zaplacení úroku z prodlení.
 
+###### § 921a
+
+(1) Splatnou peněžitou pohledávku výživného, o kterém rozhodl soud, lze za úplatu postoupit. Úplata se poskytuje pouze bezhotovostním převodem na účet u poskytovatele platebních služeb; k jinému ujednání se nepřihlíží. Postupník nabývá pohledávku teprve úplným poskytnutím úplaty.
+
+(2) Postupitel neručí postupníkovi za dobytnost pohledávky. Jde-li o pohledávku výživného pro nezletilé dítě, které nenabylo plné svéprávnosti, neodpovídá postupitel postupníkovi ani za to, že pohledávka v době postoupení trvala, mohl-li postupník vědět, že je pohledávka nejistá nebo nedobytná. K ujednání odchylujícímu se od ustanovení věty první nebo druhé v neprospěch postupitele se nepřihlíží.
+
+(3) Ustanovení tohoto zákona omezující nakládání s pohledávkou výživného se na postoupenou pohledávku nepoužijí. Dlužník však nesmí vůči postupníkovi namítat své vzájemné pohledávky vůči postupiteli. Pohledávka výživného, která byla postoupena, smrtí oprávněné osoby nezaniká.
+
+(4) Ustanovení odstavce 1 vět druhé a třetí a odstavce 2 se nepoužijí na další postoupení pohledávky.
+
 ###### § 922
 
 (1) Výživné lze přiznat jen ode dne zahájení soudního řízení; u výživného pro děti i za dobu nejdéle tří let zpět od tohoto dne.
@@ -1682,9 +1730,9 @@ Nežijí-li spolu rodiče nezletilého dítěte, které nenabylo plné svépráv
 
 ###### § 923
 
-(1) Změní-li se poměry, může soud změnit dohodu a rozhodnutí o výživném pro nezletilé dítě, které nenabylo plné svéprávnosti.
+(1) Změní-li se poměry a nedohodnou-li se rodiče o výživném pro nezletilé dítě, které nenabylo plné svéprávnosti, rozhodne o tom soud i bez návrhu.
 
-(2) Dojde-li ke zrušení nebo snížení výživného za minulou dobu pro nezletilé dítě, které nenabylo plné svéprávnosti, spotřebované výživné se nevrací. Nevrací se ani dávka výživného, která na takové dítě byla splněna na měsíc dopředu, ale dítě před uplynutím měsíce zemřelo.
+(2) Dojde-li ke zrušení nebo snížení výživného za minulou dobu pro nezletilé dítě, které nenabylo plné svéprávnosti, spotřebované výživné se nevrací. V rozsahu, v jakém se spotřebované výživné nevrací, se přiměřeně sníží dávka výživného splatná v budoucnu. Nevrací se ani dávka výživného, která na takové dítě byla splněna na měsíc dopředu, ale dítě před uplynutím měsíce zemřelo.
 
 #### Oddíl 4 – Zvláštní opatření při výchově dítěte
 
@@ -1906,7 +1954,7 @@ Pokud není možné rodičům nebo ostatním příbuzným uložit vyživovací p
 
 (1) Rodiče mají vůči dítěti povinnosti a práva vyplývající z rodičovské odpovědnosti, s výjimkou práv a povinností, které zákon stanoví pěstounovi, ledaže soud z důvodů hodných zvláštního zřetele rozhodne jinak.
 
-(2) Rodiče mají právo se s dítětem osobně a pravidelně stýkat i právo na informace o dítěti, ledaže soud z důvodů hodných zvláštního zřetele rozhodne jinak.
+(2) Rodiče mají právo se s dítětem pravidelně stýkat i právo na informace o dítěti, ledaže soud z důvodů hodných zvláštního zřetele rozhodne jinak.
 
 ###### § 961
 
@@ -1974,7 +2022,7 @@ Pěstounská péče zaniká nejpozději, nabude-li dítě plné svéprávnosti, 
 
 (3) Nedostatečné bytové poměry nebo majetkové poměry rodičů dítěte nebo osob, kterým bylo dítě svěřeno do péče, nemohou být samy o sobě důvodem pro rozhodnutí soudu o ústavní výchově, jestliže jsou jinak rodiče způsobilí zabezpečit řádnou výchovu dítěte a plnění dalších povinností vyplývajících z jejich rodičovské odpovědnosti.
 
-(4) Soud v rozhodnutí, kterým nařizuje ústavní výchovu, označí zařízení, do kterého má být dítě umístěno. Přitom přihlédne k zájmům dítěte a k vyjádření orgánu sociálně-právní ochrany dětí. Soud dbá na umístění dítěte co nejblíže bydlišti rodičů nebo jiných osob dítěti blízkých. To platí i tehdy, rozhoduje-li soud o přemístění dítěte do jiného zařízení pro výkon ústavní nebo ochranné výchovy.
+(4) Soud v rozhodnutí, kterým nařizuje ústavní výchovu, označí zařízení, do kterého má být dítě umístěno. Tímto zařízením nesmí být zdravotnické zařízení. Přitom přihlédne k zájmům dítěte a k vyjádření orgánu sociálně-právní ochrany dětí. Soud dbá na umístění dítěte co nejblíže bydlišti rodičů nebo jiných osob dítěti blízkých. To platí i tehdy, rozhoduje-li soud o přemístění dítěte do jiného zařízení pro výkon ústavní nebo ochranné výchovy.
 
 ###### § 972
 

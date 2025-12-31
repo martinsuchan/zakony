@@ -1680,7 +1680,7 @@ Po dlužníkovi, který je v prodlení, může věřitel vymáhat splnění dluh
 
 ###### § 1970
 
-Po dlužníkovi, který je v prodlení se splácením peněžitého dluhu, může věřitel, který řádně splnil své smluvní a zákonné povinnosti, požadovat zaplacení úroku z prodlení, ledaže dlužník není za prodlení odpovědný. Výši úroku z prodlení stanoví vláda nařízením; neujednají-li strany výši úroku z prodlení, považuje se za ujednanou výše takto stanovená.
+Po dlužníkovi, který je v prodlení se splácením peněžitého dluhu, může věřitel, který řádně splnil své smluvní a zákonné povinnosti, požadovat zaplacení úroku z prodlení, ledaže dlužník není za prodlení odpovědný. Výši úroku z prodlení a výši úroku z prodlení s placením pohledávky výživného pro nezletilé dítě, které nenabylo plné svéprávnosti, stanoví vláda nařízením; neujednají-li strany výši úroku z prodlení, považuje se za ujednanou výše takto stanovená.
 
 ###### § 1971
 
@@ -3280,7 +3280,9 @@ Užívá-li nájemce byt po dobu tří let v dobré víře, že nájem je po pr�
 
 ###### § 2239 – Zakázaná ujednání
 
-Nepřihlíží se k ujednání ukládajícímu nájemci povinnost, která je vzhledem k okolnostem zjevně nepřiměřená.
+(1) Nepřihlíží se k ujednání ukládajícímu nájemci povinnost, která je vzhledem k okolnostem zjevně nepřiměřená.
+
+(2) Má se za to, že ujednání o doručování písemností prostřednictvím datových schránek není zjevně nepřiměřené.
 
 **Odevzdání bytu**
 
@@ -7094,7 +7096,7 @@ Bylo-li ujednáno pojištění pro případ pracovní neschopnosti a neuvádí-l
 
 ###### § 2829
 
-Je-li pojistnou událostí smrt pojištěného, může pojistník určit, kdo je obmyšlený, jménem nebo jeho vztahem k pojištěnému. Až do vzniku pojistné události může pojistník obmyšleného měnit; změna je účinná dnem doručení sdělení pojistiteli.
+Je-li pojistnou událostí smrt pojištěného, může pojistník určit, kdo je obmyšlený, jménem a případně dalšími identifikujícími údaji nebo jeho vztahem k pojištěnému. Až do vzniku pojistné události může pojistník obmyšleného měnit; změna je účinná dnem doručení sdělení pojistiteli.
 
 ###### § 2830
 
@@ -7115,6 +7117,12 @@ Je-li pojistnou událostí smrt pojištěného, může pojistník určit, kdo je
 (1) Obmyšlený nabývá právo na pojistné plnění vznikem pojistné události. Dokud obmyšlený tohoto práva nenabude, může pojistník volně nakládat s právy z pojištění, zejména je zastavit nebo postoupit, jakož i změnit označení osoby obmyšleného. Jde-li však o pojištění důchodu, vyžaduje se ke změně obmyšleného souhlas pojistitele, jinak změnou není pojistitel vázán.
 
 (2) Je-li pojištěným osoba odlišná od pojistníka, vyžaduje se k právním jednáním podle odstavce 1 souhlas pojištěného, jinak se k nim nepřihlíží.
+
+###### § 2832a
+
+(1) Vznikne-li obmyšlenému právo na pojistné plnění, vyrozumí o tom pojistitel obmyšleného do šedesáti dnů ode dne, kdy se o tom dozví, jestliže mu jsou kontaktní údaje obmyšleného známy nebo jestliže může tyto údaje zjistit z evidence, do níž má přístup. Postup pojistitele podle věty první nezakládá bez dalšího právo vyrozuměných osob na pojistné plnění.
+
+(2) Odstavec 1 se použije obdobně, vznikne-li právo na pojistné plnění některé z osob podle § 2831.
 
 ##### Pododdíl 5 – Životní pojištění
 
